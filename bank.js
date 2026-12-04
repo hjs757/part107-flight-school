@@ -71,3 +71,45 @@ What is a safe response to unexpected people entering a landing area?|Delay or d
 What does a checklist reduce?|Omission errors|All weather hazards|Legal responsibility|Checklists help ensure essential steps are not forgotten.
 What is the best response to fatigue impairing safe operation?|Do not fly|Drink coffee and always fly|Fly higher|Part 107 prohibits participation when a physical or mental condition would interfere with safe operation.
 Can the PIC deviate from Part 107 in an in-flight emergency?|To the extent necessary to meet the emergency|Never|For convenience|Section 107.21 permits necessary deviation in an in-flight emergency; a report may be required on FAA request.`);
+
+add('Regulations',`
+A survey site has ground elevation 35 ft MSL. What is the ordinary maximum aircraft altitude in MSL, assuming no other restrictions?|435 ft|535 ft|400 ft|Add 400 ft AGL to ground elevation: 35+400=435 ft MSL. See 14 CFR 107.51.
+A survey site has ground elevation 120 ft MSL. What is the ordinary maximum aircraft altitude in MSL, assuming no other restrictions?|520 ft|620 ft|400 ft|Add 400 ft AGL to ground elevation: 120+400=520 ft MSL. See 14 CFR 107.51.
+A survey site has ground elevation 275 ft MSL. What is the ordinary maximum aircraft altitude in MSL, assuming no other restrictions?|675 ft|775 ft|400 ft|Add 400 ft AGL to ground elevation: 275+400=675 ft MSL. See 14 CFR 107.51.
+A survey site has ground elevation 640 ft MSL. What is the ordinary maximum aircraft altitude in MSL, assuming no other restrictions?|1040 ft|1140 ft|400 ft|Add 400 ft AGL to ground elevation: 640+400=1040 ft MSL. See 14 CFR 107.51.
+A survey site has ground elevation 1250 ft MSL. What is the ordinary maximum aircraft altitude in MSL, assuming no other restrictions?|1650 ft|1750 ft|400 ft|Add 400 ft AGL to ground elevation: 1250+400=1650 ft MSL. See 14 CFR 107.51.
+A survey site has ground elevation 2300 ft MSL. What is the ordinary maximum aircraft altitude in MSL, assuming no other restrictions?|2700 ft|2800 ft|400 ft|Add 400 ft AGL to ground elevation: 2300+400=2700 ft MSL. See 14 CFR 107.51.
+`);
+
+add('Airspace',`
+A chart shows a shelf floor of 1200 ft MSL. Terrain is 100 ft MSL. How high above terrain is the shelf floor?|1100 ft AGL|1300 ft AGL|1200 ft AGL|Subtract terrain elevation from shelf altitude: 1200-100=1100 ft AGL. Actual airspace boundaries must be checked.
+A chart shows a shelf floor of 1500 ft MSL. Terrain is 250 ft MSL. How high above terrain is the shelf floor?|1250 ft AGL|1750 ft AGL|1500 ft AGL|Subtract terrain elevation from shelf altitude: 1500-250=1250 ft AGL. Actual airspace boundaries must be checked.
+A chart shows a shelf floor of 2000 ft MSL. Terrain is 350 ft MSL. How high above terrain is the shelf floor?|1650 ft AGL|2350 ft AGL|2000 ft AGL|Subtract terrain elevation from shelf altitude: 2000-350=1650 ft AGL. Actual airspace boundaries must be checked.
+A chart shows a shelf floor of 2500 ft MSL. Terrain is 600 ft MSL. How high above terrain is the shelf floor?|1900 ft AGL|3100 ft AGL|2500 ft AGL|Subtract terrain elevation from shelf altitude: 2500-600=1900 ft AGL. Actual airspace boundaries must be checked.
+A chart shows a shelf floor of 3000 ft MSL. Terrain is 900 ft MSL. How high above terrain is the shelf floor?|2100 ft AGL|3900 ft AGL|3000 ft AGL|Subtract terrain elevation from shelf altitude: 3000-900=2100 ft AGL. Actual airspace boundaries must be checked.
+A chart shows a shelf floor of 4000 ft MSL. Terrain is 1200 ft MSL. How high above terrain is the shelf floor?|2800 ft AGL|5200 ft AGL|4000 ft AGL|Subtract terrain elevation from shelf altitude: 4000-1200=2800 ft AGL. Actual airspace boundaries must be checked.
+`);
+
+add('Weather',`
+A training METAR reports 09012G18KT. What does the gust value mean?|Gusts to 18 knots|Sustained wind 18 knots|Visibility 18 miles|The G group indicates gust speed; sustained wind is 12 knots from 090 degrees true.
+A training METAR reports 18012G22KT. What does the gust value mean?|Gusts to 22 knots|Sustained wind 22 knots|Visibility 22 miles|The G group indicates gust speed; sustained wind is 12 knots from 180 degrees true.
+A training METAR reports 27012G25KT. What does the gust value mean?|Gusts to 25 knots|Sustained wind 25 knots|Visibility 25 miles|The G group indicates gust speed; sustained wind is 12 knots from 270 degrees true.
+A training METAR reports 36012G28KT. What does the gust value mean?|Gusts to 28 knots|Sustained wind 28 knots|Visibility 28 miles|The G group indicates gust speed; sustained wind is 12 knots from 360 degrees true.
+`);
+
+add('Performance',`
+A drone weighs 8 lb before adding a 2 lb payload. What is its takeoff weight?|10 lb|6 lb|8 lb|Include everything onboard: 8+2=10 lb. Part 107 small UAS must weigh less than 55 lb.
+A drone weighs 12 lb before adding a 3 lb payload. What is its takeoff weight?|15 lb|9 lb|12 lb|Include everything onboard: 12+3=15 lb. Part 107 small UAS must weigh less than 55 lb.
+A drone weighs 20 lb before adding a 4 lb payload. What is its takeoff weight?|24 lb|16 lb|20 lb|Include everything onboard: 20+4=24 lb. Part 107 small UAS must weigh less than 55 lb.
+A drone weighs 40 lb before adding a 10 lb payload. What is its takeoff weight?|50 lb|30 lb|40 lb|Include everything onboard: 40+10=50 lb. Part 107 small UAS must weigh less than 55 lb.
+A drone weighs 48 lb before adding a 7 lb payload. What is its takeoff weight?|55 lb|41 lb|48 lb|Include everything onboard: 48+7=55 lb. Part 107 small UAS must weigh less than 55 lb.
+`);
+
+add('Operations',`
+A crew member notices a helicopter approaching the survey site. What is the priority?|Yield and avoid creating a collision hazard|Finish the mapping line|Maintain altitude regardless|Under 107.37 the small UAS must yield to other aircraft.
+A client pressures you to launch despite unsafe gusts. What should you do?|Delay or cancel the flight|Launch because the client accepts risk|Fly higher to avoid gusts|The remote PIC retains final authority and must assess operational risks.
+A battery is visibly swollen before launch. What is appropriate?|Remove it from service and follow manufacturer guidance|Fly until it is empty|Puncture the casing|A damaged battery can fail or ignite; do not use it.
+A mapping mission loses reliable navigation. What should guide your response?|The preplanned contingency procedure and safe aircraft control|Continue automatically regardless|Ignore the warning|Plan contingencies before launch and prioritize safety.
+A visual observer spots a hazard. What should happen?|Communicate it promptly to the pilot|Wait until landing|Take control without coordination|Effective crew communication supports collision avoidance and decision making.
+A pilot is fatigued after a long field shift. What is the best decision?|Assess fitness and postpone if impaired|Rely on automation alone|Ignore fatigue below 100 ft|Fatigue degrades judgment and reaction time; altitude does not remove the risk.
+`);
