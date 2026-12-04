@@ -113,3 +113,20 @@ A mapping mission loses reliable navigation. What should guide your response?|Th
 A visual observer spots a hazard. What should happen?|Communicate it promptly to the pilot|Wait until landing|Take control without coordination|Effective crew communication supports collision avoidance and decision making.
 A pilot is fatigued after a long field shift. What is the best decision?|Assess fitness and postpone if impaired|Rely on automation alone|Ignore fatigue below 100 ft|Fatigue degrades judgment and reaction time; altitude does not remove the risk.
 `);
+
+bank.push(["Regulations", "When must a remote pilot report a qualifying accident?", ["Within 10 calendar days", "Within 30 days", "Only at certificate renewal"], "\u00a7107.9 requires reporting within 10 calendar days for serious injury, loss of consciousness, or qualifying property damage."]);
+bank.push(["Regulations", "A person loses consciousness due to a drone accident. Is reporting required?", ["Yes", "Only if hospitalized", "Only if the drone is destroyed"], "Loss of consciousness independently triggers \u00a7107.9 reporting."]);
+bank.push(["Regulations", "Who has final authority over a Part 107 flight?", ["Remote pilot in command", "Client", "Visual observer"], "Under \u00a7107.19 the RPIC has final authority and responsibility."]);
+bank.push(["Airspace", "A shelf floor is 1,500 ft MSL and terrain is 100 ft MSL. What is its height above terrain?", ["1,400 ft", "1,600 ft", "1,500 ft"], "Subtract terrain elevation from MSL altitude."]);
+bank.push(["Airspace", "What does a dashed magenta boundary normally depict?", ["Class E surface area", "Class D", "Class B"], "Use the chart legend: dashed magenta denotes Class E surface areas."]);
+bank.push(["Airspace", "What does a dashed blue boundary normally depict?", ["Class D", "Class C", "Class G"], "Class D boundaries are normally dashed blue."]);
+bank.push(["Airspace", "Does a facility map grid showing 100 ft grant permission to fly?", ["No", "Yes, below 100 ft", "Yes, during daylight"], "Facility maps inform authorization decisions; they are not authorizations."]);
+bank.push(["Weather", "What does OVC008 indicate?", ["Overcast at 800 ft AGL", "Overcast at 8,000 ft MSL", "Visibility 8 miles"], "Cloud groups use hundreds of feet AGL."]);
+bank.push(["Weather", "What does 24015G25KT mean?", ["Wind from 240\u00b0 true at 15 knots gusting to 25", "Wind toward 240\u00b0 at 25 knots", "Wind from 240\u00b0 magnetic at 15 mph"], "METAR wind direction is true and speed is in knots."]);
+bank.push(["Weather", "What does TEMPO in a TAF indicate?", ["Temporary fluctuations", "Permanent change", "Observed temperature"], "TEMPO identifies temporary forecast conditions."]);
+bank.push(["Weather", "Which cloud layer defines the ceiling: SCT010 BKN025 OVC050?", ["2,500 ft AGL", "1,000 ft AGL", "5,000 ft AGL"], "The lowest broken or overcast layer defines the ceiling."]);
+bank.push(["Performance", "What happens to density altitude as temperature increases, other factors equal?", ["It increases", "It decreases", "It stays constant"], "Warmer air is less dense, increasing density altitude."]);
+bank.push(["Performance", "Why plan extra energy for a return into a headwind?", ["Lower groundspeed may increase return time", "Headwind always increases groundspeed", "Battery capacity doubles"], "A headwind reduces groundspeed for a given airspeed."]);
+bank.push(["Operations", "A client insists on launching despite unsafe winds. What should the RPIC do?", ["Delay or cancel", "Launch because the client accepts risk", "Transfer responsibility verbally"], "The RPIC remains responsible for safe operation."]);
+bank.push(["Operations", "A crew member spots a helicopter approaching. What is the priority?", ["Yield and avoid conflict", "Maintain mapping line", "Assume the helicopter will avoid the drone"], "Part 107 requires yielding right of way to other aircraft."]);
+bank.push(["Operations", "What should be done with a swollen lithium battery?", ["Remove from service and follow safe disposal guidance", "Charge at maximum rate", "Puncture it"], "Swelling indicates damage; follow manufacturer safety guidance."]);
