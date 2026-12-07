@@ -56,16 +56,16 @@ const curriculumV4 = [
   {
     "id": "AIR-AUTH-001",
     "topic": "Airspace",
-    "stem": "A facility map shows 100 ft at your proposed location in Class D airspace. Does that map alone authorize flight?",
+    "stem": "A facility map shows 100 ft AGL for your planned site within Class D. You intend to fly at 80 ft AGL. Does the grid alone authorize flight?",
     "choices": [
       "No, obtain applicable ATC authorization",
-      "Yes, below 100 ft",
-      "Yes, with landowner permission"
+      "Yes, because the requested height is below the grid value",
+      "Yes, if the RPIC has a current certificate and land access"
     ],
     "rationales": [
       "Facility map values inform authorization processing; they are not authorization.",
-      "Altitude alone does not satisfy controlled airspace authorization.",
-      "Landowner permission does not replace ATC authorization."
+      "A below-grid flight still needs applicable ATC authorization.",
+      "Certification and land access are separate requirements."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-107.41",
@@ -488,16 +488,16 @@ const curriculumV4 = [
   {
     "id": "AIR-SHELF-001",
     "topic": "Airspace",
-    "stem": "A fictional Class B shelf is labeled 100 over 30. What is its floor?",
+    "stem": "A fictional Class B shelf has standard limits labeled 100/30, with no plus notation. What is the floor?",
     "choices": [
       "3000 ft MSL",
-      "300 ft AGL",
+      "300 ft MSL",
       "10000 ft MSL"
     ],
     "rationales": [
       "Shelf numbers are hundreds of feet MSL; the lower number is the floor.",
-      "This uses the wrong scale and reference.",
-      "10000 ft is the ceiling."
+      "The lower figure is expressed in hundreds of feet MSL.",
+      "The upper figure is the ceiling."
     ],
     "correct": 0,
     "source": "https://aeronav.faa.gov/user_guide/cug-complete_20260122.pdf#page=16",
@@ -1134,16 +1134,16 @@ const curriculumV4 = [
   {
     "id": "REG-NIGHT-002",
     "topic": "Regulations",
-    "stem": "A qualified night pilot has compliant anti-collision lights but plans flight in Class D airspace. What else is required?",
+    "stem": "A night-qualified remote pilot plans a compliant night operation inside Class D, using compliant anti-collision lighting. Which additional airspace approval is required?",
     "choices": [
       "Prior ATC authorization",
-      "Nothing because night flight is allowed",
-      "Only permission from the property owner"
+      "A night-operation waiver instead of ATC authorization",
+      "A property-access agreement in place of ATC authorization"
     ],
     "rationales": [
       "Night eligibility does not replace airspace authorization.",
-      "Night rules and airspace rules are separate.",
-      "Property permission does not grant ATC authorization."
+      "Ordinary compliant night flight does not require a night waiver solely because it occurs at night; §107.41 still applies.",
+      "Property access is not airspace authorization."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-107.41",
@@ -1537,16 +1537,16 @@ const curriculumV4 = [
   {
     "id": "AIR-SYM-003",
     "topic": "Airspace",
-    "stem": "A sectional shows a shaded magenta transition boundary. What is its ordinary purpose?",
+    "stem": "A sectional uses a magenta transition vignette at an airspace boundary. What floor does that convention depict on its applicable side?",
     "choices": [
       "Class E beginning at 700 ft AGL on the applicable side of the vignette",
-      "Class E beginning at the surface everywhere",
-      "An automatic 700 ft drone authorization"
+      "Class E beginning at the surface",
+      "Class E beginning at 1,200 ft AGL"
     ],
     "rationales": [
       "The magenta vignette marks the 700 ft AGL floor; use its orientation, adjacent boundaries and effective-time annotations to locate the applicable area.",
-      "Dashed magenta denotes designated surface Class E areas.",
-      "Chart classification is not authorization."
+      "The dashed magenta convention depicts a Class E surface boundary, not a transition vignette.",
+      "A magenta transition vignette identifies a 700-ft floor rather than a 1,200-ft floor."
     ],
     "correct": 0,
     "source": "https://aeronav.faa.gov/user_guide/cug-complete_20260122.pdf#page=16",
@@ -1564,16 +1564,16 @@ const curriculumV4 = [
   {
     "id": "AIR-SHELF-002",
     "topic": "Airspace",
-    "stem": "A fictional Class C shelf is labeled 40/15. Terrain is 1,200 ft MSL. Your planned 300 ft AGL flight is inside the shelf footprint. What happens?",
+    "stem": "A fictional Class C shelf has ordinary limits 40/15, with no plus notation. The terrain beneath your drone is 1,200 ft MSL, and your proposed flight is at 300 ft AGL inside the lateral shelf boundary. Where is the aircraft?",
     "choices": [
       "The aircraft reaches the shelf floor at 1,500 ft MSL",
-      "The aircraft remains 1,200 ft below the shelf",
-      "The shelf starts at 4,000 ft MSL"
+      "The aircraft remains below the shelf because 300 is less than 1,500",
+      "The aircraft is at 1,200 ft MSL, below the shelf floor"
     ],
     "rationales": [
       "1,200 + 300 = 1,500 ft MSL; the lower label is the floor.",
-      "AGL cannot be compared directly with MSL.",
-      "4,000 ft is the ceiling."
+      "AGL and MSL cannot be compared directly; add local terrain elevation.",
+      "1,200 ft MSL is terrain elevation, not aircraft altitude."
     ],
     "correct": 0,
     "source": "https://aeronav.faa.gov/user_guide/cug-complete_20260122.pdf#page=16",
@@ -1591,16 +1591,16 @@ const curriculumV4 = [
   {
     "id": "AIR-E-001",
     "topic": "Airspace",
-    "stem": "An airport-designated Class E surface area contains your proposed flight. What does §107.41 require?",
+    "stem": "A flight will enter the lateral boundaries of an active Class E surface area designated for an airport. What does §107.41 require?",
     "choices": [
       "Prior ATC authorization",
-      "No authorization because it is Class E",
-      "Only landowner permission"
+      "No authorization if the aircraft stays below 400 ft AGL",
+      "An airport traffic advisory call in place of authorization"
     ],
     "rationales": [
       "Airport-designated surface Class E is included in §107.41.",
-      "Not all Class E is treated alike under this rule.",
-      "Land access does not replace ATC authorization."
+      "The altitude limit does not exempt entry into an airport-designated surface area.",
+      "A radio advisory call is not an issued ATC authorization."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-107.41",
@@ -1645,16 +1645,16 @@ const curriculumV4 = [
   {
     "id": "AIR-GRID-001",
     "topic": "Airspace",
-    "stem": "A fictional LAANC-enabled off-airport Class C grid shows 100 ft. You plan 200 ft AGL. What is the appropriate next action?",
+    "stem": "At a LAANC-enabled off-airport Class C site, the grid shows 100 ft AGL. Your requested maximum is 200 ft AGL. What is the appropriate action?",
     "choices": [
       "Request further coordination or adjust the mission and obtain authorization",
-      "Fly at 200 ft because it is below 400 ft",
-      "Fly at 100 ft without applying"
+      "Submit a routine 100-ft request and fly to 200 ft once it is approved",
+      "Submit a routine 200-ft request and treat submission as approval"
     ],
     "rationales": [
       "Above-grid requests may receive further coordination, not automatic approval.",
-      "400 ft is not a blanket authorization.",
-      "Even a below-grid operation needs authorization."
+      "An authorization for 100 ft does not permit 200 ft.",
+      "An above-grid request requires further coordination and approval before operation."
     ],
     "correct": 0,
     "source": "https://www.faa.gov/uas/getting_started/laanc",
@@ -1672,16 +1672,16 @@ const curriculumV4 = [
   {
     "id": "AIR-GRID-002",
     "topic": "Airspace",
-    "stem": "A controlled-airspace facility grid shows zero feet. What does that mean for a proposed off-airport Part 107 operation?",
+    "stem": "A LAANC-enabled off-airport site has a zero-foot facility grid. What does this mean for an otherwise eligible Part 107 operation?",
     "choices": [
       "No positive altitude is available for routine automatic approval based on that grid; request applicable coordination",
-      "All flight is permanently prohibited",
-      "You may fly at 400 ft"
+      "The grid itself prohibits all future requests for that location",
+      "A routine near-real-time positive-altitude approval is available if the request is below 400 ft"
     ],
     "rationales": [
       "A zero grid does not itself grant approval; eligible requests may be considered through further coordination.",
-      "Zero does not by itself establish a permanent prohibition.",
-      "400 ft is not permission."
+      "FAA permits eligible above-grid further-coordination requests including zero-foot grids.",
+      "A general ceiling does not provide routine automatic positive-altitude approval on a zero grid."
     ],
     "correct": 0,
     "source": "https://www.faa.gov/uas/getting_started/laanc",
@@ -1726,16 +1726,16 @@ const curriculumV4 = [
   {
     "id": "AIR-AUTH-003",
     "topic": "Airspace",
-    "stem": "A planned controlled-airspace flight is on airport property. Which application route does the FAA specify?",
+    "stem": "A contractor plans a small UAS operation on airport property within controlled airspace. Which FAA application route is specified for this operation?",
     "choices": [
       "FAADroneZone, with applicable airport coordination",
-      "Routine LAANC automatic approval",
-      "No application if the airport hires you"
+      "LAANC further coordination because the airport is LAANC-enabled",
+      "Routine LAANC approval if the proposed altitude is below the grid"
     ],
     "rationales": [
       "FAA guidance directs on-airport requests through DroneZone.",
-      "LAANC is not used for on-airport requests.",
-      "A contract is not airspace approval."
+      "FAA directs on-airport controlled-airspace requests through DroneZone regardless of LAANC availability.",
+      "A below-grid flight on the airport still follows the on-airport DroneZone process."
     ],
     "correct": 0,
     "source": "https://www.faa.gov/airports/new_entrants/on_airport_operations",
@@ -1753,16 +1753,16 @@ const curriculumV4 = [
   {
     "id": "AIR-AUTH-004",
     "topic": "Airspace",
-    "stem": "Your airport is not LAANC-enabled and you need controlled-airspace authorization. What is the ordinary application route?",
+    "stem": "Your intended controlled-airspace flight is at a facility not enabled for LAANC. What is the ordinary FAA airspace-authorization application route?",
     "choices": [
       "FAADroneZone manual authorization",
-      "Notify the airport by radio and depart",
-      "Use the nearest other airport's LAANC grid"
+      "Submit the request through the adjacent airport's LAANC coverage",
+      "Obtain airport management consent instead of FAA authorization"
     ],
     "rationales": [
       "The FAA offers a manual application process.",
-      "Notification is not an issued authorization.",
-      "Another airport's grid does not grant access."
+      "An adjacent facility's coverage cannot substitute for the appropriate authorization.",
+      "Airport management consent alone does not satisfy §107.41."
     ],
     "correct": 0,
     "source": "https://www.faa.gov/uas/getting_started/laanc",
@@ -1780,16 +1780,16 @@ const curriculumV4 = [
   {
     "id": "AIR-AUTH-005",
     "topic": "Airspace",
-    "stem": "A pilot submits a further-coordination request but has no approval by the scheduled flight time. What should the pilot do?",
+    "stem": "Your above-grid further-coordination request is pending at the scheduled launch time. You have no other applicable airspace authorization. What should you do?",
     "choices": [
       "Do not begin the operation requiring authorization",
-      "Fly because submission is proof of permission",
-      "Fly at the requested altitude if the client agrees"
+      "Fly at the requested height because the application was submitted at least 72 hours ahead",
+      "Fly below the grid altitude without obtaining a separate applicable authorization"
     ],
     "rationales": [
       "Approval is required before entering applicable airspace.",
-      "A pending request is not authorization.",
-      "A client cannot grant ATC authorization."
+      "The advance submission requirement is not a guarantee of approval.",
+      "The facility grid alone does not authorize a below-grid flight."
     ],
     "correct": 0,
     "source": "https://www.faa.gov/uas/getting_started/laanc",
@@ -1971,16 +1971,16 @@ const curriculumV4 = [
   {
     "id": "AIR-SUA-003",
     "topic": "Airspace",
-    "stem": "A chart shows an MOA near the survey site. What should you do?",
+    "stem": "An MOA is charted near your survey volume. What should guide the decision about operating there?",
     "choices": [
       "Check its altitude limits, activity status and associated hazards before deciding",
-      "Treat every MOA as a prohibited area",
-      "Ignore it because drone flight is below 400 ft"
+      "Assume the activity is inactive because the flight is below 400 ft AGL",
+      "Use the published schedule as conclusive proof that no military activity is occurring"
     ],
     "rationales": [
       "MOAs can involve hazardous military activity and changing status.",
-      "MOAs are not automatically prohibited areas.",
-      "Low altitude does not eliminate nearby traffic risk."
+      "Low altitude does not eliminate military activity or other hazards.",
+      "Schedules may change; obtain current status and evaluate actual dimensions."
     ],
     "correct": 0,
     "source": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_4.html",
@@ -1998,16 +1998,16 @@ const curriculumV4 = [
   {
     "id": "AIR-SUA-004",
     "topic": "Airspace",
-    "stem": "Which source helps identify a temporary restricted area or temporary MOA absent from a printed sectional?",
+    "stem": "A temporary MOA may overlap your proposed route but is not depicted on your printed sectional. Which information should you consult?",
     "choices": [
       "Current NOTAMs and FAA SUA information",
-      "Only the printed chart",
-      "Only the drone's battery display"
+      "Only the sectional's charted permanent SUA schedule",
+      "Only the airport facility-map altitude grid"
     ],
     "rationales": [
       "Temporary areas may not appear on printed charts.",
-      "A dated chart alone is insufficient.",
-      "Battery status does not establish airspace status."
+      "A temporary MOA may not be charted; check domestic notices, current SUA status and relevant NOTAMs.",
+      "Facility grids do not establish temporary SUA status."
     ],
     "correct": 0,
     "source": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_4.html",
@@ -2025,16 +2025,16 @@ const curriculumV4 = [
   {
     "id": "AIR-TFR-002",
     "topic": "Airspace",
-    "stem": "What information should you obtain from the actual TFR notice?",
+    "stem": "A TFR notice may affect your planned survey. Which information must be evaluated before deciding whether the flight is allowed?",
     "choices": [
       "Its geographic limits, altitude, effective period and applicable restrictions",
-      "Only the center point",
-      "Only the name of the event"
+      "Only the lateral radius and center point",
+      "Only the effective time and event name"
     ],
     "rationales": [
       "All listed dimensions and conditions matter.",
-      "A center point does not define the affected volume.",
-      "The event name is insufficient."
+      "The altitude limits, effective time and restrictions also matter.",
+      "The geographic volume and specific restrictions must also be evaluated."
     ],
     "correct": 0,
     "source": "https://www.faa.gov/uas/getting_started/where_can_i_fly/airspace_restrictions/tfr",
