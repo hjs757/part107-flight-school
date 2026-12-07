@@ -1949,9 +1949,9 @@ const curriculumV4 = [
       "Use a facility grid as permission to enter"
     ],
     "rationales": [
-      "Restricted areas may contain hazards and require agency permission.",
-      "Ordinary altitude limits do not override restrictions.",
-      "A facility grid is not permission."
+      "Under §107.45, obtain permission from the using or controlling agency, as appropriate, before operating within applicable prohibited or restricted airspace.",
+      "The ordinary altitude ceiling does not override the airspace restriction.",
+      "A facility map is not agency permission to enter restricted airspace."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-107.45",
@@ -1963,7 +1963,9 @@ const curriculumV4 = [
       "date": "2026-12-07",
       "asOf": "2026-12-03",
       "state": "regulatory-text-checked",
-      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending",
+      "lastFocusedCheck": "2026-12-07",
+      "focusedCheckScope": "Direct section retrieved; stem, key, distractor explanations refined or confirmed; independent approval pending."
     }
   },
   {
@@ -2057,12 +2059,12 @@ const curriculumV4 = [
       "Fly below the facility grid without checking"
     ],
     "rationales": [
-      "Separate restrictions must be satisfied.",
-      "Prior authorization does not automatically override a TFR.",
-      "Grid altitude is not permission."
+      "Section 107.47 requires RPIC compliance with the applicable restrictions under §§91.137–91.145 and 99.7. An existing airspace authorization does not by itself satisfy those restrictions.",
+      "An earlier controlled-airspace authorization is not automatically permission to operate contrary to a new TFR.",
+      "A facility map altitude does not establish compliance with a flight restriction."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/uas/getting_started/where_can_i_fly/airspace_restrictions/tfr",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.47",
     "acsTask": "UA.II.A",
     "status": "draft-review",
     "acsKnowledge": "UA.II.A.K3",
@@ -2071,7 +2073,9 @@ const curriculumV4 = [
       "date": "2026-12-07",
       "state": "guidance-checked",
       "reference": "FAA operating restrictions and 107.47",
-      "scope": "keyed answer and distractors reviewed against retrieved guidance; independent approval pending"
+      "scope": "keyed answer and distractors reviewed against retrieved guidance; independent approval pending",
+      "lastFocusedCheck": "2026-12-07",
+      "focusedCheckScope": "Direct section retrieved; stem, key, distractor explanations refined or confirmed; independent approval pending."
     }
   },
   {
@@ -2482,16 +2486,16 @@ const curriculumV4 = [
   {
     "id": "OPS-FIT-001",
     "topic": "Operations",
-    "stem": "A visual observer has a condition that interferes with safe participation. What should the crew do?",
+    "stem": "A designated visual observer knows a physical or mental condition would interfere with safe operation. What should the crew do?",
     "choices": [
       "Replace the observer or postpone until safe participation is possible",
       "Continue because only the RPIC must be fit",
       "Ask the observer to conceal the condition"
     ],
     "rationales": [
-      "Fitness requirements also apply to the observer.",
-      "The rule is not limited to the RPIC.",
-      "Concealment cannot mitigate impairment."
+      "Under §107.17, a person with a known or reasonably apparent interfering physical or mental condition must not manipulate controls, act as RPIC or VO, or directly participate. Replace the observer if appropriate, or postpone.",
+      "The prohibition applies to more than the remote pilot.",
+      "Concealing the condition does not remove the safety risk or the regulatory prohibition."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-107.17",
@@ -2503,7 +2507,9 @@ const curriculumV4 = [
       "date": "2026-12-07",
       "asOf": "2026-12-03",
       "state": "regulatory-text-checked",
-      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending",
+      "lastFocusedCheck": "2026-12-07",
+      "focusedCheckScope": "Direct section retrieved; stem, key, distractor explanations refined or confirmed; independent approval pending."
     }
   },
   {
