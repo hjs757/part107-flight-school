@@ -500,31 +500,43 @@ const curriculumV4 = [
       "10000 ft is the ceiling."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/",
+    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20260122.pdf#page=16",
     "acsTask": "UA.II.A",
     "status": "draft-review",
     "acsKnowledge": "UA.II.A.K1a",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "chart-text-checked",
+      "reference": "FAA Chart Users' Guide Jan 22 2026, pp. 15–17 and 26–27, indexed text; screenshots inaccessible",
+      "scope": "Editorial check of stem, keyed answer and distractors; independent approval pending"
+    }
   },
   {
     "id": "AIR-ALT-001",
     "topic": "Airspace",
-    "stem": "Terrain is 1200 ft MSL and the aircraft is 300 ft AGL. What altitude is it at MSL?",
+    "stem": "At the aircraft's location, terrain elevation is 1,200 ft MSL and the aircraft is 300 ft above that terrain. What is its altitude in feet MSL?",
     "choices": [
       "1500 ft",
       "900 ft",
       "300 ft"
     ],
     "rationales": [
-      "Add height above terrain to terrain elevation.",
+      "For the same location and vertical reference, 1,200 + 300 = 1,500 ft MSL.",
       "Subtracting reverses the conversion.",
       "300 ft is the height AGL."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/",
+    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20260122.pdf#page=11",
     "acsTask": "UA.II.A",
     "status": "draft-review",
-    "acsMappingStatus": "task-only"
+    "acsMappingStatus": "task-only",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "chart-text-checked",
+      "reference": "FAA Chart Users' Guide Jan 22 2026, p. 11, obstacle labels; screenshot unavailable",
+      "scope": "Editorial check of stem, keyed answer and distractors; independent approval pending"
+    }
   },
   {
     "id": "AIR-MEF-001",
@@ -536,16 +548,22 @@ const curriculumV4 = [
       "A guaranteed safe drone altitude"
     ],
     "rationales": [
-      "MEFs summarize elevation information using chart conventions.",
+      "MEFs account for the highest known terrain or obstacles in a chart quadrangle, add applicable allowances, and round upward to hundreds of feet MSL. They are not guaranteed clearance altitudes.",
       "Authorization is separate.",
       "MEFs are not a guarantee of clearance or legality."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/",
+    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20260122.pdf#page=12",
     "acsTask": "UA.V.B",
     "status": "draft-review",
     "acsKnowledge": "UA.V.B.K6a",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "chart-text-checked",
+      "reference": "FAA Chart Users' Guide Jan 22 2026, p. 12, MEF text and notation; screenshot unavailable",
+      "scope": "Editorial check of stem, keyed answer and distractors; independent approval pending"
+    }
   },
   {
     "id": "AIR-TFR-001",
@@ -670,11 +688,17 @@ const curriculumV4 = [
       "Density altitude accounts for nonstandard temperature."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
+    "source": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=29",
     "acsTask": "UA.III.B",
     "status": "draft-review",
     "acsKnowledge": "UA.III.B.K1a",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "handbook-checked",
+      "reference": "FAA-G-8082-22 Aug 2016, printed p. 21 (PDF p. 29), visual and text review",
+      "scope": "Editorial check of stem, keyed answer and distractors; independent approval pending"
+    }
   },
   {
     "id": "PER-CG-001",
@@ -691,32 +715,44 @@ const curriculumV4 = [
       "Weight and distribution both matter."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
+    "source": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=37",
     "acsTask": "UA.IV.A",
     "status": "draft-review",
     "acsKnowledge": "UA.IV.A.K1b",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "handbook-checked",
+      "reference": "FAA-G-8082-22 Aug 2016, printed p. 29 (PDF p. 37), visual and text review",
+      "scope": "Editorial check of stem, keyed answer and distractors; independent approval pending"
+    }
   },
   {
     "id": "PER-WIND-001",
     "topic": "Performance",
-    "stem": "A drone holds 20 kt airspeed into a direct 25 kt headwind. What is its signed forward groundspeed?",
+    "stem": "A drone maintains a true airspeed of 20 kt directly into a steady 25 kt headwind. Taking the intended upwind direction as positive, what is its signed ground-velocity component along that direction?",
     "choices": [
       "−5 kt",
       "5 kt forward",
       "45 kt forward"
     ],
     "rationales": [
-      "20 − 25 = −5 kt; no positive forward progress.",
-      "The negative sign indicates backward movement in this simplified model.",
-      "Adding models a tailwind, not a headwind."
+      "20 − 25 = −5 kt: it moves downwind at a groundspeed of 5 kt, not forward toward its intended destination.",
+      "5 kt is the magnitude, but the motion is downwind (negative), not forward.",
+      "Adding the wind would describe a direct tailwind rather than this headwind."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
+    "source": "https://www.faa.gov/air_traffic/publications/atpubs/aip_html/part2_enr_section_1.5.html",
     "acsTask": "UA.III.B",
     "status": "draft-review",
     "acsKnowledge": "UA.III.B.K1b",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "guidance-checked",
+      "reference": "FAA AIP ENR 1.5 wind effect; simplified one-dimensional velocity arithmetic independently checked",
+      "scope": "Editorial check of stem, keyed answer and distractors; independent approval pending"
+    }
   },
   {
     "id": "PER-RESERVE-001",
@@ -728,15 +764,21 @@ const curriculumV4 = [
       "To permit exceeding manufacturer limits"
     ],
     "rationales": [
-      "Reserve provides margin for changing conditions and recovery.",
+      "A reserve is a planning margin for changing conditions and contingencies. Section 107.49 requires sufficient available power for the intended operation; it does not prescribe a universal battery reserve percentage.",
       "Actual endurance depends on many variables.",
       "Reserve does not override limits."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.49",
     "acsTask": "UA.IV.A",
     "status": "draft-review",
-    "acsMappingStatus": "task-only"
+    "acsMappingStatus": "task-only",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "guidance-checked",
+      "reference": "§107.49(d) sufficient available power and (b) contingency planning; reserve is a planning practice, not fixed regulatory percentage",
+      "scope": "Editorial check of stem, keyed answer and distractors; independent approval pending"
+    }
   },
   {
     "id": "PER-DA-001",
@@ -753,11 +795,17 @@ const curriculumV4 = [
       "Manufacturer limits still apply."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
+    "source": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch07.pdf#page=2",
     "acsTask": "UA.III.B",
     "status": "draft-review",
     "acsKnowledge": "UA.III.B.K1a",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "handbook-checked",
+      "reference": "FAA helicopter handbook ch. 7 indexed passage; FAA-G-8082-22 printed pp. 21–22 visually checked for density and performance; aircraft-specific caveat",
+      "scope": "Editorial check of stem, keyed answer and distractors; independent approval pending"
+    }
   },
   {
     "id": "OPS-FATIGUE-001",
@@ -801,11 +849,17 @@ const curriculumV4 = [
       "Certification is not the category for a deadline."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
+    "source": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=63",
     "acsTask": "UA.V.D",
     "status": "draft-review",
     "acsKnowledge": "UA.V.D.K5",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "handbook-checked",
+      "reference": "FAA-G-8082-22 printed pp. 55–56 (PDF pp. 63–64), visually inspected",
+      "scope": "Editorial check of stem, keyed answer and distractors; independent approval pending"
+    }
   },
   {
     "id": "OPS-LOST-001",
@@ -1441,11 +1495,17 @@ const curriculumV4 = [
       "Solid blue normally denotes Class B."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/",
+    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20260122.pdf#page=16",
     "acsTask": "UA.II.A",
     "status": "draft-review",
     "acsKnowledge": "UA.II.A.K1b",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "chart-text-checked",
+      "reference": "FAA Chart Users' Guide Jan 22 2026, pp. 15–17 and 26–27, indexed text; screenshots inaccessible",
+      "scope": "Editorial check of stem, keyed answer and distractors; independent approval pending"
+    }
   },
   {
     "id": "AIR-SYM-002",
@@ -1462,32 +1522,44 @@ const curriculumV4 = [
       "Class G is not depicted by dashed blue."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/",
+    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20260122.pdf#page=16",
     "acsTask": "UA.II.A",
     "status": "draft-review",
     "acsKnowledge": "UA.II.A.K1c",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "chart-text-checked",
+      "reference": "FAA Chart Users' Guide Jan 22 2026, pp. 15–17 and 26–27, indexed text; screenshots inaccessible",
+      "scope": "Editorial check of stem, keyed answer and distractors; independent approval pending"
+    }
   },
   {
     "id": "AIR-SYM-003",
     "topic": "Airspace",
     "stem": "A sectional shows a shaded magenta transition boundary. What is its ordinary purpose?",
     "choices": [
-      "Class E beginning at 700 ft AGL on the shaded side",
+      "Class E beginning at 700 ft AGL on the applicable side of the vignette",
       "Class E beginning at the surface everywhere",
       "An automatic 700 ft drone authorization"
     ],
     "rationales": [
-      "The vignette ordinarily marks a 700 ft AGL Class E floor on the shaded side.",
+      "The magenta vignette marks the 700 ft AGL floor; use its orientation, adjacent boundaries and effective-time annotations to locate the applicable area.",
       "Dashed magenta denotes designated surface Class E areas.",
       "Chart classification is not authorization."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/",
+    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20260122.pdf#page=16",
     "acsTask": "UA.II.A",
     "status": "draft-review",
     "acsKnowledge": "UA.II.A.K1d",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "chart-text-checked",
+      "reference": "FAA Chart Users' Guide Jan 22 2026, pp. 15–17 and 26–27, indexed text; screenshots inaccessible",
+      "scope": "Editorial check of stem, keyed answer and distractors; independent approval pending"
+    }
   },
   {
     "id": "AIR-SHELF-002",
@@ -1504,11 +1576,17 @@ const curriculumV4 = [
       "4,000 ft is the ceiling."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/",
+    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20260122.pdf#page=16",
     "acsTask": "UA.II.A",
     "status": "draft-review",
     "acsKnowledge": "UA.II.A.K1b",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "chart-text-checked",
+      "reference": "FAA Chart Users' Guide Jan 22 2026, pp. 15–17 and 26–27, indexed text; screenshots inaccessible",
+      "scope": "Editorial check of stem, keyed answer and distractors; independent approval pending"
+    }
   },
   {
     "id": "AIR-E-001",
@@ -1741,11 +1819,17 @@ const curriculumV4 = [
       "The digits represent hundreds of feet."
     ],
     "correct": 0,
-    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20250612.pdf#page=12",
+    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20260122.pdf#page=12",
     "acsTask": "UA.V.B",
     "status": "draft-review",
     "acsKnowledge": "UA.V.B.K6a",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "chart-text-checked",
+      "reference": "FAA Chart Users' Guide Jan 22 2026, p. 12, MEF text and notation; screenshot unavailable",
+      "scope": "Editorial check of stem, keyed answer and distractors; independent approval pending"
+    }
   },
   {
     "id": "AIR-MEF-003",
@@ -1757,16 +1841,22 @@ const curriculumV4 = [
       "The airport elevation at the center of the quadrant"
     ],
     "rationales": [
-      "It is a quadrant-wide elevation reference with allowances.",
+      "The figure incorporates known elevation data and applicable allowances, rounded upward to the next hundred feet. It is not an independently field-verified clearance altitude.",
       "It does not grant flight permission.",
       "It is not tied to a single airport."
     ],
     "correct": 0,
-    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20250612.pdf#page=12",
+    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20260122.pdf#page=12",
     "acsTask": "UA.V.B",
     "status": "draft-review",
     "acsKnowledge": "UA.V.B.K6a",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "chart-text-checked",
+      "reference": "FAA Chart Users' Guide Jan 22 2026, p. 12, MEF text and notation; screenshot unavailable",
+      "scope": "Editorial check of stem, keyed answer and distractors; independent approval pending"
+    }
   },
   {
     "id": "AIR-OBS-001",
@@ -1783,11 +1873,17 @@ const curriculumV4 = [
       "460 is the implied ground elevation MSL."
     ],
     "correct": 0,
-    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20250612.pdf#page=11",
+    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20260122.pdf#page=11",
     "acsTask": "UA.V.B",
     "status": "draft-review",
     "acsKnowledge": "UA.V.B.K6a",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "chart-text-checked",
+      "reference": "FAA Chart Users' Guide Jan 22 2026, p. 11, obstacle labels; screenshot unavailable",
+      "scope": "Editorial check of stem, keyed answer and distractors; independent approval pending"
+    }
   },
   {
     "id": "AIR-OBS-002",
@@ -1804,11 +1900,17 @@ const curriculumV4 = [
       "320 is the height above ground."
     ],
     "correct": 0,
-    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20250612.pdf#page=11",
+    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20260122.pdf#page=11",
     "acsTask": "UA.V.B",
     "status": "draft-review",
     "acsKnowledge": "UA.V.B.K6a",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "chart-text-checked",
+      "reference": "FAA Chart Users' Guide Jan 22 2026, p. 11, obstacle labels; screenshot unavailable",
+      "scope": "Editorial check of stem, keyed answer and distractors; independent approval pending"
+    }
   },
   {
     "id": "AIR-SUA-001",
@@ -2014,11 +2116,17 @@ const curriculumV4 = [
       "Registration is unrelated."
     ],
     "correct": 0,
-    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20250612.pdf#page=21",
+    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20260122.pdf#page=21",
     "acsTask": "UA.V.B",
     "status": "draft-review",
     "acsKnowledge": "UA.V.B.K6a",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "chart-text-checked",
+      "reference": "FAA Chart Users' Guide Jan 22 2026, p. 21, CT primary VHF frequency; indexed text",
+      "scope": "Editorial check of stem, keyed answer and distractors; independent approval pending"
+    }
   },
   {
     "id": "OPS-CTAF-001",
@@ -2413,11 +2521,17 @@ const curriculumV4 = [
       "METAR describes weather observations."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
+    "source": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=63",
     "acsTask": "UA.V.E",
     "status": "draft-review",
     "acsKnowledge": "UA.V.E.K7",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "handbook-checked",
+      "reference": "FAA-G-8082-22 printed pp. 55–56 (PDF pp. 63–64), visually inspected",
+      "scope": "Editorial check of stem, keyed answer and distractors; independent approval pending"
+    }
   },
   {
     "id": "OPS-ATT-001",
@@ -2434,11 +2548,17 @@ const curriculumV4 = [
       "Anti-authority involves rejecting rules or guidance."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
+    "source": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=62",
     "acsTask": "UA.V.D",
     "status": "draft-review",
     "acsKnowledge": "UA.V.D.K4",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "handbook-checked",
+      "reference": "FAA-G-8082-22 printed p. 54 (PDF p. 62), Figure 10-2 visually inspected",
+      "scope": "Editorial check of stem, keyed answer and distractors; independent approval pending"
+    }
   },
   {
     "id": "OPS-ATT-002",
@@ -2455,11 +2575,17 @@ const curriculumV4 = [
       "Impulsivity is acting too quickly."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
+    "source": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=62",
     "acsTask": "UA.V.D",
     "status": "draft-review",
     "acsKnowledge": "UA.V.D.K4",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "handbook-checked",
+      "reference": "FAA-G-8082-22 printed p. 54 (PDF p. 62), Figure 10-2 visually inspected",
+      "scope": "Editorial check of stem, keyed answer and distractors; independent approval pending"
+    }
   },
   {
     "id": "OPS-ATT-003",
@@ -2476,11 +2602,17 @@ const curriculumV4 = [
       "Resignation is giving up."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
+    "source": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=62",
     "acsTask": "UA.V.D",
     "status": "draft-review",
     "acsKnowledge": "UA.V.D.K4",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "handbook-checked",
+      "reference": "FAA-G-8082-22 printed p. 54 (PDF p. 62), Figure 10-2 visually inspected",
+      "scope": "Editorial check of stem, keyed answer and distractors; independent approval pending"
+    }
   },
   {
     "id": "OPS-CRM-001",
@@ -2497,11 +2629,17 @@ const curriculumV4 = [
       "Certification does not eliminate blind spots."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
+    "source": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=61",
     "acsTask": "UA.V.D",
     "status": "draft-review",
     "acsKnowledge": "UA.V.D.K2",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "handbook-checked",
+      "reference": "FAA-G-8082-22 printed p. 53 (PDF p. 61), CRM section visually inspected",
+      "scope": "Editorial check of stem, keyed answer and distractors; independent approval pending"
+    }
   },
   {
     "id": "OPS-ABORT-001",
