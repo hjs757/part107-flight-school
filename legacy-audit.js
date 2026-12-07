@@ -2257,5 +2257,921 @@ const legacyAudit = [
     "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
     "editorialReview": "2026-12-07",
     "revised": true
+  },
+  {
+    "id": 30,
+    "topic": "Weather",
+    "concept": "metar-wind-direction",
+    "disposition": "exam-candidate",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "editorial review; NOAA AWC/NWS, FAA AIM or applicable regulatory guidance; no independent signoff",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 31,
+    "topic": "Weather",
+    "concept": "metar-visibility",
+    "disposition": "exam-candidate",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "editorial review; NOAA AWC/NWS, FAA AIM or applicable regulatory guidance; no independent signoff",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 32,
+    "topic": "Weather",
+    "concept": "broken-layer",
+    "disposition": "exam-candidate",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "editorial review; NOAA AWC/NWS, FAA AIM or applicable regulatory guidance; no independent signoff",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 33,
+    "topic": "Weather",
+    "concept": "overcast-layer",
+    "disposition": "exam-candidate",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "editorial review; NOAA AWC/NWS, FAA AIM or applicable regulatory guidance; no independent signoff",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 34,
+    "topic": "Weather",
+    "concept": "ceiling-definition",
+    "disposition": "exam-candidate",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "editorial review; NOAA AWC/NWS, FAA AIM or applicable regulatory guidance; no independent signoff",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 35,
+    "topic": "Weather",
+    "concept": "temperature-dewpoint",
+    "disposition": "exam-candidate",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "editorial review; NOAA AWC/NWS, FAA AIM or applicable regulatory guidance; no independent signoff",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 36,
+    "topic": "Weather",
+    "concept": "dewpoint-saturation",
+    "disposition": "exam-candidate",
+    "source": "https://www.weather.gov/lmk/fog_tutorial",
+    "reviewScope": "editorial review; NOAA AWC/NWS, FAA AIM or applicable regulatory guidance; no independent signoff",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 37,
+    "topic": "Weather",
+    "concept": "taf-purpose",
+    "disposition": "exam-candidate",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "editorial review; NOAA AWC/NWS, FAA AIM or applicable regulatory guidance; no independent signoff",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 38,
+    "topic": "Weather",
+    "concept": "wind-group",
+    "disposition": "exam-candidate",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "editorial review; NOAA AWC/NWS, FAA AIM or applicable regulatory guidance; no independent signoff",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 39,
+    "topic": "Weather",
+    "concept": "microburst",
+    "disposition": "exam-candidate",
+    "source": "https://www.faa.gov/Air_traffic/publications/atpubs/aim_html/chap7_section_1.html",
+    "reviewScope": "editorial review; NOAA AWC/NWS, FAA AIM or applicable regulatory guidance; no independent signoff",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 40,
+    "topic": "Weather",
+    "concept": "density-altitude",
+    "disposition": "exam-candidate",
+    "source": "https://www.faa.gov/regulationspolicies/handbooksmanuals/aviation/faa-h-8083-28b-aviation-weather-handbook",
+    "reviewScope": "editorial physics check; handbook landing page located, chapter review pending",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 41,
+    "topic": "Weather",
+    "concept": "thunderstorm-code",
+    "disposition": "exam-candidate",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "editorial review; NOAA AWC/NWS, FAA AIM or applicable regulatory guidance; no independent signoff",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 42,
+    "topic": "Weather",
+    "concept": "mist-code",
+    "disposition": "exam-candidate",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "editorial review; NOAA AWC/NWS, FAA AIM or applicable regulatory guidance; no independent signoff",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 43,
+    "topic": "Weather",
+    "concept": "utc",
+    "disposition": "exam-candidate",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "editorial review; NOAA AWC/NWS, FAA AIM or applicable regulatory guidance; no independent signoff",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 84,
+    "topic": "Weather",
+    "concept": "gust-decode",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 85,
+    "topic": "Weather",
+    "concept": "gust-decode",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 86,
+    "topic": "Weather",
+    "concept": "gust-decode",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 87,
+    "topic": "Weather",
+    "concept": "gust-decode",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 106,
+    "topic": "Weather",
+    "concept": "overcast-layer",
+    "disposition": "duplicate-practice",
+    "representative": 33,
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "editorial review; NOAA AWC/NWS, FAA AIM or applicable regulatory guidance; no independent signoff",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 107,
+    "topic": "Weather",
+    "concept": "wind-group",
+    "disposition": "duplicate-practice",
+    "representative": 38,
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "editorial review; NOAA AWC/NWS, FAA AIM or applicable regulatory guidance; no independent signoff",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 108,
+    "topic": "Weather",
+    "concept": "tempo",
+    "disposition": "exam-candidate",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "editorial review; NOAA AWC/NWS, FAA AIM or applicable regulatory guidance; no independent signoff",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 109,
+    "topic": "Weather",
+    "concept": "ceiling-decoding",
+    "disposition": "exam-candidate",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "editorial review; NOAA AWC/NWS, FAA AIM or applicable regulatory guidance; no independent signoff",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 163,
+    "topic": "Weather",
+    "concept": "cloud-separation",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 164,
+    "topic": "Weather",
+    "concept": "cloud-separation",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 165,
+    "topic": "Weather",
+    "concept": "cloud-separation",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 166,
+    "topic": "Weather",
+    "concept": "cloud-separation",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 167,
+    "topic": "Weather",
+    "concept": "cloud-separation",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 168,
+    "topic": "Weather",
+    "concept": "cloud-separation",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 169,
+    "topic": "Weather",
+    "concept": "cloud-separation",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 170,
+    "topic": "Weather",
+    "concept": "cloud-separation",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 171,
+    "topic": "Weather",
+    "concept": "cloud-separation",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 172,
+    "topic": "Weather",
+    "concept": "cloud-separation",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 173,
+    "topic": "Weather",
+    "concept": "cloud-separation",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 174,
+    "topic": "Weather",
+    "concept": "cloud-separation",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 175,
+    "topic": "Weather",
+    "concept": "cloud-separation",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 176,
+    "topic": "Weather",
+    "concept": "cloud-separation",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 177,
+    "topic": "Weather",
+    "concept": "cloud-separation",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 178,
+    "topic": "Weather",
+    "concept": "cloud-separation",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 179,
+    "topic": "Weather",
+    "concept": "cloud-separation",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 180,
+    "topic": "Weather",
+    "concept": "cloud-separation",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 181,
+    "topic": "Weather",
+    "concept": "cloud-separation",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 182,
+    "topic": "Weather",
+    "concept": "cloud-separation",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 183,
+    "topic": "Weather",
+    "concept": "cloud-separation",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 184,
+    "topic": "Weather",
+    "concept": "cloud-separation",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 185,
+    "topic": "Weather",
+    "concept": "cloud-separation",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 186,
+    "topic": "Weather",
+    "concept": "cloud-separation",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 187,
+    "topic": "Weather",
+    "concept": "dewpoint-spread",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 188,
+    "topic": "Weather",
+    "concept": "dewpoint-spread",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 189,
+    "topic": "Weather",
+    "concept": "dewpoint-spread",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 190,
+    "topic": "Weather",
+    "concept": "dewpoint-spread",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 191,
+    "topic": "Weather",
+    "concept": "dewpoint-spread",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 192,
+    "topic": "Weather",
+    "concept": "dewpoint-spread",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 193,
+    "topic": "Weather",
+    "concept": "dewpoint-spread",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 194,
+    "topic": "Weather",
+    "concept": "dewpoint-spread",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 195,
+    "topic": "Weather",
+    "concept": "dewpoint-spread",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 196,
+    "topic": "Weather",
+    "concept": "dewpoint-spread",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 197,
+    "topic": "Weather",
+    "concept": "dewpoint-spread",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 198,
+    "topic": "Weather",
+    "concept": "dewpoint-spread",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 199,
+    "topic": "Weather",
+    "concept": "dewpoint-spread",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 200,
+    "topic": "Weather",
+    "concept": "dewpoint-spread",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 201,
+    "topic": "Weather",
+    "concept": "dewpoint-spread",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 202,
+    "topic": "Weather",
+    "concept": "dewpoint-spread",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 203,
+    "topic": "Weather",
+    "concept": "dewpoint-spread",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 204,
+    "topic": "Weather",
+    "concept": "dewpoint-spread",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 205,
+    "topic": "Weather",
+    "concept": "gust-decode",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 206,
+    "topic": "Weather",
+    "concept": "gust-decode",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 207,
+    "topic": "Weather",
+    "concept": "gust-decode",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 208,
+    "topic": "Weather",
+    "concept": "gust-decode",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 209,
+    "topic": "Weather",
+    "concept": "gust-decode",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 210,
+    "topic": "Weather",
+    "concept": "gust-decode",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 211,
+    "topic": "Weather",
+    "concept": "gust-decode",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 212,
+    "topic": "Weather",
+    "concept": "gust-decode",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 213,
+    "topic": "Weather",
+    "concept": "gust-decode",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 214,
+    "topic": "Weather",
+    "concept": "gust-decode",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 215,
+    "topic": "Weather",
+    "concept": "gust-decode",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 216,
+    "topic": "Weather",
+    "concept": "gust-decode",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 217,
+    "topic": "Weather",
+    "concept": "gust-decode",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 218,
+    "topic": "Weather",
+    "concept": "gust-decode",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 219,
+    "topic": "Weather",
+    "concept": "gust-decode",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 220,
+    "topic": "Weather",
+    "concept": "gust-decode",
+    "disposition": "drill-only",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "key independently recalculated or decoded; fictional examples",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 325,
+    "topic": "Weather",
+    "concept": "variable-wind",
+    "disposition": "exam-candidate",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "editorial review; NOAA AWC/NWS, FAA AIM or applicable regulatory guidance; no independent signoff",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 326,
+    "topic": "Weather",
+    "concept": "overcast-layer",
+    "disposition": "duplicate-practice",
+    "representative": 33,
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "editorial review; NOAA AWC/NWS, FAA AIM or applicable regulatory guidance; no independent signoff",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 327,
+    "topic": "Weather",
+    "concept": "thunderstorm-code",
+    "disposition": "duplicate-practice",
+    "representative": 41,
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "editorial review; NOAA AWC/NWS, FAA AIM or applicable regulatory guidance; no independent signoff",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 367,
+    "topic": "Weather",
+    "concept": "fm",
+    "disposition": "exam-candidate",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "editorial review; NOAA AWC/NWS, FAA AIM or applicable regulatory guidance; no independent signoff",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 368,
+    "topic": "Weather",
+    "concept": "taf-visibility",
+    "disposition": "exam-candidate",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "editorial review; NOAA AWC/NWS, FAA AIM or applicable regulatory guidance; no independent signoff",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 369,
+    "topic": "Weather",
+    "concept": "ceiling-decoding",
+    "disposition": "duplicate-practice",
+    "representative": 109,
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "editorial review; NOAA AWC/NWS, FAA AIM or applicable regulatory guidance; no independent signoff",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 370,
+    "topic": "Weather",
+    "concept": "freezing-fog",
+    "disposition": "exam-candidate",
+    "source": "https://aviationweather.gov/help/data/",
+    "reviewScope": "editorial review; NOAA AWC/NWS, FAA AIM or applicable regulatory guidance; no independent signoff",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 371,
+    "topic": "Weather",
+    "concept": "advection-fog",
+    "disposition": "exam-candidate",
+    "source": "https://www.weather.gov/safety/fog-advection",
+    "reviewScope": "editorial review; NOAA AWC/NWS, FAA AIM or applicable regulatory guidance; no independent signoff",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 372,
+    "topic": "Weather",
+    "concept": "gust-front",
+    "disposition": "exam-candidate",
+    "source": "https://www.faa.gov/Air_traffic/publications/atpubs/aim_html/chap7_section_1.html",
+    "reviewScope": "editorial review; NOAA AWC/NWS, FAA AIM or applicable regulatory guidance; no independent signoff",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 373,
+    "topic": "Weather",
+    "concept": "dewpoint-saturation",
+    "disposition": "duplicate-practice",
+    "representative": 36,
+    "source": "https://www.weather.gov/lmk/fog_tutorial",
+    "reviewScope": "editorial review; NOAA AWC/NWS, FAA AIM or applicable regulatory guidance; no independent signoff",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 374,
+    "topic": "Weather",
+    "concept": "local-weather",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.49",
+    "reviewScope": "editorial review; NOAA AWC/NWS, FAA AIM or applicable regulatory guidance; no independent signoff",
+    "editorialReview": "2026-12-07",
+    "revised": true
   }
 ];
