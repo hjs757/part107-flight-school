@@ -1499,5 +1499,389 @@ const curriculumV4 = [
     "source": "https://aeronav.faa.gov/user_guide/cug-complete_20250612.pdf#page=21",
     "acsTask": "UA.II.A",
     "status": "draft-review"
+  },
+  {
+    "id": "OPS-CTAF-001",
+    "topic": "Operations",
+    "stem": "At a non-towered airport, what is the purpose of the designated CTAF?",
+    "choices": [
+      "Traffic advisory communications",
+      "Automatic drone flight authorization",
+      "An aircraft registration channel"
+    ],
+    "rationales": [
+      "It is a shared advisory frequency for airport traffic.",
+      "Monitoring does not grant authorization.",
+      "Registration is separate."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/air_traffic/publications/aim_html/chap4_section_1.html",
+    "acsTask": "UA.V.A",
+    "acsKnowledge": "UA.V.A.K2",
+    "status": "draft-review"
+  },
+  {
+    "id": "OPS-RADIO-001",
+    "topic": "Operations",
+    "stem": "You monitor the CTAF near a non-towered airport and hear no calls. What can you conclude?",
+    "choices": [
+      "Silence does not establish that the airspace is clear",
+      "No aircraft are present",
+      "The FAA has authorized your flight"
+    ],
+    "rationales": [
+      "Some traffic may not be transmitting; continue visual scanning.",
+      "Radio silence cannot prove absence.",
+      "Monitoring is not approval."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/Air_traffic/publications/atpubs/aIP_html/part2_enr_section_8.8.html",
+    "acsTask": "UA.V.A",
+    "acsKnowledge": "UA.V.A.K2",
+    "status": "draft-review"
+  },
+  {
+    "id": "OPS-RADIO-002",
+    "topic": "Operations",
+    "stem": "A remote pilot has a handheld aviation radio but no applicable authority to transmit. What is the appropriate use near an airport?",
+    "choices": [
+      "Monitor for awareness without unauthorized transmission",
+      "Transmit routine takeoff calls regardless of authority",
+      "Use the radio to issue instructions to airplanes"
+    ],
+    "rationales": [
+      "The FAA encourages listening; transmission can violate FCC rules.",
+      "Possession does not establish authority.",
+      "A remote pilot does not control airport traffic."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/Air_traffic/publications/atpubs/aIP_html/part2_enr_section_8.8.html",
+    "acsTask": "UA.V.A",
+    "acsKnowledge": "UA.V.A.K2",
+    "status": "draft-review"
+  },
+  {
+    "id": "OPS-TOWER-001",
+    "topic": "Operations",
+    "stem": "A part-time airport tower closes. What should the remote pilot consult before assessing the mission?",
+    "choices": [
+      "Current published tower hours, airspace status and applicable advisory frequency",
+      "Assume the airport has permanently closed",
+      "Assume every airspace authorization has become unnecessary"
+    ],
+    "rationales": [
+      "Conditions and airspace status may change with tower hours.",
+      "A closed tower does not mean a closed airport.",
+      "Check the actual airspace designation and restrictions."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/air_traffic/publications/aim_html/chap4_section_1.html",
+    "acsTask": "UA.V.A",
+    "acsKnowledge": "UA.V.A.K1",
+    "status": "draft-review"
+  },
+  {
+    "id": "OPS-PATTERN-001",
+    "topic": "Operations",
+    "stem": "An aircraft reports downwind for a runway. What does downwind mean?",
+    "choices": [
+      "Parallel to the runway in the direction opposite landing",
+      "On the runway threshold",
+      "Climbing straight along the landing direction"
+    ],
+    "rationales": [
+      "Downwind is opposite the landing direction and parallel to the runway.",
+      "The threshold is a runway location.",
+      "That is not the downwind leg."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/air_traffic/publications/aim_html/chap4_section_3.html",
+    "acsTask": "UA.V.B",
+    "status": "draft-review"
+  },
+  {
+    "id": "OPS-PATTERN-002",
+    "topic": "Operations",
+    "stem": "An aircraft reports final approach to the runway. Where is it generally headed?",
+    "choices": [
+      "Toward the runway for landing",
+      "Away from the runway on downwind",
+      "Across the runway after taxiing"
+    ],
+    "rationales": [
+      "Final is the approach leg aligned with the landing runway.",
+      "Downwind is the opposite-direction parallel leg.",
+      "Taxiing is ground movement."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/air_traffic/publications/aim_html/chap4_section_3.html",
+    "acsTask": "UA.V.B",
+    "status": "draft-review"
+  },
+  {
+    "id": "OPS-AIRPORT-001",
+    "topic": "Operations",
+    "stem": "A proposed survey in Class G would interfere with a nearby heliport's traffic pattern. What should the RPIC do?",
+    "choices": [
+      "Revise or postpone the mission to avoid interference",
+      "Proceed because Class G is uncontrolled",
+      "Proceed if under 400 feet"
+    ],
+    "rationales": [
+      "Airport and heliport interference is prohibited regardless of class.",
+      "Class G does not remove this obligation.",
+      "Altitude alone does not prevent interference."
+    ],
+    "correct": 0,
+    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.43",
+    "acsTask": "UA.V.B",
+    "status": "draft-review"
+  },
+  {
+    "id": "OPS-VO-002",
+    "topic": "Operations",
+    "stem": "The crew cannot maintain effective communication with the designated visual observer. What should happen to the planned operation?",
+    "choices": [
+      "Use a safe contingency and restore compliant coordination before continuing that operation",
+      "Continue unchanged if imagery is still recording",
+      "Let the observer manage the flight alone"
+    ],
+    "rationales": [
+      "Effective crew communication is required when a VO is used.",
+      "Data collection does not take priority.",
+      "RPIC responsibility remains."
+    ],
+    "correct": 0,
+    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.33",
+    "acsTask": "UA.V.C",
+    "status": "draft-review"
+  },
+  {
+    "id": "OPS-VLOS-001",
+    "topic": "Operations",
+    "stem": "A building blocks the pilot's ability to see the aircraft and the camera feed remains available. Does the camera alone satisfy ordinary VLOS?",
+    "choices": [
+      "No",
+      "Yes if the video is high resolution",
+      "Yes if the drone has GPS"
+    ],
+    "rationales": [
+      "A camera alone does not meet unaided visual capability.",
+      "Resolution does not change the rule.",
+      "GPS cannot replace visual capability."
+    ],
+    "correct": 0,
+    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.31",
+    "acsTask": "UA.V.C",
+    "status": "draft-review"
+  },
+  {
+    "id": "OPS-PREFLIGHT-001",
+    "topic": "Operations",
+    "stem": "Before launch, a control link test reveals intermittent command loss. What should the RPIC do?",
+    "choices": [
+      "Resolve and verify the link before flight",
+      "Fly slowly while testing the link",
+      "Rely solely on automatic recovery"
+    ],
+    "rationales": [
+      "The control links must work properly before flight.",
+      "Flight is not a substitute for a safe preflight check.",
+      "A failsafe does not establish a working link."
+    ],
+    "correct": 0,
+    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.49",
+    "acsTask": "UA.V.F",
+    "status": "draft-review"
+  },
+  {
+    "id": "OPS-POWER-001",
+    "topic": "Operations",
+    "stem": "A battery cannot provide enough power for the intended mission. Which response is appropriate?",
+    "choices": [
+      "Use a suitable battery or revise the mission within available power",
+      "Ignore the predicted shortfall",
+      "Disable low-battery alerts"
+    ],
+    "rationales": [
+      "Verify sufficient power for the planned operating time.",
+      "Known shortfalls are unacceptable.",
+      "Disabling alerts does not add energy."
+    ],
+    "correct": 0,
+    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.49",
+    "acsTask": "UA.V.F",
+    "status": "draft-review"
+  },
+  {
+    "id": "OPS-PAYLOAD-001",
+    "topic": "Operations",
+    "stem": "An attached survey sensor shifts during the preflight inspection. What should happen before takeoff?",
+    "choices": [
+      "Secure it and confirm acceptable flight characteristics",
+      "Launch because it is lightweight",
+      "Compensate with extra speed"
+    ],
+    "rationales": [
+      "Attachments must be secure and not compromise control.",
+      "Light payloads can still create hazards.",
+      "Speed does not resolve an insecure attachment."
+    ],
+    "correct": 0,
+    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.49",
+    "acsTask": "UA.V.F",
+    "status": "draft-review"
+  },
+  {
+    "id": "OPS-MAINT-001",
+    "topic": "Operations",
+    "stem": "During flight an abnormal vibration indicates the drone may no longer be safe. What is the appropriate response?",
+    "choices": [
+      "Safely terminate the flight and investigate",
+      "Finish every planned mapping line",
+      "Ignore it until the next scheduled inspection"
+    ],
+    "rationales": [
+      "Do not continue normal flight when unsafe condition is known or suspected.",
+      "Mission completeness is secondary.",
+      "Inspection intervals do not excuse known defects."
+    ],
+    "correct": 0,
+    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.15",
+    "acsTask": "UA.V.F",
+    "status": "draft-review"
+  },
+  {
+    "id": "OPS-FIT-001",
+    "topic": "Operations",
+    "stem": "A visual observer has a condition that interferes with safe participation. What should the crew do?",
+    "choices": [
+      "Replace the observer or postpone until safe participation is possible",
+      "Continue because only the RPIC must be fit",
+      "Ask the observer to conceal the condition"
+    ],
+    "rationales": [
+      "Fitness requirements also apply to the observer.",
+      "The rule is not limited to the RPIC.",
+      "Concealment cannot mitigate impairment."
+    ],
+    "correct": 0,
+    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.17",
+    "acsTask": "UA.V.E",
+    "status": "draft-review"
+  },
+  {
+    "id": "OPS-IMSAFE-001",
+    "topic": "Operations",
+    "stem": "Which self-assessment addresses illness, medication, stress, alcohol, fatigue and emotion?",
+    "choices": [
+      "IMSAFE",
+      "LAANC",
+      "METAR"
+    ],
+    "rationales": [
+      "IMSAFE is a personal fitness check.",
+      "LAANC concerns airspace authorization.",
+      "METAR describes weather observations."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
+    "acsTask": "UA.V.E",
+    "status": "draft-review"
+  },
+  {
+    "id": "OPS-ATT-001",
+    "topic": "Operations",
+    "stem": "A pilot thinks 'I need to act immediately' without assessing options. Which hazardous attitude is evident?",
+    "choices": [
+      "Impulsivity",
+      "Resignation",
+      "Anti-authority"
+    ],
+    "rationales": [
+      "The pilot is rushing a decision.",
+      "Resignation involves giving up control or responsibility.",
+      "Anti-authority involves rejecting rules or guidance."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
+    "acsTask": "UA.V.D",
+    "status": "draft-review"
+  },
+  {
+    "id": "OPS-ATT-002",
+    "topic": "Operations",
+    "stem": "A pilot assumes a mishap cannot happen to them despite known hazards. Which attitude is evident?",
+    "choices": [
+      "Invulnerability",
+      "Resignation",
+      "Impulsivity"
+    ],
+    "rationales": [
+      "The pilot discounts personal susceptibility to harm.",
+      "Resignation is a belief that action will not help.",
+      "Impulsivity is acting too quickly."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
+    "acsTask": "UA.V.D",
+    "status": "draft-review"
+  },
+  {
+    "id": "OPS-ATT-003",
+    "topic": "Operations",
+    "stem": "A pilot attempts a risky maneuver to prove skill to coworkers. Which attitude is evident?",
+    "choices": [
+      "Macho",
+      "Anti-authority",
+      "Resignation"
+    ],
+    "rationales": [
+      "Showing off through unnecessary risk is macho behavior.",
+      "Anti-authority is resistance to rules.",
+      "Resignation is giving up."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
+    "acsTask": "UA.V.D",
+    "status": "draft-review"
+  },
+  {
+    "id": "OPS-CRM-001",
+    "topic": "Operations",
+    "stem": "A crew member notices a hazard the RPIC missed. What is effective crew resource management?",
+    "choices": [
+      "Encourage the callout, acknowledge it and reassess",
+      "Discourage all interruptions",
+      "Ignore the concern because the pilot is certified"
+    ],
+    "rationales": [
+      "Shared information supports safer decisions.",
+      "Silencing hazard reports reduces awareness.",
+      "Certification does not eliminate blind spots."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
+    "acsTask": "UA.V.D",
+    "status": "draft-review"
+  },
+  {
+    "id": "OPS-ABORT-001",
+    "topic": "Operations",
+    "stem": "A survey's recovery area becomes unsafe after launch. What is the best response?",
+    "choices": [
+      "Use an appropriate safe contingency rather than forcing the original landing",
+      "Land there regardless of the hazard",
+      "Continue mapping until battery depletion"
+    ],
+    "rationales": [
+      "Use the prebriefed safe alternative when feasible.",
+      "Forcing the original plan can create undue hazard.",
+      "Depleting available power worsens the problem."
+    ],
+    "correct": 0,
+    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.19",
+    "acsTask": "UA.V.C",
+    "status": "draft-review"
   }
 ];
