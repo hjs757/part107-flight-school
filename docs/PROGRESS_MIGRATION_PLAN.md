@@ -1,0 +1,5 @@
+# Progress migration plan
+
+Keep the original 390 positional IDs and saved exam results unchanged. New curriculum uses permanent IDs. Do not infer equivalence from topic, similar wording or array order. Create an explicit reviewed crosswalk with legacy index, original stem, new ID, concept equivalence, answer equivalence, reviewer and decision. Only exact-equivalent items may receive a historical last-answer marker; never fabricate attempts, streaks or dates from legacy last-answer data. Changed and consolidated items start fresh. Export backup before migration, validate all IDs, preview counts, preserve legacy data, make migration idempotent and test rollback and repeat imports. No migration is executed yet.
+
+Daily goal counts distinct questions whose most recent scheduled review occurred on the device's local calendar day. Goal preference is local only and not currently included in v2 backup. ACS task summaries are provisional task-level groupings, not verified knowledge-code mastery. Historical recall is attempt-weighted and not a readiness prediction.
