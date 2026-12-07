@@ -193,3 +193,40 @@ What should an RPIC do if the aircraft becomes unsafe during flight?|Discontinue
 What is the purpose of an independent checkpoint in a mapping project?|Assess positional accuracy without using it in adjustment|Authorize airspace entry|Replace the RPIC|A checkpoint tests geospatial accuracy; do not confuse it with a GCP used to fit the solution.`);
 // The final mapping question is professional material, not part of exam scoring.
 bank.pop();
+
+// v4 editorial corrections; preserve every legacy numeric ID and correct-answer index.
+bank[1][1]="What takeoff weight qualifies as a small unmanned aircraft under §107.3?";
+bank[1][3]="The aircraft must weigh less than 55 lb at takeoff, including all equipment and payload.";
+bank[7][1]="What is the ordinary aeronautical knowledge recency interval for Part 107 RPIC privileges?";
+bank[7][3]="§107.65 requires qualifying knowledge testing or training within the previous 24 calendar months.";
+bank[10][1]="Within what period must the RPIC report a qualifying safety event to the FAA under §107.9?";
+bank[10][3]="Report no later than 10 calendar days after the qualifying operation.";
+bank[11][1]="What is the qualifying repair-cost threshold for reportable damage to property other than the drone, absent injury or loss of consciousness?";
+bank[11][3]="Under §107.9, repair costs including materials and labor must exceed $500; for total loss, use fair market value.";
+bank[14][1]="What minimum visibility distance does §107.29 specify for ordinary night anti-collision lights?";
+bank[14][2]=["3 statute miles","1 statute mile","3 nautical miles"];
+bank[14][3]="The specified minimum is 3 statute miles, with a flash rate sufficient to avoid collision. A safety-based reduction in intensity is allowed, but not extinguishment.";
+bank[72][1]="A survey site has ground elevation 35 ft MSL. What is the ordinary maximum aircraft altitude in MSL, away from structures and assuming no other restrictions?";
+bank[72][3]="Add 400 ft AGL to ground elevation: 35+400=435 ft MSL. See 14 CFR 107.51.";
+bank[73][1]="A survey site has ground elevation 120 ft MSL. What is the ordinary maximum aircraft altitude in MSL, away from structures and assuming no other restrictions?";
+bank[73][3]="Add 400 ft AGL to ground elevation: 120+400=520 ft MSL. See 14 CFR 107.51.";
+bank[74][1]="A survey site has ground elevation 275 ft MSL. What is the ordinary maximum aircraft altitude in MSL, away from structures and assuming no other restrictions?";
+bank[74][3]="Add 400 ft AGL to ground elevation: 275+400=675 ft MSL. See 14 CFR 107.51.";
+bank[75][1]="A survey site has ground elevation 640 ft MSL. What is the ordinary maximum aircraft altitude in MSL, away from structures and assuming no other restrictions?";
+bank[75][3]="Add 400 ft AGL to ground elevation: 640+400=1040 ft MSL. See 14 CFR 107.51.";
+bank[76][1]="A survey site has ground elevation 1250 ft MSL. What is the ordinary maximum aircraft altitude in MSL, away from structures and assuming no other restrictions?";
+bank[76][3]="Add 400 ft AGL to ground elevation: 1250+400=1650 ft MSL. See 14 CFR 107.51.";
+bank[77][1]="A survey site has ground elevation 2300 ft MSL. What is the ordinary maximum aircraft altitude in MSL, away from structures and assuming no other restrictions?";
+bank[77][3]="Add 400 ft AGL to ground elevation: 2300+400=2700 ft MSL. See 14 CFR 107.51.";
+bank[99][1]="What is the deadline for reporting a qualifying Part 107 safety event?";
+bank[99][3]="§107.9 covers serious injury, any loss of consciousness and qualifying property damage; report within 10 calendar days.";
+bank[100][1]="A person briefly loses consciousness during a drone operation. Is FAA reporting required under §107.9?";
+bank[100][3]="Any loss of consciousness independently triggers reporting within 10 calendar days.";
+bank[331][1]="What is the minimum age for an owner to register their small unmanned aircraft themselves under Part 48?";
+bank[331][3]="Under §48.25, if the owner is younger than 13, a person aged at least 13 must register the aircraft.";
+bank[332][1]="May the RPIC deviate from Part 107 during an in-flight emergency requiring immediate action?";
+bank[332][3]="§107.21 allows only the deviation necessary to meet the emergency; submit a written report if requested by the Administrator.";
+bank[355][1]="Repairable property other than the drone incurs exactly $500 in total repair costs, including labor and materials. No serious injury or loss of consciousness occurs. Is §107.9 reporting required solely for that damage?";
+bank[355][3]="Repair costs of $500 or less do not trigger the property-damage reporting criterion. For total loss, use fair market value instead.";
+bank[356][1]="On level terrain, a pilot is 300 ft horizontally from a tower whose top is 180 ft AGL. What is the maximum altitude under the structure exception alone?";
+bank[356][3]="Within a 400-ft radius, the aircraft may fly up to 400 ft above the structure's uppermost limit: 180 + 400 = 580 ft AGL. Other restrictions apply.";
