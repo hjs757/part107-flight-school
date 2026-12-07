@@ -626,4 +626,195 @@ const curriculumV4 = [
     "acsTask": "UA.V.C",
     "status": "draft-review"
   }
+,
+{
+  "id": "REG-RID-001",
+  "topic": "Regulations",
+  "stem": "A registered drone uses built-in Standard Remote ID. Which locations does it broadcast?",
+  "choices": [
+    "Aircraft and control station",
+    "Aircraft and takeoff location only",
+    "Only the aircraft"
+  ],
+  "rationales": [
+    "Standard Remote ID includes control station location.",
+    "Takeoff location is associated with broadcast modules.",
+    "Aircraft location alone is incomplete."
+  ],
+  "correct": 0,
+  "source": "https://www.faa.gov/uas/getting_started/remote_id",
+  "acsTask": "UA.I.F",
+  "status": "draft-review"
+},
+{
+  "id": "REG-RID-002",
+  "topic": "Regulations",
+  "stem": "A drone without Remote ID equipment is operating under the ordinary FRIA provision. Where must it remain?",
+  "choices": [
+    "Within the FRIA and visual line of sight",
+    "Anywhere within five miles of the FRIA",
+    "Outside the FRIA if below 100 feet"
+  ],
+  "rationales": [
+    "Both geographic and visual limits apply.",
+    "There is no five-mile extension.",
+    "Low altitude does not remove the FRIA condition."
+  ],
+  "correct": 0,
+  "source": "https://www.faa.gov/uas/getting_started/remote_id",
+  "acsTask": "UA.I.F",
+  "status": "draft-review"
+},
+{
+  "id": "REG-REG-001",
+  "topic": "Regulations",
+  "stem": "A 240 gram drone is used for a paid mapping job under Part 107. Is registration required?",
+  "choices": [
+    "Yes",
+    "No, because it is under 250 grams",
+    "Only if flown in controlled airspace"
+  ],
+  "rationales": [
+    "Part 107 requires registration regardless of this small weight.",
+    "The weight exception applies to qualifying recreational operations.",
+    "Airspace does not determine registration."
+  ],
+  "correct": 0,
+  "source": "https://www.faa.gov/uas/getting_started/register_drone",
+  "acsTask": "UA.I.A",
+  "status": "draft-review"
+},
+{
+  "id": "REG-REG-002",
+  "topic": "Regulations",
+  "stem": "How long is ordinary Part 107 small drone registration valid?",
+  "choices": [
+    "Three years",
+    "24 calendar months",
+    "One year"
+  ],
+  "rationales": [
+    "FAA registration is valid for three years.",
+    "24 calendar months relates to pilot recency.",
+    "One year is not the ordinary registration term."
+  ],
+  "correct": 0,
+  "source": "https://www.faa.gov/uas/getting_started/register_drone",
+  "acsTask": "UA.I.A",
+  "status": "draft-review"
+},
+{
+  "id": "REG-OOP-001",
+  "topic": "Regulations",
+  "stem": "A drone weighs 0.54 lb but has exposed rotating parts capable of lacerating skin. Does it meet Category 1 eligibility?",
+  "choices": [
+    "No",
+    "Yes, weight alone qualifies it",
+    "Yes, if the pilot has a certificate"
+  ],
+  "rationales": [
+    "Both weight and rotating-part requirements must be met.",
+    "Weight alone is insufficient.",
+    "Certification does not change aircraft eligibility."
+  ],
+  "correct": 0,
+  "source": "https://www.faa.gov/uas/commercial_operators/operations_over_people",
+  "acsTask": "UA.I.E",
+  "status": "draft-review"
+},
+{
+  "id": "REG-OOP-002",
+  "topic": "Regulations",
+  "stem": "May a Category 3 aircraft operate over an open-air assembly under ordinary Category 3 rules?",
+  "choices": [
+    "No",
+    "Yes, if Remote ID is active",
+    "Yes, if everyone is notified"
+  ],
+  "rationales": [
+    "Category 3 prohibits operations over open-air assemblies.",
+    "Remote ID does not remove that prohibition.",
+    "Notice alone does not remove the prohibition."
+  ],
+  "correct": 0,
+  "source": "https://www.faa.gov/uas/commercial_operators/operations_over_people",
+  "acsTask": "UA.I.E",
+  "status": "draft-review"
+},
+{
+  "id": "REG-OOP-003",
+  "topic": "Regulations",
+  "stem": "A Category 1 aircraft will maintain sustained flight over an open-air assembly. What additional condition applies?",
+  "choices": [
+    "Remote ID compliance",
+    "A recreational registration only",
+    "No additional condition"
+  ],
+  "rationales": [
+    "Remote ID compliance is required for this operation.",
+    "Recreational registration is not sufficient.",
+    "Category 1 eligibility alone is insufficient."
+  ],
+  "correct": 0,
+  "source": "https://www.faa.gov/uas/commercial_operators/operations_over_people",
+  "acsTask": "UA.I.E",
+  "status": "draft-review"
+},
+{
+  "id": "REG-OOP-004",
+  "topic": "Regulations",
+  "stem": "Which category is based on an aircraft airworthiness certificate under Part 21?",
+  "choices": [
+    "Category 4",
+    "Category 1",
+    "Category 3"
+  ],
+  "rationales": [
+    "Category 4 uses Part 21 airworthiness certification and applicable operating limitations.",
+    "Category 1 uses weight and rotating-part criteria.",
+    "Category 3 uses performance-based eligibility."
+  ],
+  "correct": 0,
+  "source": "https://www.faa.gov/uas/commercial_operators/operations_over_people",
+  "acsTask": "UA.I.E",
+  "status": "draft-review"
+},
+{
+  "id": "REG-VEH-001",
+  "topic": "Regulations",
+  "stem": "A Category 2 drone plans sustained flight over moving vehicles on an unrestricted public road. Does the ordinary moving-vehicle rule permit this?",
+  "choices": [
+    "No",
+    "Yes, because Category 2 permits all vehicle operations",
+    "Yes, if the drone is registered"
+  ],
+  "rationales": [
+    "Sustained flight requires the closed/restricted site and notice conditions for Categories 1–3.",
+    "Category eligibility alone is insufficient.",
+    "Registration does not waive the vehicle restrictions."
+  ],
+  "correct": 0,
+  "source": "https://www.faa.gov/uas/commercial_operators/operations_over_people",
+  "acsTask": "UA.I.E",
+  "status": "draft-review"
+},
+{
+  "id": "REG-NIGHT-002",
+  "topic": "Regulations",
+  "stem": "A qualified night pilot has compliant anti-collision lights but plans flight in Class D airspace. What else is required?",
+  "choices": [
+    "Prior ATC authorization",
+    "Nothing because night flight is allowed",
+    "Only permission from the property owner"
+  ],
+  "rationales": [
+    "Night eligibility does not replace airspace authorization.",
+    "Night rules and airspace rules are separate.",
+    "Property permission does not grant ATC authorization."
+  ],
+  "correct": 0,
+  "source": "https://www.faa.gov/uas/commercial_operators/part_107_airspace_authorizations",
+  "acsTask": "UA.I.B",
+  "status": "draft-review"
+}
 ];
