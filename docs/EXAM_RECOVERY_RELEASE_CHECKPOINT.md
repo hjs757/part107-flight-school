@@ -1,0 +1,15 @@
+# Exam recovery and release preparation — December 7, 2026
+
+Baseline curated preview QA run 47844890936: 95 passed, one intentional WebKit offline skip, zero failed.
+
+## Implemented
+- Local browser recovery for both standard and curated preview exams: one pending session per origin, versioned record, namespaced or numeric IDs, fixed 120-minute absolute deadline, index, answers, flags, choice ordering and exact serialized content signatures for each selected question. Save on each render/answer/navigation. Recovery checks current question content, 65 distinct IDs, 5 validation IDs, scored quotas, and 65 distinct concepts for curated sessions. Invalid or incompatible record can be explicitly discarded.
+- Dashboard and Exam Center recovery entry. User can leave or resume; time continues. Expired sessions can be finalized once from the Exam Center. New exam requires confirmation before replacing existing pending exam.
+- Preview in-progress state may be stored locally; completed preview does not update progress or history. Standard result carries session ID to avoid repeated recording. Recovery record removed before final history write; browser crash between removal and history write may lose the result. Recovery uses best-effort localStorage compare-before-write and removal; simultaneous cross-tab operations are not atomic. Sequential stale-tab conflicts are rejected. No multi-device recovery, tamper resistance, backup of active sessions or server time; system clock changes can affect the timer. Storage failure warns user; do not assume recovery in private browsing or after clearing storage.
+- New tests for standard reload and navigation recovery, curated isolation, expired and malformed records, stale-tab conflict, and waiver lesson. 37 scenarios across three browser projects (111 planned cases); latest run 47878125447 not yet confirmed.
+
+## Targeted curriculum gap
+FAA-S-ACS-10B printed p.6, PDF p.12 (https://www.faa.gov/training_testing/testing/acs/uas_acs.pdf#page=12), visually inspected December 7, 2026, identifies UA.I.D.K1 waiver policy and requirements. eCFR §§107.200 and 107.205 directly retrieved, Title 14 displayed current as of December 3, 2026. Added three unscored supplemental self-checks in regulations-lab.html covering waivable rule eligibility, safety justification and compliance with conditions. Source links to https://www.ecfr.gov/current/title-14/section-107.200 and https://www.ecfr.gov/current/title-14/section-107.205 and FAA waiver guidance. These are separate lesson items; 390 legacy and 99 reconstructed banks, 229 experimental candidates and 134 concept groups unchanged. Waiver content remains absent from curated scored pool. No claim of full ACS coverage.
+
+## Remaining release gates
+Confirm latest browser tests; audit editorial mappings and topic distribution against ACS and current PSI blueprint; assess exam question coverage and chart visual verification; manual accessibility, screenshots and physical-device PWA testing; evaluate storage transaction limitations and progress migration; update release documentation. Independent educational approval still outstanding. No production merge.
