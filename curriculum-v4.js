@@ -380,16 +380,16 @@ const curriculumV4 = [
   {
     "id": "OPS-INSPECT-001",
     "topic": "Operations",
-    "stem": "A preflight inspection reveals a defect that makes the aircraft unsafe. What should the pilot do?",
+    "stem": "Preflight inspection identifies a defect that makes the aircraft unsafe, although the aircraft powers on normally. What should the RPIC do?",
     "choices": [
       "Do not operate until safe condition is established",
-      "Fly only briefly",
-      "Ask the client to accept the risk"
+      "Conduct a short survey because the startup check succeeded",
+      "Continue if the defect is not associated with an electronic warning"
     ],
     "rationales": [
       "An unsafe small UAS must not be operated.",
-      "Short duration does not establish airworthiness.",
-      "Client acceptance does not override the requirement."
+      "Startup success does not establish safe condition.",
+      "An unsafe condition must be corrected even in the absence of a fault indication."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-107.15",
@@ -757,16 +757,16 @@ const curriculumV4 = [
   {
     "id": "PER-RESERVE-001",
     "topic": "Performance",
-    "stem": "Why plan a battery reserve?",
+    "stem": "Your estimated mission energy use is below battery capacity, but the return wind and recovery time may change. Why plan a reserve?",
     "choices": [
       "To account for uncertainty and contingency needs",
-      "To guarantee a fixed flight duration",
-      "To permit exceeding manufacturer limits"
+      "To satisfy a fixed percentage that Part 107 prescribes for every aircraft",
+      "To replace the need for a return-leg energy estimate"
     ],
     "rationales": [
       "A reserve is a planning margin for changing conditions and contingencies. Section 107.49 requires sufficient available power for the intended operation; it does not prescribe a universal battery reserve percentage.",
-      "Actual endurance depends on many variables.",
-      "Reserve does not override limits."
+      "Part 107 does not mandate a universal reserve percentage.",
+      "A reserve supplements rather than replaces the route and return energy assessment."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-107.49",
@@ -810,16 +810,16 @@ const curriculumV4 = [
   {
     "id": "OPS-FATIGUE-001",
     "topic": "Operations",
-    "stem": "A pilot is too fatigued to operate safely. What is appropriate?",
+    "stem": "A remote pilot recognizes fatigue that impairs safe control, although the crew has a rested visual observer. What should happen?",
     "choices": [
       "Delay or arrange a qualified fit replacement",
-      "Use caffeine and fly regardless",
-      "Transfer responsibility to the client"
+      "Continue because the observer can supply traffic information",
+      "Continue if automation reduces the pilot's workload"
     ],
     "rationales": [
-      "Fitness is necessary for safe operation.",
-      "Stimulants do not guarantee fitness.",
-      "The client cannot remove pilot responsibility."
+      "Section 107.17 precludes participation when a known or reasonably apparent condition would interfere with safe operation.",
+      "A rested observer cannot restore an impaired pilot's fitness.",
+      "Automation does not remove the §107.17 fitness requirement."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-107.17",
@@ -837,16 +837,16 @@ const curriculumV4 = [
   {
     "id": "OPS-PAVE-001",
     "topic": "Operations",
-    "stem": "A client deadline is which PAVE risk category?",
+    "stem": "A client insists on meeting a survey deadline despite a known safety concern. In PAVE, how is the client's deadline classified?",
     "choices": [
       "External pressures",
       "Aircraft",
-      "Pilot certification"
+      "Environment"
     ],
     "rationales": [
       "A deadline is external pressure.",
-      "Aircraft refers to equipment and performance.",
-      "Certification is not the category for a deadline."
+      "Aircraft concerns equipment and performance.",
+      "Weather and site hazards belong to environment; the client's demand is an external pressure."
     ],
     "correct": 0,
     "source": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=63",
@@ -864,16 +864,16 @@ const curriculumV4 = [
   {
     "id": "OPS-LOST-001",
     "topic": "Operations",
-    "stem": "Why evaluate lost-link behavior before launch?",
+    "stem": "Before a flight near a bridge, why review the aircraft's specific lost-control-link behavior and settings?",
     "choices": [
       "To assess whether the configured contingency is suitable for the site",
-      "To guarantee the link never fails",
-      "To eliminate the need for visual awareness"
+      "To assume automatic return follows the outbound flight path exactly",
+      "To use the configured return altitude as airspace authorization"
     ],
     "rationales": [
-      "Contingency behavior must be evaluated against hazards and aircraft capabilities.",
-      "Configuration cannot prevent every failure.",
-      "Visual awareness remains necessary."
+      "Review manufacturer-specific lost-link response, route, obstacles, energy and authorization limits. Automatic return is not universal and may depend on valid navigation.",
+      "Lost-link behavior is aircraft- and configuration-specific; the return route is not guaranteed.",
+      "A configured altitude does not grant permission to enter airspace."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-107.49",
@@ -2081,16 +2081,16 @@ const curriculumV4 = [
   {
     "id": "AIR-CS-001",
     "topic": "Airspace",
-    "stem": "Which FAA publication supplies detailed airport communication and operational information alongside sectional charts?",
+    "stem": "You need published airport communication frequencies, operating hours and operational remarks in addition to a sectional chart. Which FAA publication should you consult?",
     "choices": [
       "Chart Supplement",
-      "Aircraft registration certificate",
-      "Remote pilot certificate"
+      "UAS Facility Maps",
+      "Aviation Weather Handbook"
     ],
     "rationales": [
       "Chart Supplements provide airport, communications and operational information.",
-      "Registration identifies the aircraft.",
-      "The pilot certificate does not provide airport data."
+      "Facility maps support UAS authorization processing, not complete airport data.",
+      "A weather handbook teaches weather concepts rather than current airport-specific information."
     ],
     "correct": 0,
     "source": "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dafd/",
@@ -2138,13 +2138,13 @@ const curriculumV4 = [
     "stem": "At a non-towered airport, what is the purpose of the designated CTAF?",
     "choices": [
       "Traffic advisory communications",
-      "Automatic drone flight authorization",
-      "An aircraft registration channel"
+      "Continuous broadcast of the recorded terminal information service",
+      "Issuing ATC clearances to aircraft in the traffic pattern"
     ],
     "rationales": [
       "It is a shared advisory frequency for airport traffic.",
-      "Monitoring does not grant authorization.",
-      "Registration is separate."
+      "ATIS supplies recorded or automated terminal information; it is not CTAF.",
+      "CTAF advisory calls are not ATC clearances."
     ],
     "correct": 0,
     "source": "https://www.faa.gov/air_traffic/publications/aim_html/chap4_section_1.html",
@@ -2162,16 +2162,16 @@ const curriculumV4 = [
   {
     "id": "OPS-RADIO-001",
     "topic": "Operations",
-    "stem": "You monitor the CTAF near a non-towered airport and hear no calls. What can you conclude?",
+    "stem": "You monitor the designated CTAF near a non-towered airport and hear no traffic calls. What conclusion is justified?",
     "choices": [
       "Silence does not establish that the airspace is clear",
-      "No aircraft are present",
-      "The FAA has authorized your flight"
+      "The traffic pattern is empty until a radio call is heard",
+      "Aircraft without active radio transmissions are required to avoid the airport"
     ],
     "rationales": [
       "Some traffic may not be transmitting; continue visual scanning.",
-      "Radio silence cannot prove absence.",
-      "Monitoring is not approval."
+      "Aircraft may be present without transmitting; keep scanning.",
+      "Radio silence does not prohibit aircraft from operating there."
     ],
     "correct": 0,
     "source": "https://www.faa.gov/Air_traffic/publications/atpubs/aIP_html/part2_enr_section_8.8.html",
@@ -2189,16 +2189,16 @@ const curriculumV4 = [
   {
     "id": "OPS-RADIO-002",
     "topic": "Operations",
-    "stem": "A remote pilot has a handheld aviation radio but no applicable authority to transmit. What is the appropriate use near an airport?",
+    "stem": "A Part 107 pilot possesses a handheld aviation radio but has no applicable authority to transmit. What is the appropriate use near an airport?",
     "choices": [
       "Monitor for awareness without unauthorized transmission",
-      "Transmit routine takeoff calls regardless of authority",
-      "Use the radio to issue instructions to airplanes"
+      "Transmit routine position calls solely because Part 107 certification has been issued",
+      "Contact the control tower by radio to obtain an ordinary airspace authorization"
     ],
     "rationales": [
       "The FAA encourages listening; transmission can violate FCC rules.",
-      "Possession does not establish authority.",
-      "A remote pilot does not control airport traffic."
+      "A remote pilot certificate does not itself confer authority to transmit.",
+      "FAA AIP ENR 8.8 directs small UAS operators to the appropriate authorization process rather than ad hoc radio requests."
     ],
     "correct": 0,
     "source": "https://www.faa.gov/Air_traffic/publications/atpubs/aIP_html/part2_enr_section_8.8.html",
@@ -2216,16 +2216,16 @@ const curriculumV4 = [
   {
     "id": "OPS-TOWER-001",
     "topic": "Operations",
-    "stem": "A part-time airport tower closes. What should the remote pilot consult before assessing the mission?",
+    "stem": "The published hours of a part-time control tower end during your planned survey. What should you consult before deciding whether the flight remains appropriate?",
     "choices": [
       "Current published tower hours, airspace status and applicable advisory frequency",
-      "Assume the airport has permanently closed",
-      "Assume every airspace authorization has become unnecessary"
+      "The daytime tower frequency alone, assuming airspace status is unchanged",
+      "Only the sectional's airport color, assuming it determines current effective hours"
     ],
     "rationales": [
       "Conditions and airspace status may change with tower hours.",
-      "A closed tower does not mean a closed airport.",
-      "Check the actual airspace designation and restrictions."
+      "Tower closure may change frequencies and airspace status; check current publications and notices.",
+      "A chart symbol alone does not establish effective hours."
     ],
     "correct": 0,
     "source": "https://www.faa.gov/air_traffic/publications/aim_html/chap4_section_1.html",
@@ -2243,16 +2243,16 @@ const curriculumV4 = [
   {
     "id": "OPS-PATTERN-001",
     "topic": "Operations",
-    "stem": "An aircraft reports downwind for a runway. What does downwind mean?",
+    "stem": "While monitoring traffic, you hear an aircraft report downwind for the active runway. What is its expected direction relative to landing?",
     "choices": [
       "Parallel to the runway in the direction opposite landing",
-      "On the runway threshold",
-      "Climbing straight along the landing direction"
+      "Parallel to the runway in the same direction as landing",
+      "Perpendicular to the runway approaching its extended centerline"
     ],
     "rationales": [
       "Downwind is opposite the landing direction and parallel to the runway.",
-      "The threshold is a runway location.",
-      "That is not the downwind leg."
+      "The upwind/departure direction is not the downwind direction.",
+      "A perpendicular leg approaching the extended centerline describes base."
     ],
     "correct": 0,
     "source": "https://www.faa.gov/air_traffic/publications/aim_html/chap4_section_3.html",
@@ -2270,16 +2270,16 @@ const curriculumV4 = [
   {
     "id": "OPS-PATTERN-002",
     "topic": "Operations",
-    "stem": "An aircraft reports final approach to the runway. Where is it generally headed?",
+    "stem": "An aircraft reports final for the active runway. Where is it generally headed?",
     "choices": [
       "Toward the runway for landing",
-      "Away from the runway on downwind",
-      "Across the runway after taxiing"
+      "Parallel to the runway in the opposite direction of landing",
+      "Perpendicular to the runway toward the extended centerline"
     ],
     "rationales": [
       "Final is the approach leg aligned with the landing runway.",
-      "Downwind is the opposite-direction parallel leg.",
-      "Taxiing is ground movement."
+      "The first describes downwind.",
+      "The second describes base, not final."
     ],
     "correct": 0,
     "source": "https://www.faa.gov/air_traffic/publications/aim_html/chap4_section_3.html",
@@ -2378,16 +2378,16 @@ const curriculumV4 = [
   {
     "id": "OPS-PREFLIGHT-001",
     "topic": "Operations",
-    "stem": "Before launch, a control link test reveals intermittent command loss. What should the RPIC do?",
+    "stem": "Before launch, a control-link test shows intermittent command loss although the aircraft has a programmed lost-link mode. What should the RPIC do?",
     "choices": [
       "Resolve and verify the link before flight",
-      "Fly slowly while testing the link",
-      "Rely solely on automatic recovery"
+      "Launch at a lower altitude because the lost-link mode is configured",
+      "Perform the full planned flight while monitoring for further link failures"
     ],
     "rationales": [
-      "The control links must work properly before flight.",
-      "Flight is not a substitute for a safe preflight check.",
-      "A failsafe does not establish a working link."
+      "Section 107.49(c) requires proper operation of all control links before flight.",
+      "A failsafe does not satisfy §107.49(c)'s working-link requirement.",
+      "The intended operation must not begin until the link issue is resolved and verified."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-107.49",
@@ -2515,16 +2515,16 @@ const curriculumV4 = [
   {
     "id": "OPS-IMSAFE-001",
     "topic": "Operations",
-    "stem": "Which self-assessment addresses illness, medication, stress, alcohol, fatigue and emotion?",
+    "stem": "Which preflight self-assessment focuses specifically on illness, medication, stress, alcohol, fatigue and emotion?",
     "choices": [
       "IMSAFE",
-      "LAANC",
-      "METAR"
+      "PAVE",
+      "DECIDE"
     ],
     "rationales": [
       "IMSAFE is a personal fitness check.",
-      "LAANC concerns airspace authorization.",
-      "METAR describes weather observations."
+      "PAVE assesses wider flight risk including aircraft, environment and external pressures.",
+      "DECIDE is a decision-making model, not this fitness mnemonic."
     ],
     "correct": 0,
     "source": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=63",
@@ -2623,16 +2623,16 @@ const curriculumV4 = [
   {
     "id": "OPS-CRM-001",
     "topic": "Operations",
-    "stem": "A crew member notices a hazard the RPIC missed. What is effective crew resource management?",
+    "stem": "A crew member reports an emerging hazard while the RPIC is focused on data collection. What response demonstrates effective CRM?",
     "choices": [
       "Encourage the callout, acknowledge it and reassess",
-      "Discourage all interruptions",
-      "Ignore the concern because the pilot is certified"
+      "Acknowledge the callout but defer reassessment until the planned flight line ends regardless of hazard",
+      "Assign all responsibility for evaluating the hazard to the observer"
     ],
     "rationales": [
       "Shared information supports safer decisions.",
-      "Silencing hazard reports reduces awareness.",
-      "Certification does not eliminate blind spots."
+      "Timely shared assessment helps prevent task fixation.",
+      "The RPIC retains authority and must make the operational decision."
     ],
     "correct": 0,
     "source": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=61",
@@ -2650,16 +2650,16 @@ const curriculumV4 = [
   {
     "id": "OPS-ABORT-001",
     "topic": "Operations",
-    "stem": "A survey's recovery area becomes unsafe after launch. What is the best response?",
+    "stem": "The original recovery area becomes unsafe, but the crew has sufficient power and a viable alternate. What is the appropriate decision?",
     "choices": [
       "Use an appropriate safe contingency rather than forcing the original landing",
-      "Land there regardless of the hazard",
-      "Continue mapping until battery depletion"
+      "Continue toward the original recovery site because it was selected during preflight",
+      "Hold near the original site until the low-battery failsafe initiates"
     ],
     "rationales": [
       "Use the prebriefed safe alternative when feasible.",
-      "Forcing the original plan can create undue hazard.",
-      "Depleting available power worsens the problem."
+      "A preflight plan must be reassessed when conditions change.",
+      "Waiting for automatic recovery can consume the energy needed for a safe alternative."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-107.19",
