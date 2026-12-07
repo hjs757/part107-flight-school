@@ -340,5 +340,290 @@ const curriculumV4 = [
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.51",
     "acsTask": "UA.III.B",
     "status": "draft-review"
+  },
+  {
+    "id": "AIR-SHELF-001",
+    "topic": "Airspace",
+    "stem": "A fictional shelf is labeled 100 over 30. What is its floor?",
+    "choices": [
+      "3000 ft MSL",
+      "300 ft AGL",
+      "10000 ft MSL"
+    ],
+    "rationales": [
+      "Shelf numbers are hundreds of feet MSL; the lower number is the floor.",
+      "This uses the wrong scale and reference.",
+      "10000 ft is the ceiling."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/",
+    "acsTask": "UA.II.A",
+    "status": "draft-review"
+  },
+  {
+    "id": "AIR-ALT-001",
+    "topic": "Airspace",
+    "stem": "Terrain is 1200 ft MSL and the aircraft is 300 ft AGL. What altitude is it at MSL?",
+    "choices": [
+      "1500 ft",
+      "900 ft",
+      "300 ft"
+    ],
+    "rationales": [
+      "Add height above terrain to terrain elevation.",
+      "Subtracting reverses the conversion.",
+      "300 ft is the height AGL."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/",
+    "acsTask": "UA.II.A",
+    "status": "draft-review"
+  },
+  {
+    "id": "AIR-MEF-001",
+    "topic": "Airspace",
+    "stem": "What does a sectional maximum elevation figure represent?",
+    "choices": [
+      "A chart quadrangle elevation figure accounting for terrain and obstacles",
+      "An ATC authorization ceiling",
+      "A guaranteed safe drone altitude"
+    ],
+    "rationales": [
+      "MEFs summarize elevation information using chart conventions.",
+      "Authorization is separate.",
+      "MEFs are not a guarantee of clearance or legality."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/",
+    "acsTask": "UA.II.A",
+    "status": "draft-review"
+  },
+  {
+    "id": "AIR-TFR-001",
+    "topic": "Airspace",
+    "stem": "A chart shows no controlled airspace at a site. Why check current TFRs anyway?",
+    "choices": [
+      "Temporary restrictions can apply independently of charted airspace",
+      "Class G is exempt from all restrictions",
+      "Sectional charts show every active temporary restriction"
+    ],
+    "rationales": [
+      "Current restrictions can change after chart publication.",
+      "Uncontrolled airspace does not remove all restrictions.",
+      "A printed chart cannot show every current temporary restriction."
+    ],
+    "correct": 0,
+    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.47",
+    "acsTask": "UA.II.B",
+    "status": "draft-review"
+  },
+  {
+    "id": "WX-WIND-001",
+    "topic": "Weather",
+    "stem": "Decode 24015G25KT in a METAR.",
+    "choices": [
+      "Wind from 240° true at 15 kt gusting 25 kt",
+      "Wind toward 240° at 25 kt",
+      "Wind from 240° magnetic at 15 mph"
+    ],
+    "rationales": [
+      "METAR direction is true and speed is in knots.",
+      "Direction is from, not toward; 25 is gust speed.",
+      "The reference and units are wrong."
+    ],
+    "correct": 0,
+    "source": "https://aviationweather.gov/help/data/",
+    "acsTask": "UA.III.A",
+    "status": "draft-review"
+  },
+  {
+    "id": "WX-CEIL-001",
+    "topic": "Weather",
+    "stem": "A METAR includes SCT005 BKN012 OVC030. What is the reported ceiling?",
+    "choices": [
+      "1200 ft AGL",
+      "500 ft AGL",
+      "3000 ft AGL"
+    ],
+    "rationales": [
+      "The lowest broken or overcast layer defines the ceiling here.",
+      "Scattered clouds do not constitute a ceiling.",
+      "The overcast layer is higher than the broken layer."
+    ],
+    "correct": 0,
+    "source": "https://aviationweather.gov/help/data/",
+    "acsTask": "UA.III.A",
+    "status": "draft-review"
+  },
+  {
+    "id": "WX-TAF-001",
+    "topic": "Weather",
+    "stem": "What does TEMPO indicate in a TAF?",
+    "choices": [
+      "Temporary fluctuations during a specified period",
+      "Permanent change for the entire forecast",
+      "A current observation"
+    ],
+    "rationales": [
+      "TEMPO identifies temporary forecast conditions.",
+      "It does not replace prevailing conditions throughout the forecast.",
+      "A TAF is a forecast, not an observation."
+    ],
+    "correct": 0,
+    "source": "https://aviationweather.gov/help/data/",
+    "acsTask": "UA.III.A",
+    "status": "draft-review"
+  },
+  {
+    "id": "WX-DA-001",
+    "topic": "Weather",
+    "stem": "At the same pressure altitude, warmer air generally causes what change?",
+    "choices": [
+      "Higher density altitude",
+      "Lower density altitude",
+      "No change in density altitude"
+    ],
+    "rationales": [
+      "Warmer air is less dense, increasing density altitude.",
+      "This reverses the temperature effect.",
+      "Density altitude accounts for nonstandard temperature."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
+    "acsTask": "UA.III.B",
+    "status": "draft-review"
+  },
+  {
+    "id": "PER-CG-001",
+    "topic": "Performance",
+    "stem": "Why must an off-center payload be evaluated before flight?",
+    "choices": [
+      "It can shift center of gravity and reduce control margins",
+      "It always improves stability",
+      "Only total weight matters"
+    ],
+    "rationales": [
+      "Payload location affects balance and control demands.",
+      "An offset is not inherently beneficial.",
+      "Weight and distribution both matter."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
+    "acsTask": "UA.IV.A",
+    "status": "draft-review"
+  },
+  {
+    "id": "PER-WIND-001",
+    "topic": "Performance",
+    "stem": "A drone holds 20 kt airspeed into a direct 25 kt headwind. What is its signed forward groundspeed?",
+    "choices": [
+      "−5 kt",
+      "5 kt forward",
+      "45 kt forward"
+    ],
+    "rationales": [
+      "20 − 25 = −5 kt; no positive forward progress.",
+      "The negative sign indicates backward movement in this simplified model.",
+      "Adding models a tailwind, not a headwind."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
+    "acsTask": "UA.IV.A",
+    "status": "draft-review"
+  },
+  {
+    "id": "PER-RESERVE-001",
+    "topic": "Performance",
+    "stem": "Why plan a battery reserve?",
+    "choices": [
+      "To account for uncertainty and contingency needs",
+      "To guarantee a fixed flight duration",
+      "To permit exceeding manufacturer limits"
+    ],
+    "rationales": [
+      "Reserve provides margin for changing conditions and recovery.",
+      "Actual endurance depends on many variables.",
+      "Reserve does not override limits."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
+    "acsTask": "UA.IV.A",
+    "status": "draft-review"
+  },
+  {
+    "id": "PER-DA-001",
+    "topic": "Performance",
+    "stem": "How can high density altitude affect rotorcraft performance?",
+    "choices": [
+      "Reduced air density can reduce available thrust margin",
+      "It guarantees longer endurance",
+      "It eliminates payload limitations"
+    ],
+    "rationales": [
+      "Lower density can require more effort to produce lift; aircraft-specific performance matters.",
+      "Endurance is not guaranteed.",
+      "Manufacturer limits still apply."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
+    "acsTask": "UA.IV.A",
+    "status": "draft-review"
+  },
+  {
+    "id": "OPS-FATIGUE-001",
+    "topic": "Operations",
+    "stem": "A pilot is too fatigued to operate safely. What is appropriate?",
+    "choices": [
+      "Delay or arrange a qualified fit replacement",
+      "Use caffeine and fly regardless",
+      "Transfer responsibility to the client"
+    ],
+    "rationales": [
+      "Fitness is necessary for safe operation.",
+      "Stimulants do not guarantee fitness.",
+      "The client cannot remove pilot responsibility."
+    ],
+    "correct": 0,
+    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.17",
+    "acsTask": "UA.V.E",
+    "status": "draft-review"
+  },
+  {
+    "id": "OPS-PAVE-001",
+    "topic": "Operations",
+    "stem": "A client deadline is which PAVE risk category?",
+    "choices": [
+      "External pressures",
+      "Aircraft",
+      "Pilot certification"
+    ],
+    "rationales": [
+      "A deadline is external pressure.",
+      "Aircraft refers to equipment and performance.",
+      "Certification is not the category for a deadline."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
+    "acsTask": "UA.V.D",
+    "status": "draft-review"
+  },
+  {
+    "id": "OPS-LOST-001",
+    "topic": "Operations",
+    "stem": "Why evaluate lost-link behavior before launch?",
+    "choices": [
+      "To assess whether the configured contingency is suitable for the site",
+      "To guarantee the link never fails",
+      "To eliminate the need for visual awareness"
+    ],
+    "rationales": [
+      "Contingency behavior must be evaluated against hazards and aircraft capabilities.",
+      "Configuration cannot prevent every failure.",
+      "Visual awareness remains necessary."
+    ],
+    "correct": 0,
+    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.49",
+    "acsTask": "UA.V.C",
+    "status": "draft-review"
   }
 ];
