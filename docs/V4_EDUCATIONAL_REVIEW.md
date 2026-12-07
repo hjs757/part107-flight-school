@@ -1,0 +1,15 @@
+# Educational quality checkpoint — December 7, 2026
+
+Baseline browser QA run 47804157548: 68 passed, 1 intentional skip, no failures. New suite has 72 planned cases; not yet verified.
+
+## ACS alignment
+FAA-S-ACS-10B (April 2021) remains listed at https://www.faa.gov/training_testing/testing/acs. Reviewed knowledge tables in https://www.faa.gov/training_testing/testing/acs/uas_acs.pdf (printed pages 2–19); visually checked waiver page 6 (PDF page 12). 94 of 99 items have an editor-assigned knowledge code, 32 task assignments corrected, five retained at task level: AIR-ALT-001, PER-RESERVE-001, REG-RETEST-001, REG-TEMP-001, OPS-MAINT-001. These are editorial alignments, not official FAA codes assigned to actual exam items. Study topic labels unchanged, so instructional bank counts and scoring architecture are preserved. All 99 IDs retained, no new questions, all remain draft-review. Task UA.I.D.K1 lacks a standalone question; the waiver lesson now addresses the rule and safe-operation demonstration. Do not mistake task representation for complete knowledge-element coverage.
+
+## Corrections
+REG-NIGHT-001 now asks for the exact minimum, because 3 NM is more than 3 SM and could otherwise satisfy the rule. §107.29 checked. REG-RID-002 and FRIA lesson specify both aircraft and control operator remain inside and visual capability throughout, §89.115(b) checked. AIR-OBS-002 distinguishes MSL and AGL. AIR-SHELF-001 names fictional Class B. AIR-GRID-002 removes preapproval language. REG-MOVE-001 clarifies compensation/hire condition; REG-MULTI-001 specifies RPIC role. Direct regulatory references added for Category 1, 3, 4, sustained assembly, moving vehicles, restricted areas and Standard RID. These links are candidate source improvements; not all individual sections were freshly opened. §107.9 checked: property damage threshold strictly >$500, excluding drone. §107.205 checked: waiver list does not include hazardous-material carriage. Full per-item independent accuracy audit still outstanding.
+
+## Authentic chart references
+FAA April 2026 advisory https://www.faa.gov/training_testing/testing/April_2026_Edition.pdf pages 9 and 10 visually inspected. Public samples include Washington sectional MIV and Las Vegas sectional GCN, both dated Jun 12–Aug 7 2025. MIV dashed magenta airport surface E; GCN CTAF 119.0 MHz when tower closed, ATIS 124.3, confirmed on FAA's marked sample. Added linked worked walkthroughs, explicitly dated and not for navigation. The FAA samples reveal answers, so not blind scored items. Current full Washington PDF retrieval still fails; no embedded chart assets or verified Norfolk-specific answers. April advisory anticipated Oct 27 rollout; later November advisory reported Oct 26 (see release gates).
+
+## Release status
+Original 390 items still supply full exams; 99 draft items feed source practice and academy assessments. No main merge. Need complete per-question source review, knowledge-element coverage gap analysis, legacy crosswalk, exam recovery decision, chart assets if available, physical-device and accessibility validation. Do not claim FAA approval or guaranteed readiness.
