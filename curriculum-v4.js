@@ -137,16 +137,16 @@ const curriculumV4 = [
   {
     "id": "OPS-YIELD-001",
     "topic": "Operations",
-    "stem": "A helicopter approaches your mapping area. What is the appropriate priority?",
+    "stem": "A helicopter approaches your survey flight path while you are below 200 ft AGL. What is your priority?",
     "choices": [
       "Yield and remain well clear",
-      "Finish the mapping line first",
-      "Climb toward the helicopter"
+      "Maintain your survey track because you are below the ordinary altitude ceiling",
+      "Cross ahead of the helicopter even if separation is not assured"
     ],
     "rationales": [
       "Small UAS must yield right of way and remain well clear.",
-      "Mission completion does not override yielding.",
-      "Climbing toward conflicting traffic increases risk."
+      "The altitude ceiling does not give the drone priority.",
+      "Passing ahead requires being well clear; do not create a collision hazard."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-107.37",
@@ -299,16 +299,16 @@ const curriculumV4 = [
   {
     "id": "REG-HAZ-001",
     "topic": "Regulations",
-    "stem": "May a small UAS carry hazardous material under ordinary Part 107 operations?",
+    "stem": "A client asks you to transport a substance that is hazardous material as defined in 49 CFR 171.8. May you do so under ordinary Part 107?",
     "choices": [
       "No",
-      "Yes if under 55 lb",
-      "Yes with landowner consent"
+      "Yes, if the total takeoff weight is below 55 lb",
+      "Yes, if the shipment remains hazardous material but meets ground-transport packaging rules"
     ],
     "rationales": [
       "Section 107.36 prohibits carriage of hazardous material.",
-      "Weight does not remove this prohibition.",
-      "Landowner consent does not remove it."
+      "The weight definition does not create a hazmat exception.",
+      "Ground-transport packaging compliance does not remove §107.36's carriage prohibition."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-107.36",
@@ -353,16 +353,16 @@ const curriculumV4 = [
   {
     "id": "OPS-PIC-001",
     "topic": "Operations",
-    "stem": "Who has final authority and responsibility for a small UAS operation?",
+    "stem": "A certificated crew member manipulates the controls while another person is designated RPIC. Who retains final operational authority?",
     "choices": [
       "Remote pilot in command",
-      "Paying client",
-      "Visual observer"
+      "The control operator whenever manipulating the controls",
+      "The person designated as visual observer when spotting hazards"
     ],
     "rationales": [
       "The RPIC is directly responsible and final authority.",
-      "Payment does not transfer operational authority.",
-      "An observer assists but does not replace RPIC responsibility."
+      "Manipulating controls does not transfer the designated RPIC's final authority.",
+      "Observer duties do not replace RPIC authority."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-107.19",
@@ -1215,16 +1215,16 @@ const curriculumV4 = [
   {
     "id": "REG-MULTI-001",
     "topic": "Regulations",
-    "stem": "A pilot wants to act as RPIC of two automated mapping drones simultaneously without a waiver. Is this allowed?",
+    "stem": "A single RPIC plans to supervise two simultaneous automated survey flights, each with its own control operator. No applicable waiver exists. May that RPIC act in both operations?",
     "choices": [
       "No",
-      "Yes, because both use autopilot",
-      "Yes, if each has Remote ID"
+      "Yes, because separate operators manipulate each set of controls",
+      "Yes, because the aircraft fly separate automated routes"
     ],
     "rationales": [
       "One person cannot serve in the specified roles for multiple aircraft simultaneously.",
-      "Automation does not remove the restriction.",
-      "Remote ID does not remove the restriction."
+      "Separate control operators do not remove the restriction on acting as RPIC for multiple aircraft simultaneously.",
+      "Separate routes and automation do not create an exception."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-107.35",
@@ -1269,16 +1269,16 @@ const curriculumV4 = [
   {
     "id": "REG-REPORT-002",
     "topic": "Regulations",
-    "stem": "A drone is destroyed, with $1,800 damage to the drone only. No injury, loss of consciousness or other property damage occurs. Is §107.9 reporting triggered by these facts?",
+    "stem": "A drone suffers $1,800 in damage. Repairable property other than the drone incurs $200 in total repair costs; there is no serious injury or loss of consciousness. Is §107.9 reporting required on these facts alone?",
     "choices": [
       "No",
-      "Yes, because the drone damage exceeds $500",
-      "Yes, every crash must be reported under §107.9"
+      "Yes, because combined aircraft and other-property repair costs exceed $500",
+      "Yes, because damage to the drone alone exceeds $500"
     ],
     "rationales": [
       "The property threshold excludes damage to the small unmanned aircraft itself.",
-      "Drone damage is excluded.",
-      "Not every crash meets these reporting criteria."
+      "Aircraft damage is excluded from the property-damage calculation.",
+      "The $500 threshold concerns other property, not the small unmanned aircraft itself."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-107.9",
@@ -1402,16 +1402,16 @@ const curriculumV4 = [
   {
     "id": "REG-DROP-001",
     "topic": "Regulations",
-    "stem": "Does Part 107 prohibit every release of an object from a drone?",
+    "stem": "A survey team wants to release a lightweight marker from a drone. Does §107.23(b) impose a categorical prohibition on dropping objects?",
     "choices": [
       "No; dropping an object in a manner creating undue hazard is prohibited",
-      "Yes, any release is prohibited",
-      "No restrictions apply to lightweight objects"
+      "Yes, even if the release creates no undue hazard",
+      "No, provided the object weighs less than 0.55 lb, regardless of risk"
     ],
     "rationales": [
       "The rule addresses undue hazard; other rules may apply.",
-      "The prohibition is not absolute.",
-      "Weight alone does not eliminate hazard."
+      "The provision addresses undue hazard, not all drops.",
+      "The Category 1 weight criterion does not establish permission to create an undue hazard."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-107.23",
@@ -1429,16 +1429,16 @@ const curriculumV4 = [
   {
     "id": "REG-ADS-001",
     "topic": "Regulations",
-    "stem": "Can a Part 107 drone use ADS-B Out in transmit mode by default?",
+    "stem": "A drone is equipped with ADS-B Out and Standard Remote ID. Without specific Administrator authorization, may the pilot operate ADS-B Out in transmit mode under Part 107?",
     "choices": [
       "No, unless authorized by the Administrator",
-      "Yes, whenever near an airport",
-      "Yes, if Remote ID is also enabled"
+      "Yes, if operating in controlled airspace with ordinary ATC authorization",
+      "Yes, if ADS-B Out is used in addition to Standard Remote ID"
     ],
     "rationales": [
       "Transmit mode requires specific authorization.",
-      "Airport proximity does not grant permission.",
-      "Remote ID is distinct from ADS-B Out."
+      "Ordinary airspace authorization does not itself authorize ADS-B Out transmission under §107.53.",
+      "Part 89 compliance is separate from the Part 107 transmit prohibition."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-107.53",
@@ -2297,16 +2297,16 @@ const curriculumV4 = [
   {
     "id": "OPS-AIRPORT-001",
     "topic": "Operations",
-    "stem": "A proposed survey in Class G would interfere with a nearby heliport's traffic pattern. What should the RPIC do?",
+    "stem": "A Class G survey route crosses a heliport's traffic pattern and would interfere with arriving aircraft. What must the RPIC do?",
     "choices": [
       "Revise or postpone the mission to avoid interference",
-      "Proceed because Class G is uncontrolled",
-      "Proceed if under 400 feet"
+      "Proceed once the crew monitors the advisory frequency, despite the interference",
+      "Proceed below 400 ft AGL even though interference is expected"
     ],
     "rationales": [
       "Airport and heliport interference is prohibited regardless of class.",
-      "Class G does not remove this obligation.",
-      "Altitude alone does not prevent interference."
+      "Monitoring advisory calls does not permit interference.",
+      "The altitude limit does not supersede the prohibition on interfering with airport or heliport operations."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-107.43",
@@ -2324,16 +2324,16 @@ const curriculumV4 = [
   {
     "id": "OPS-VO-002",
     "topic": "Operations",
-    "stem": "The crew cannot maintain effective communication with the designated visual observer. What should happen to the planned operation?",
+    "stem": "The operation depends on a designated observer's visual monitoring. The communication link fails. What is the appropriate response?",
     "choices": [
       "Use a safe contingency and restore compliant coordination before continuing that operation",
-      "Continue unchanged if imagery is still recording",
-      "Let the observer manage the flight alone"
+      "Continue the VO-dependent route if the aircraft remains visible to the observer",
+      "Continue the VO-dependent route and establish communication after the current flight line"
     ],
     "rationales": [
       "Effective crew communication is required when a VO is used.",
-      "Data collection does not take priority.",
-      "RPIC responsibility remains."
+      "Visibility does not replace effective communication among required crew.",
+      "Section 107.33 requires effective communication throughout a VO-assisted operation."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-107.33",
@@ -2351,16 +2351,16 @@ const curriculumV4 = [
   {
     "id": "OPS-VLOS-001",
     "topic": "Operations",
-    "stem": "A building blocks the pilot's ability to see the aircraft and the camera feed remains available. Does the camera alone satisfy ordinary VLOS?",
+    "stem": "A building prevents the pilot from being able to see the drone with unaided vision other than corrective lenses. A VO can still see it. Does a camera feed alone restore the pilot's required visual capability?",
     "choices": [
       "No",
-      "Yes if the video is high resolution",
-      "Yes if the drone has GPS"
+      "Yes, provided the observer continues exercising direct visual observation",
+      "Yes, provided the pilot can determine altitude and position from live telemetry"
     ],
     "rationales": [
       "The crew members specified in §107.31 must be able to see the aircraft unaided except for corrective lenses; the camera alone does not establish this capability.",
-      "Resolution does not change the rule.",
-      "GPS cannot replace visual capability."
+      "A VO may exercise the capability, but the other specified crew must still be able to see the aircraft under §107.31(a).",
+      "Telemetry does not restore the required unaided visual capability."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-107.31",
@@ -2405,16 +2405,16 @@ const curriculumV4 = [
   {
     "id": "OPS-POWER-001",
     "topic": "Operations",
-    "stem": "A battery cannot provide enough power for the intended mission. Which response is appropriate?",
+    "stem": "Preflight energy estimates show the battery cannot support the intended survey duration. Which response satisfies the applicable power requirement?",
     "choices": [
       "Use a suitable battery or revise the mission within available power",
-      "Ignore the predicted shortfall",
-      "Disable low-battery alerts"
+      "Launch the full plan and rely on automatic low-battery return",
+      "Launch the full plan because the pack meets its rated capacity despite the predicted shortfall"
     ],
     "rationales": [
       "Under §107.49(d), ensure available power is sufficient for the intended operating time; use an appropriate battery or plan a shorter safe operation.",
-      "A predicted energy shortfall should not be disregarded.",
-      "Disabling warnings does not add available power."
+      "Automatic recovery is not a substitute for ensuring sufficient power before flight.",
+      "Rated capacity does not establish sufficient available power for actual operating conditions."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-107.49",
@@ -2432,16 +2432,16 @@ const curriculumV4 = [
   {
     "id": "OPS-PAYLOAD-001",
     "topic": "Operations",
-    "stem": "An attached survey sensor shifts during the preflight inspection. What should happen before takeoff?",
+    "stem": "A survey payload shifts in its mount, although total takeoff weight and initial CG are within limits. What must happen before takeoff?",
     "choices": [
       "Secure it and confirm acceptable flight characteristics",
-      "Launch because it is lightweight",
-      "Compensate with extra speed"
+      "Proceed because the measured weight and initial CG are within limits",
+      "Proceed at reduced speed without securing the mount"
     ],
     "rationales": [
       "Section 107.49(e) requires carried and attached objects to be secure and not adversely affect flight characteristics or controllability.",
-      "A lightweight sensor can still shift or interfere with the aircraft.",
-      "Extra speed cannot resolve an insecure load."
+      "Acceptable static weight and initial balance do not meet the secure-attachment requirement.",
+      "Reduced speed does not secure the load or establish controllability."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-107.49",
@@ -2459,16 +2459,16 @@ const curriculumV4 = [
   {
     "id": "OPS-MAINT-001",
     "topic": "Operations",
-    "stem": "During flight an abnormal vibration indicates the drone may no longer be safe. What is the appropriate response?",
+    "stem": "During a survey an abnormal vibration gives the RPIC reason to know the aircraft is no longer safe to operate. What is the appropriate response?",
     "choices": [
       "Safely terminate the flight and investigate",
-      "Finish every planned mapping line",
-      "Ignore it until the next scheduled inspection"
+      "Continue at reduced speed if the aircraft has no fault annunciation",
+      "Finish the current survey line before recovering even though safe condition is no longer established"
     ],
     "rationales": [
       "Do not continue normal flight when unsafe condition is known or suspected.",
-      "Mission completeness is secondary.",
-      "Inspection intervals do not excuse known defects."
+      "A lack of an electronic warning does not override the known unsafe condition.",
+      "Section 107.15(b) requires discontinuing unsafe flight, not completing a data-collection segment."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-107.15",
@@ -2486,16 +2486,16 @@ const curriculumV4 = [
   {
     "id": "OPS-FIT-001",
     "topic": "Operations",
-    "stem": "A designated visual observer knows a physical or mental condition would interfere with safe operation. What should the crew do?",
+    "stem": "A designated VO knows a medication causes impairment that would interfere with safe participation. What should the crew do?",
     "choices": [
       "Replace the observer or postpone until safe participation is possible",
-      "Continue because only the RPIC must be fit",
-      "Ask the observer to conceal the condition"
+      "Keep the observer in that role because the RPIC is not impaired",
+      "Keep the observer in that role if the RPIC assumes responsibility for the observer's impairment"
     ],
     "rationales": [
       "Under §107.17, a person with a known or reasonably apparent interfering physical or mental condition must not manipulate controls, act as RPIC or VO, or directly participate. Replace the observer if appropriate, or postpone.",
-      "The prohibition applies to more than the remote pilot.",
-      "Concealing the condition does not remove the safety risk or the regulatory prohibition."
+      "Section 107.17 applies to the VO as well as the RPIC.",
+      "RPIC responsibility does not remove the prohibition on unsafe participation."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-107.17",
