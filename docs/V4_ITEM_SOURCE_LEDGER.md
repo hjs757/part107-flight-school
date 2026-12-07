@@ -1,8 +1,12 @@
 # Item-level source review — December 7, 2026
 
-99 original stable IDs retained. 55 regulatory-text checked, 21 guidance checked, 23 pending. All remain draft-review pending independent educational approval. Direct eCFR Parts 107, 89 and 48 reviewed, displaying Title 14 current through December 3, 2026. FAA ACS 10B knowledge tables revisited; night/ADS-B page visually checked. 95 editorial code mappings, four task-only. Source review is not proof of exhaustive coverage or official exam alignment. Prior run 47810930972: 71 passed, 1 intentional skip, 0 failures. Updated tests pending.
+All 99 original stable IDs retained. Recorded review states: 55 regulatory-text checked, 23 guidance checked, 12 chart-text checked, 9 handbook checked; none awaiting an initial editorial source pass. The first 76 review records were carried forward from the preceding checkpoint, not independently rechecked in this pass. All remain draft-review; 95 editorial code mappings and four task-only. No claim of official question codes or full knowledge-element coverage.
 
-FAA LAANC page last updated Nov 23, 2026; authorization page retrieval failed, so working FAA LAANC reference substituted for relevant questions. FAA facility maps FAQ, on-airport guidance, AIM 3-4, 4-1 and 4-3, UAS AIP ENR 8.8, Chart Supplement index, FAA restrictions page and NWS Aviation Weather Center data guidance reviewed. Chart guide and handbook-dependent items remain pending this pass. Canonical eCFR short section URLs verified by sample redirects (107.110, 89.115, 48.100); not every URL independently opened. Corrected moving-vehicle scenario to specify occupants, clarified level terrain for structure exception, registration renewal wording and sustained flight Remote ID pathways. No change to keyed answers or stable IDs. Legacy 390-item scored bank unchanged; no migration or release.
+## Final 23-item pass
+FAA-G-8082-22 (August 2016) visually inspected at printed pp. 21–22, 29–30, 53–56; used only for enduring performance/decision principles, not current rules. FAA Chart Users' Guide dated January 22 2026 indexed text pp. 11–12, 15–17, 21, 26–27 reviewed; direct PDF screenshot retrieval failed. Thus 12 chart items have text-based verification only. Rotorcraft performance cross-checked against indexed FAA helicopter handbook chapter 7, and general density-altitude principles visually confirmed in the study guide. Wind component arithmetic independently checked; signed velocity distinguished from nonnegative groundspeed. §107.49(b),(d) supports contingency and power planning, not a universal reserve percentage. Corrected MEF explanation (upward rounding and applicable allowances), same-location AGL/MSL assumption, magenta vignette wording. Keyed answer indices and stable IDs unchanged. No new questions. Prior run 47822810299 completed successfully; latest regression run not yet confirmed.
+
+## Release boundary
+Legacy 390-item bank still supplies scored exams. Full independent accuracy approval, legacy-bank review, authentic chart asset retrieval, physical device and accessibility validation, interrupted exam recovery and release documentation remain. No deployment.
 
 | ID | Study subject | Editorial ACS mapping | Review status | Reference |
 |---|---|---|---|---|
@@ -24,20 +28,20 @@ FAA LAANC page last updated Nov 23, 2026; authorization page retrieval failed, s
 | OPS-EMERG-001 | Operations | UA.I.B.K5 | regulatory-text-checked | [Source](https://www.ecfr.gov/current/title-14/section-107.21) |
 | OPS-VO-001 | Operations | UA.I.B.K11 | regulatory-text-checked | [Source](https://www.ecfr.gov/current/title-14/section-107.33) |
 | WX-HORIZ-001 | Weather | UA.I.B.K21d | regulatory-text-checked | [Source](https://www.ecfr.gov/current/title-14/section-107.51) |
-| AIR-SHELF-001 | Airspace | UA.II.A.K1a | pending | [Source](https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/) |
-| AIR-ALT-001 | Airspace | UA.II.A | pending | [Source](https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/) |
-| AIR-MEF-001 | Airspace | UA.V.B.K6a | pending | [Source](https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/) |
+| AIR-SHELF-001 | Airspace | UA.II.A.K1a | chart-text-checked | [Source](https://aeronav.faa.gov/user_guide/cug-complete_20260122.pdf#page=16) |
+| AIR-ALT-001 | Airspace | UA.II.A | chart-text-checked | [Source](https://aeronav.faa.gov/user_guide/cug-complete_20260122.pdf#page=11) |
+| AIR-MEF-001 | Airspace | UA.V.B.K6a | chart-text-checked | [Source](https://aeronav.faa.gov/user_guide/cug-complete_20260122.pdf#page=12) |
 | AIR-TFR-001 | Airspace | UA.II.A.K3 | regulatory-text-checked | [Source](https://www.ecfr.gov/current/title-14/section-107.47) |
 | WX-WIND-001 | Weather | UA.III.A.K2 | guidance-checked | [Source](https://aviationweather.gov/help/data/) |
 | WX-CEIL-001 | Weather | UA.III.A.K2 | guidance-checked | [Source](https://aviationweather.gov/help/data/) |
 | WX-TAF-001 | Weather | UA.III.A.K3 | guidance-checked | [Source](https://aviationweather.gov/help/data/) |
-| WX-DA-001 | Weather | UA.III.B.K1a | pending | [Source](https://www.faa.gov/regulations_policies/handbooks_manuals/aviation) |
-| PER-CG-001 | Performance | UA.IV.A.K1b | pending | [Source](https://www.faa.gov/regulations_policies/handbooks_manuals/aviation) |
-| PER-WIND-001 | Performance | UA.III.B.K1b | pending | [Source](https://www.faa.gov/regulations_policies/handbooks_manuals/aviation) |
-| PER-RESERVE-001 | Performance | UA.IV.A | pending | [Source](https://www.faa.gov/regulations_policies/handbooks_manuals/aviation) |
-| PER-DA-001 | Performance | UA.III.B.K1a | pending | [Source](https://www.faa.gov/regulations_policies/handbooks_manuals/aviation) |
+| WX-DA-001 | Weather | UA.III.B.K1a | handbook-checked | [Source](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=29) |
+| PER-CG-001 | Performance | UA.IV.A.K1b | handbook-checked | [Source](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=37) |
+| PER-WIND-001 | Performance | UA.III.B.K1b | guidance-checked | [Source](https://www.faa.gov/air_traffic/publications/atpubs/aip_html/part2_enr_section_1.5.html) |
+| PER-RESERVE-001 | Performance | UA.IV.A | guidance-checked | [Source](https://www.ecfr.gov/current/title-14/section-107.49) |
+| PER-DA-001 | Performance | UA.III.B.K1a | handbook-checked | [Source](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch07.pdf#page=2) |
 | OPS-FATIGUE-001 | Operations | UA.V.E.K5 | regulatory-text-checked | [Source](https://www.ecfr.gov/current/title-14/section-107.17) |
-| OPS-PAVE-001 | Operations | UA.V.D.K5 | pending | [Source](https://www.faa.gov/regulations_policies/handbooks_manuals/aviation) |
+| OPS-PAVE-001 | Operations | UA.V.D.K5 | handbook-checked | [Source](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=63) |
 | OPS-LOST-001 | Operations | UA.V.C.K3 | regulatory-text-checked | [Source](https://www.ecfr.gov/current/title-14/section-107.49) |
 | REG-RID-001 | Regulations | UA.I.F.K6 | regulatory-text-checked | [Source](https://www.ecfr.gov/current/title-14/section-89.305) |
 | REG-RID-002 | Regulations | UA.I.F.K2 | regulatory-text-checked | [Source](https://www.ecfr.gov/current/title-14/section-89.115) |
@@ -61,10 +65,10 @@ FAA LAANC page last updated Nov 23, 2026; authorization page retrieval failed, s
 | REG-DROP-001 | Regulations | UA.I.B.K6b | regulatory-text-checked | [Source](https://www.ecfr.gov/current/title-14/section-107.23) |
 | REG-ADS-001 | Regulations | UA.I.B.K28 | regulatory-text-checked | [Source](https://www.ecfr.gov/current/title-14/section-107.53) |
 | REG-CERT-002 | Regulations | UA.I.A.K5 | regulatory-text-checked | [Source](https://www.ecfr.gov/current/title-14/section-107.7) |
-| AIR-SYM-001 | Airspace | UA.II.A.K1b | pending | [Source](https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/) |
-| AIR-SYM-002 | Airspace | UA.II.A.K1c | pending | [Source](https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/) |
-| AIR-SYM-003 | Airspace | UA.II.A.K1d | pending | [Source](https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/) |
-| AIR-SHELF-002 | Airspace | UA.II.A.K1b | pending | [Source](https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/) |
+| AIR-SYM-001 | Airspace | UA.II.A.K1b | chart-text-checked | [Source](https://aeronav.faa.gov/user_guide/cug-complete_20260122.pdf#page=16) |
+| AIR-SYM-002 | Airspace | UA.II.A.K1c | chart-text-checked | [Source](https://aeronav.faa.gov/user_guide/cug-complete_20260122.pdf#page=16) |
+| AIR-SYM-003 | Airspace | UA.II.A.K1d | chart-text-checked | [Source](https://aeronav.faa.gov/user_guide/cug-complete_20260122.pdf#page=16) |
+| AIR-SHELF-002 | Airspace | UA.II.A.K1b | chart-text-checked | [Source](https://aeronav.faa.gov/user_guide/cug-complete_20260122.pdf#page=16) |
 | AIR-E-001 | Airspace | UA.II.B.K2 | regulatory-text-checked | [Source](https://www.ecfr.gov/current/title-14/section-107.41) |
 | AIR-E-002 | Airspace | UA.II.B.K2 | regulatory-text-checked | [Source](https://www.ecfr.gov/current/title-14/section-107.41) |
 | AIR-GRID-001 | Airspace | UA.II.B.K2 | guidance-checked | [Source](https://www.faa.gov/uas/getting_started/laanc) |
@@ -73,10 +77,10 @@ FAA LAANC page last updated Nov 23, 2026; authorization page retrieval failed, s
 | AIR-AUTH-003 | Airspace | UA.II.B.K2 | guidance-checked | [Source](https://www.faa.gov/airports/new_entrants/on_airport_operations) |
 | AIR-AUTH-004 | Airspace | UA.II.B.K2 | guidance-checked | [Source](https://www.faa.gov/uas/getting_started/laanc) |
 | AIR-AUTH-005 | Airspace | UA.II.B.K2 | guidance-checked | [Source](https://www.faa.gov/uas/getting_started/laanc) |
-| AIR-MEF-002 | Airspace | UA.V.B.K6a | pending | [Source](https://aeronav.faa.gov/user_guide/cug-complete_20250612.pdf#page=12) |
-| AIR-MEF-003 | Airspace | UA.V.B.K6a | pending | [Source](https://aeronav.faa.gov/user_guide/cug-complete_20250612.pdf#page=12) |
-| AIR-OBS-001 | Airspace | UA.V.B.K6a | pending | [Source](https://aeronav.faa.gov/user_guide/cug-complete_20250612.pdf#page=11) |
-| AIR-OBS-002 | Airspace | UA.V.B.K6a | pending | [Source](https://aeronav.faa.gov/user_guide/cug-complete_20250612.pdf#page=11) |
+| AIR-MEF-002 | Airspace | UA.V.B.K6a | chart-text-checked | [Source](https://aeronav.faa.gov/user_guide/cug-complete_20260122.pdf#page=12) |
+| AIR-MEF-003 | Airspace | UA.V.B.K6a | chart-text-checked | [Source](https://aeronav.faa.gov/user_guide/cug-complete_20260122.pdf#page=12) |
+| AIR-OBS-001 | Airspace | UA.V.B.K6a | chart-text-checked | [Source](https://aeronav.faa.gov/user_guide/cug-complete_20260122.pdf#page=11) |
+| AIR-OBS-002 | Airspace | UA.V.B.K6a | chart-text-checked | [Source](https://aeronav.faa.gov/user_guide/cug-complete_20260122.pdf#page=11) |
 | AIR-SUA-001 | Airspace | UA.II.A.K2 | guidance-checked | [Source](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_4.html) |
 | AIR-SUA-002 | Airspace | UA.II.A.K2 | regulatory-text-checked | [Source](https://www.ecfr.gov/current/title-14/section-107.45) |
 | AIR-SUA-003 | Airspace | UA.II.A.K2 | guidance-checked | [Source](https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_4.html) |
@@ -84,7 +88,7 @@ FAA LAANC page last updated Nov 23, 2026; authorization page retrieval failed, s
 | AIR-TFR-002 | Airspace | UA.II.A.K3 | guidance-checked | [Source](https://www.faa.gov/uas/getting_started/where_can_i_fly/airspace_restrictions/tfr) |
 | AIR-TFR-003 | Airspace | UA.II.A.K3 | guidance-checked | [Source](https://www.faa.gov/uas/getting_started/where_can_i_fly/airspace_restrictions/tfr) |
 | AIR-CS-001 | Airspace | UA.V.B.K6b | guidance-checked | [Source](https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dafd/) |
-| AIR-CT-001 | Airspace | UA.V.B.K6a | pending | [Source](https://aeronav.faa.gov/user_guide/cug-complete_20250612.pdf#page=21) |
+| AIR-CT-001 | Airspace | UA.V.B.K6a | chart-text-checked | [Source](https://aeronav.faa.gov/user_guide/cug-complete_20260122.pdf#page=21) |
 | OPS-CTAF-001 | Operations | UA.V.A.K2 | guidance-checked | [Source](https://www.faa.gov/air_traffic/publications/aim_html/chap4_section_1.html) |
 | OPS-RADIO-001 | Operations | UA.V.A.K2 | guidance-checked | [Source](https://www.faa.gov/Air_traffic/publications/atpubs/aIP_html/part2_enr_section_8.8.html) |
 | OPS-RADIO-002 | Operations | UA.V.A.K2 | guidance-checked | [Source](https://www.faa.gov/Air_traffic/publications/atpubs/aIP_html/part2_enr_section_8.8.html) |
@@ -99,9 +103,9 @@ FAA LAANC page last updated Nov 23, 2026; authorization page retrieval failed, s
 | OPS-PAYLOAD-001 | Operations | UA.V.F.K2 | regulatory-text-checked | [Source](https://www.ecfr.gov/current/title-14/section-107.49) |
 | OPS-MAINT-001 | Operations | UA.I.B.K2 | regulatory-text-checked | [Source](https://www.ecfr.gov/current/title-14/section-107.15) |
 | OPS-FIT-001 | Operations | UA.V.E.K7 | regulatory-text-checked | [Source](https://www.ecfr.gov/current/title-14/section-107.17) |
-| OPS-IMSAFE-001 | Operations | UA.V.E.K7 | pending | [Source](https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak) |
-| OPS-ATT-001 | Operations | UA.V.D.K4 | pending | [Source](https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak) |
-| OPS-ATT-002 | Operations | UA.V.D.K4 | pending | [Source](https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak) |
-| OPS-ATT-003 | Operations | UA.V.D.K4 | pending | [Source](https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak) |
-| OPS-CRM-001 | Operations | UA.V.D.K2 | pending | [Source](https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak) |
+| OPS-IMSAFE-001 | Operations | UA.V.E.K7 | handbook-checked | [Source](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=63) |
+| OPS-ATT-001 | Operations | UA.V.D.K4 | handbook-checked | [Source](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=62) |
+| OPS-ATT-002 | Operations | UA.V.D.K4 | handbook-checked | [Source](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=62) |
+| OPS-ATT-003 | Operations | UA.V.D.K4 | handbook-checked | [Source](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=62) |
+| OPS-CRM-001 | Operations | UA.V.D.K2 | handbook-checked | [Source](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=61) |
 | OPS-ABORT-001 | Operations | UA.V.C.K1 | regulatory-text-checked | [Source](https://www.ecfr.gov/current/title-14/section-107.19) |
