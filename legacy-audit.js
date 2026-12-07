@@ -1379,5 +1379,883 @@ const legacyAudit = [
     "reviewScope": "official-guidance-or-regulatory-reference",
     "editorialReview": "2026-12-07",
     "revised": true
+  },
+  {
+    "id": 52,
+    "topic": "Operations",
+    "concept": "preflight",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.49",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 53,
+    "topic": "Operations",
+    "concept": "vlos-definition",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.31",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 54,
+    "topic": "Operations",
+    "concept": "unaided-vision",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.31",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 55,
+    "topic": "Operations",
+    "concept": "vo-role",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.33",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 56,
+    "topic": "Operations",
+    "concept": "crm",
+    "disposition": "exam-candidate",
+    "source": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=61",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 57,
+    "topic": "Operations",
+    "concept": "impulsivity",
+    "disposition": "exam-candidate",
+    "source": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=62",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 58,
+    "topic": "Operations",
+    "concept": "invulnerability",
+    "disposition": "exam-candidate",
+    "source": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=62",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 59,
+    "topic": "Operations",
+    "concept": "macho",
+    "disposition": "exam-candidate",
+    "source": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=62",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 60,
+    "topic": "Operations",
+    "concept": "yield",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.37",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 61,
+    "topic": "Operations",
+    "concept": "lost-link",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.49",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 62,
+    "topic": "Operations",
+    "concept": "propeller-condition",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.15",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 63,
+    "topic": "Operations",
+    "concept": "rid-elements",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-89",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 64,
+    "topic": "Operations",
+    "concept": "rid-weight",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/section-89.105",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 65,
+    "topic": "Operations",
+    "concept": "fria",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/section-89.115",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 66,
+    "topic": "Operations",
+    "concept": "category1-eligibility",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.110",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 67,
+    "topic": "Operations",
+    "concept": "category1-assembly",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.110",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 68,
+    "topic": "Operations",
+    "concept": "landing-contingency",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.19",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 69,
+    "topic": "Operations",
+    "concept": "checklists",
+    "disposition": "exam-candidate",
+    "source": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=61",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 70,
+    "topic": "Operations",
+    "concept": "fitness",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.17",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 71,
+    "topic": "Operations",
+    "concept": "emergency-deviation",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.21",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 93,
+    "topic": "Operations",
+    "concept": "yield",
+    "disposition": "duplicate-practice",
+    "representative": 60,
+    "source": "https://www.ecfr.gov/current/title-14/section-107.37",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 94,
+    "topic": "Operations",
+    "concept": "client-pressure-decision",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.19",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 95,
+    "topic": "Operations",
+    "concept": "battery-damage",
+    "disposition": "exam-candidate",
+    "source": "https://www.epa.gov/recycle/frequent-questions-lithium-ion-batteries",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 96,
+    "topic": "Operations",
+    "concept": "navigation-contingency",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.49",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 97,
+    "topic": "Operations",
+    "concept": "hazard-callout",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.33",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 98,
+    "topic": "Operations",
+    "concept": "fitness",
+    "disposition": "duplicate-practice",
+    "representative": 70,
+    "source": "https://www.ecfr.gov/current/title-14/section-107.17",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 112,
+    "topic": "Operations",
+    "concept": "client-pressure-decision",
+    "disposition": "duplicate-practice",
+    "representative": 94,
+    "source": "https://www.ecfr.gov/current/title-14/section-107.19",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 113,
+    "topic": "Operations",
+    "concept": "yield",
+    "disposition": "duplicate-practice",
+    "representative": 60,
+    "source": "https://www.ecfr.gov/current/title-14/section-107.37",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 114,
+    "topic": "Operations",
+    "concept": "battery-damage",
+    "disposition": "duplicate-practice",
+    "representative": 95,
+    "source": "https://www.epa.gov/recycle/used-lithium-ion-batteries",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 293,
+    "topic": "Operations",
+    "concept": "weather-minima-combined",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "arithmetic-and-regulatory-minima-checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 294,
+    "topic": "Operations",
+    "concept": "weather-minima-combined",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "arithmetic-and-regulatory-minima-checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 295,
+    "topic": "Operations",
+    "concept": "weather-minima-combined",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "arithmetic-and-regulatory-minima-checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 296,
+    "topic": "Operations",
+    "concept": "weather-minima-combined",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "arithmetic-and-regulatory-minima-checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 297,
+    "topic": "Operations",
+    "concept": "weather-minima-combined",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "arithmetic-and-regulatory-minima-checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 298,
+    "topic": "Operations",
+    "concept": "weather-minima-combined",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "arithmetic-and-regulatory-minima-checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 299,
+    "topic": "Operations",
+    "concept": "weather-minima-combined",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "arithmetic-and-regulatory-minima-checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 300,
+    "topic": "Operations",
+    "concept": "weather-minima-combined",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "arithmetic-and-regulatory-minima-checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 301,
+    "topic": "Operations",
+    "concept": "weather-minima-combined",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "arithmetic-and-regulatory-minima-checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 302,
+    "topic": "Operations",
+    "concept": "weather-minima-combined",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "arithmetic-and-regulatory-minima-checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 303,
+    "topic": "Operations",
+    "concept": "weather-minima-combined",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "arithmetic-and-regulatory-minima-checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 304,
+    "topic": "Operations",
+    "concept": "weather-minima-combined",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "arithmetic-and-regulatory-minima-checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 305,
+    "topic": "Operations",
+    "concept": "weather-minima-combined",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "arithmetic-and-regulatory-minima-checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 306,
+    "topic": "Operations",
+    "concept": "weather-minima-combined",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "arithmetic-and-regulatory-minima-checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 307,
+    "topic": "Operations",
+    "concept": "weather-minima-combined",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "arithmetic-and-regulatory-minima-checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 308,
+    "topic": "Operations",
+    "concept": "weather-minima-combined",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "arithmetic-and-regulatory-minima-checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 309,
+    "topic": "Operations",
+    "concept": "weather-minima-combined",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "arithmetic-and-regulatory-minima-checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 310,
+    "topic": "Operations",
+    "concept": "weather-minima-combined",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "arithmetic-and-regulatory-minima-checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 311,
+    "topic": "Operations",
+    "concept": "weather-minima-combined",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "arithmetic-and-regulatory-minima-checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 312,
+    "topic": "Operations",
+    "concept": "weather-minima-combined",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "arithmetic-and-regulatory-minima-checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 313,
+    "topic": "Operations",
+    "concept": "weather-minima-combined",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "arithmetic-and-regulatory-minima-checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 314,
+    "topic": "Operations",
+    "concept": "weather-minima-combined",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "arithmetic-and-regulatory-minima-checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 315,
+    "topic": "Operations",
+    "concept": "weather-minima-combined",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "arithmetic-and-regulatory-minima-checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 316,
+    "topic": "Operations",
+    "concept": "weather-minima-combined",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
+    "reviewScope": "arithmetic-and-regulatory-minima-checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 317,
+    "topic": "Operations",
+    "concept": "yield",
+    "disposition": "duplicate-practice",
+    "representative": 60,
+    "source": "https://www.ecfr.gov/current/title-14/section-107.37",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 318,
+    "topic": "Operations",
+    "concept": "battery-damage",
+    "disposition": "duplicate-practice",
+    "representative": 95,
+    "source": "https://www.epa.gov/recycle/frequent-questions-lithium-ion-batteries",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 319,
+    "topic": "Operations",
+    "concept": "vlos-obstruction",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.31",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 320,
+    "topic": "Operations",
+    "concept": "pave-external-pressure",
+    "disposition": "exam-candidate",
+    "source": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=63",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 321,
+    "topic": "Operations",
+    "concept": "independent-checkpoints",
+    "disposition": "professional-only",
+    "source": "https://pubs.usgs.gov/publication/ofr20231033/full",
+    "reviewScope": "survey application; USGS reference; outside core exam",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 333,
+    "topic": "Operations",
+    "concept": "lost-link",
+    "disposition": "duplicate-practice",
+    "representative": 61,
+    "source": "https://www.ecfr.gov/current/title-14/section-107.49",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 334,
+    "topic": "Operations",
+    "concept": "crew-briefing",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.49",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 335,
+    "topic": "Operations",
+    "concept": "impulsivity",
+    "disposition": "duplicate-practice",
+    "representative": 57,
+    "source": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=62",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 336,
+    "topic": "Operations",
+    "concept": "invulnerability",
+    "disposition": "duplicate-practice",
+    "representative": 58,
+    "source": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=62",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 337,
+    "topic": "Operations",
+    "concept": "resignation",
+    "disposition": "exam-candidate",
+    "source": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=62",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 338,
+    "topic": "Operations",
+    "concept": "macho",
+    "disposition": "duplicate-practice",
+    "representative": 59,
+    "source": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=62",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 339,
+    "topic": "Operations",
+    "concept": "anti-authority",
+    "disposition": "exam-candidate",
+    "source": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=62",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 340,
+    "topic": "Operations",
+    "concept": "ops-340",
+    "disposition": "duplicate-practice",
+    "representative": 27,
+    "source": "https://www.faa.gov/about/initiatives/notam/what_is_a_notam",
+    "reviewScope": "reference carried forward from airspace audit",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 341,
+    "topic": "Operations",
+    "concept": "ops-341",
+    "disposition": "duplicate-practice",
+    "representative": 26,
+    "source": "https://tfr.faa.gov/",
+    "reviewScope": "reference carried forward from airspace audit",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 342,
+    "topic": "Operations",
+    "concept": "ctaf",
+    "disposition": "exam-candidate",
+    "source": "https://www.faa.gov/Air_traffic/publications/atpubs/aIP_html/part2_enr_section_8.8.html",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 343,
+    "topic": "Operations",
+    "concept": "vo-role",
+    "disposition": "duplicate-practice",
+    "representative": 55,
+    "source": "https://www.ecfr.gov/current/title-14/section-107.33",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 344,
+    "topic": "Operations",
+    "concept": "post-strike-inspection",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.15",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 345,
+    "topic": "Operations",
+    "concept": "alternate-landing",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.49",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 346,
+    "topic": "Operations",
+    "concept": "navigation-contingency",
+    "disposition": "duplicate-practice",
+    "representative": 96,
+    "source": "https://www.ecfr.gov/current/title-14/section-107.49",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 347,
+    "topic": "Operations",
+    "concept": "rotor-wash",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.49",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 348,
+    "topic": "Operations",
+    "concept": "battery-reserve",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.49",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 349,
+    "topic": "Operations",
+    "concept": "fitness",
+    "disposition": "duplicate-practice",
+    "representative": 70,
+    "source": "https://www.ecfr.gov/current/title-14/section-107.17",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 350,
+    "topic": "Operations",
+    "concept": "situational-awareness",
+    "disposition": "exam-candidate",
+    "source": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=61",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 380,
+    "topic": "Operations",
+    "concept": "vo-communication-loss",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.33",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 381,
+    "topic": "Operations",
+    "concept": "firmware-check",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.15",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 382,
+    "topic": "Operations",
+    "concept": "pave",
+    "disposition": "exam-candidate",
+    "source": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=63",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 383,
+    "topic": "Operations",
+    "concept": "anti-authority",
+    "disposition": "exam-candidate",
+    "source": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=62",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 384,
+    "topic": "Operations",
+    "concept": "lost-link",
+    "disposition": "duplicate-practice",
+    "representative": 61,
+    "source": "https://www.ecfr.gov/current/title-14/section-107.49",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 385,
+    "topic": "Operations",
+    "concept": "rid-module",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/section-89.315",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 386,
+    "topic": "Operations",
+    "concept": "category1-eligibility",
+    "disposition": "duplicate-practice",
+    "representative": 66,
+    "source": "https://www.ecfr.gov/current/title-14/section-107.110",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 387,
+    "topic": "Operations",
+    "concept": "category3-assembly",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.125",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 388,
+    "topic": "Operations",
+    "concept": "night-light-reduction",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.29",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": false
+  },
+  {
+    "id": 389,
+    "topic": "Operations",
+    "concept": "unsafe-flight",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.15",
+    "reviewScope": "editorial review; applicable primary rule or guidance; manufacturer-specific details not independently checked",
+    "editorialReview": "2026-12-07",
+    "revised": true
   }
 ];
