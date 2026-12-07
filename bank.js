@@ -230,3 +230,37 @@ bank[355][1]="Repairable property other than the drone incurs exactly $500 in to
 bank[355][3]="Repair costs of $500 or less do not trigger the property-damage reporting criterion. For total loss, use fair market value instead.";
 bank[356][1]="On level terrain, a pilot is 300 ft horizontally from a tower whose top is 180 ft AGL. What is the maximum altitude under the structure exception alone?";
 bank[356][3]="Within a 400-ft radius, the aircraft may fly up to 400 ft above the structure's uppermost limit: 180 + 400 = 580 ft AGL. Other restrictions apply.";
+
+// v4 airspace editorial corrections; legacy IDs and answer keys preserved.
+bank[16][1]="Which of these airspace classes is not listed in the ordinary prior ATC authorization requirement of §107.41?";
+bank[16][3]="Class G is not included in §107.41; Classes B, C, D and the lateral boundaries of airport-designated surface Class E are included. Other restrictions still apply.";
+bank[19][1]="A dashed blue boundary around an airport normally represents which airspace class on a sectional?";
+bank[19][3]="Dashed blue delineates Class D; consult the vertical limits and effective hours.";
+bank[20][1]="What airspace does a dashed magenta airport-area boundary normally depict?";
+bank[20][3]="Dashed magenta depicts surface Class E. Check whether the area is designated for an airport under §107.41.";
+bank[21][1]="What does a magenta transition vignette normally indicate on a sectional?";
+bank[21][3]="The magenta vignette marks a 700-ft AGL Class E floor where applicable. Use the chart legend and adjoining boundaries to identify the applicable side.";
+bank[23][1]="At the aircraft's location, ground elevation is 120 ft MSL and aircraft height is 350 ft AGL. What is aircraft altitude MSL?";
+bank[23][3]="120 + 350 = 470 ft MSL; use the ground elevation directly beneath the aircraft.";
+bank[24][1]="What does the FAA's LAANC system facilitate where available?";
+bank[24][3]="LAANC processes applicable airspace authorization requests; a submitted request or grid value alone is not permission. Other rules still apply.";
+bank[25][1]="Does a UAS facility map grid number itself grant airspace authorization?";
+bank[25][3]="The grid is an informational altitude used in authorization processing. Obtain applicable approval before flight.";
+bank[28][1]="What is a restricted area on an aeronautical chart?";
+bank[28][3]="Restricted airspace may contain hazardous activities. Under §107.45, obtain permission from the using or controlling agency before operating within its applicable limits.";
+bank[359][1]="A fictional sectional shows Class B shelf limits of 100/30. What is the shelf floor?";
+bank[359][3]="Class B shelf labels are hundreds of feet MSL: 30 × 100 = 3,000 ft MSL. The floor is inclusive; inside the shelf footprint, authorization is required before entry.";
+bank[360][1]="A fictional obstacle is labeled 920 (310). What is its height above local ground?";
+bank[360][3]="The parenthesized value is 310 ft AGL; 920 ft is the obstacle top elevation MSL.";
+bank[361][1]="A sectional quadrangle has a maximum elevation figure of 2 with a small 7. What elevation does it represent?";
+bank[361][3]="27 × 100 = 2,700 ft MSL. An MEF incorporates elevation data and applicable allowances; it does not guarantee obstacle clearance or authorize flight.";
+bank[362][1]="On a sectional chart, what does an airport symbol shown in blue normally indicate?";
+bank[362][3]="Blue indicates an airport with a control tower; consult tower hours and airspace designation separately.";
+bank[363][1]="Before flying near a stadium on game day, what is the best action?";
+bank[363][3]="Check the actual current TFR notice and other restrictions; applicability depends on the event, location, altitude and time.";
+bank[364][1]="What does a military operations area (MOA) signify?";
+bank[364][3]="MOAs may contain military training activity. Check the published vertical limits, activity status and hazards; an MOA is not automatically a prohibited area.";
+bank[365][1]="What should an RPIC do before operating within the applicable limits of an active restricted area?";
+bank[365][3]="Under §107.45, permission from the using or controlling agency is required to operate within prohibited or restricted areas.";
+bank[366][1]="What is the difference between a UAS facility map and issued ATC authorization?";
+bank[366][3]="A facility map provides altitude information for authorization processing, not flight permission. Obtain applicable authorization and check restrictions.";
