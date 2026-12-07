@@ -128,12 +128,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
-    "edited": false,
+    "questionQuality": "redesigned-pending-quality-review",
+    "edited": true,
     "key": "Remote pilot in command",
-    "signature": "[\"Who has final authority over flight?\",[\"Remote pilot in command\",\"Visual observer\",\"Property owner\"],\"The remote PIC is directly responsible and has final authority over the operation.\"]",
+    "signature": "[\"An RPIC delegates manipulation of the controls to a certificated crew member. Who retains final operational authority?\",[\"Remote pilot in command\",\"The designated control operator whenever holding the controls\",\"The person who owns the aircraft\"],\"The remote PIC is directly responsible and has final authority over the operation.\"]",
     "note": "RPIC retains final authority; client or VO does not assume it.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "legacy:9",
@@ -188,12 +189,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
-    "edited": false,
+    "questionQuality": "redesigned-pending-quality-review",
+    "edited": true,
     "key": "No",
-    "signature": "[\"Can a drone carry hazardous material under Part 107?\",[\"No\",\"Yes below 400 ft\",\"Yes with a visual observer\"],\"Section 107.36 prohibits carriage of hazardous material.\"]",
+    "signature": "[\"A small UAS would transport a material classified as hazardous under 49 CFR 171.8. Is that carriage permitted under ordinary Part 107?\",[\"No\",\"Yes if the shipment meets a limited-quantity packaging exception but remains classified as hazardous\",\"Yes if the RPIC has received a ground transportation hazmat certificate\"],\"Section 107.36 prohibits carriage of hazardous material.\"]",
     "note": "Hazardous-material carriage prohibition; altitude, consent and VO do not remove it.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "legacy:13",
@@ -248,12 +250,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
-    "edited": false,
+    "questionQuality": "redesigned-pending-quality-review",
+    "edited": true,
     "key": "Yes",
-    "signature": "[\"A person briefly loses consciousness during a drone operation. Is FAA reporting required under §107.9?\",[\"Yes\",\"Only if hospitalized\",\"Only if the drone is destroyed\"],\"Any loss of consciousness independently triggers reporting within 10 calendar days.\"]",
+    "signature": "[\"A bystander briefly loses consciousness as a result of a small UAS operation but recovers without hospitalization. Does §107.9 require an FAA report?\",[\"Yes\",\"Only if the injury also meets the serious-injury criterion\",\"Only if the event also causes over $500 in other-property damage\"],\"Any loss of consciousness independently triggers reporting within 10 calendar days.\"]",
     "note": "10 calendar days; serious injury or any loss of consciousness; repair threshold strictly over $500, excluding aircraft itself; total loss uses fair market value.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "legacy:331",
@@ -263,12 +266,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
-    "edited": false,
+    "questionQuality": "redesigned-pending-quality-review",
+    "edited": true,
     "key": "13",
-    "signature": "[\"What is the minimum age for an owner to register their small unmanned aircraft themselves under Part 48?\",[\"13\",\"16\",\"21\"],\"Under §48.25, if the owner is younger than 13, a person aged at least 13 must register the aircraft.\"]",
+    "signature": "[\"An otherwise eligible owner wants to register a small UAS personally under Part 48. What is the minimum age in years?\",[\"13\",\"14\",\"16\"],\"Under §48.25, if the owner is younger than 13, a person aged at least 13 must register the aircraft.\"]",
     "note": "Owner under 13 must have a person at least 13 register; other registration eligibility requirements apply.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "legacy:332",
@@ -278,12 +282,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
-    "edited": false,
+    "questionQuality": "redesigned-pending-quality-review",
+    "edited": true,
     "key": "Yes to the extent necessary to address the emergency",
-    "signature": "[\"May the RPIC deviate from Part 107 during an in-flight emergency requiring immediate action?\",[\"Yes to the extent necessary to address the emergency\",\"Never\",\"Yes for convenience\"],\"§107.21 allows only the deviation necessary to meet the emergency; submit a written report if requested by the Administrator.\"]",
+    "signature": "[\"An in-flight emergency requires immediate action. May the RPIC depart from a Part 107 rule to address it?\",[\"Yes to the extent necessary to address the emergency\",\"Only after receiving a waiver for the rule\",\"Yes, to the extent necessary to complete the original mission after the emergency is resolved\"],\"§107.21 allows only the deviation necessary to meet the emergency; submit a written report if requested by the Administrator.\"]",
     "note": "Necessary deviation for immediate in-flight emergency; written report on request, not an automatic deadline.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "legacy:351",
@@ -293,12 +298,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
-    "edited": false,
+    "questionQuality": "redesigned-pending-quality-review",
+    "edited": true,
     "key": "No",
-    "signature": "[\"A pilot passes the UAG test but has no temporary or permanent certificate. May they act as ordinary Part 107 RPIC?\",[\"No\",\"Yes immediately\",\"Yes if supervised by a client\"],\"Passing a knowledge test is not issuance of a remote pilot certificate. See §§107.12 and 107.63.\"]",
+    "signature": "[\"An applicant passes the initial UAG test and submits a certificate application, but neither a temporary nor permanent certificate has been issued. May the applicant act as RPIC under ordinary Part 107?\",[\"No\",\"Yes, the passing test report serves as a temporary certificate\",\"Yes, submitting the application confers temporary privileges\"],\"Passing a knowledge test is not issuance of a remote pilot certificate. See §§107.12 and 107.63.\"]",
     "note": "Passed knowledge test is not an issued certificate; recency also required.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "legacy:354",
@@ -308,12 +314,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
-    "edited": false,
+    "questionQuality": "redesigned-pending-quality-review",
+    "edited": true,
     "key": "Do not exercise RPIC privileges until current",
-    "signature": "[\"What happens when knowledge recency lapses?\",[\"Do not exercise RPIC privileges until current\",\"Certificate automatically becomes a student certificate\",\"Repeat the initial test every time\"],\"Section 107.65 requires current aeronautical knowledge; recurrent training is available.\"]",
+    "signature": "[\"A remote pilot has an issued certificate but has not satisfied §107.65 during the preceding 24 calendar months. What is required before the pilot next acts as RPIC?\",[\"Do not exercise RPIC privileges until current\",\"Continue using the certificate until its printed expiration date\",\"Renew the aircraft registration to restore pilot knowledge currency\"],\"Section 107.65 requires current aeronautical knowledge; recurrent training is available.\"]",
     "note": "24 calendar months; recurrence and certificate issuance are distinct.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "legacy:355",
@@ -323,12 +330,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
-    "edited": false,
+    "questionQuality": "redesigned-pending-quality-review",
+    "edited": true,
     "key": "No",
-    "signature": "[\"Repairable property other than the drone incurs exactly $500 in total repair costs, including labor and materials. No serious injury or loss of consciousness occurs. Is §107.9 reporting required solely for that damage?\",[\"No\",\"Yes at $500 exactly\",\"Yes for any damage\"],\"Repair costs of $500 or less do not trigger the property-damage reporting criterion. For total loss, use fair market value instead.\"]",
+    "signature": "[\"Repair costs for property other than the drone are $375 in materials and $125 in labor. There is no serious injury or loss of consciousness. Is §107.9 reporting required solely for this repairable damage?\",[\"No\",\"Yes; repair costs equal the reporting threshold and equality triggers it\",\"Yes; the reporting threshold is $500 before labor is included\"],\"Repair costs of $500 or less do not trigger the property-damage reporting criterion. For total loss, use fair market value instead.\"]",
     "note": "10 calendar days; serious injury or any loss of consciousness; repair threshold strictly over $500, excluding aircraft itself; total loss uses fair market value.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "legacy:356",
@@ -368,12 +376,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
-    "edited": false,
+    "questionQuality": "redesigned-pending-quality-review",
+    "edited": true,
     "key": "Class G",
-    "signature": "[\"Which of these airspace classes is not listed in the ordinary prior ATC authorization requirement of §107.41?\",[\"Class G\",\"Class B\",\"Class D\"],\"Class G is not included in §107.41; Classes B, C, D and the lateral boundaries of airport-designated surface Class E are included. Other restrictions still apply.\"]",
+    "signature": "[\"Assuming no other airspace boundaries or restrictions apply, which class is outside the specific prior-ATC-authorization requirement of §107.41?\",[\"Class G\",\"Class C\",\"Class D\"],\"Class G is not included in §107.41; Classes B, C, D and the lateral boundaries of airport-designated surface Class E are included. Other restrictions still apply.\"]",
     "note": "Class G excluded from listed airspace; applicable authorizations still required elsewhere.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "legacy:363",
@@ -383,12 +392,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
-    "edited": false,
+    "questionQuality": "redesigned-pending-quality-review",
+    "edited": true,
     "key": "Check current TFRs and other restrictions",
-    "signature": "[\"Before flying near a stadium on game day, what is the best action?\",[\"Check current TFRs and other restrictions\",\"Assume Class G means unrestricted\",\"Use last month's map only\"],\"Check the actual current TFR notice and other restrictions; applicability depends on the event, location, altitude and time.\"]",
+    "signature": "[\"Your proposed survey is near a stadium during a scheduled event. The sectional shows Class G and you have property access. What must guide the flight decision?\",[\"Check current TFRs and other restrictions\",\"Use the sectional and property access as sufficient clearance\",\"Check only the facility-map grid value, since a stadium restriction does not apply in Class G\"],\"Check the actual current TFR notice and other restrictions; applicability depends on the event, location, altitude and time.\"]",
     "note": "Check and comply with actual applicable restriction; prior authorization does not cancel a TFR. Stadium example also checked FAA stadium and TFR pages.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "legacy:365",
@@ -413,12 +423,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
-    "edited": false,
+    "questionQuality": "redesigned-pending-quality-review",
+    "edited": true,
     "key": "Assess environment and inspect aircraft",
-    "signature": "[\"What should the RPIC do before each ordinary Part 107 flight?\",[\"Assess environment and inspect aircraft\",\"Only check battery\",\"Only check weather\"],\"Assess the environment, inspect for safe condition, brief participants, check control links and ensure adequate power and secure attachments; see §§107.15 and 107.49.\"]",
+    "signature": "[\"The aircraft has adequate battery charge and a valid registration. Before launching at a new survey site, what additional action is required?\",[\"Assess environment and inspect aircraft\",\"Assess the local weather but defer aircraft inspection until after the first flight\",\"Rely on an inspection from a previous mission without checking the current operating environment\"],\"Assess the environment, inspect for safe condition, brief participants, check control links and ensure adequate power and secure attachments; see §§107.15 and 107.49.\"]",
     "note": "Preflight environment and aircraft checks, briefing, links, energy, secure payload, applicable category.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "legacy:53",
@@ -443,12 +454,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
-    "edited": false,
+    "questionQuality": "redesigned-pending-quality-review",
+    "edited": true,
     "key": "No",
-    "signature": "[\"Can binoculars replace required unaided VLOS?\",[\"No\",\"Yes always\",\"Only above 200 ft\"],\"Required visual ability is unaided except corrective lenses; binoculars may supplement but not replace it.\"]",
+    "signature": "[\"A remote pilot cannot determine aircraft position with unaided vision except corrective lenses, and uses binoculars to regain that capability. Can binoculars replace the visual capability required by §107.31?\",[\"No\",\"Yes, if the binoculars let the pilot identify the aircraft continuously\",\"Yes, if a visual observer can independently see the aircraft\"],\"Required visual ability is unaided except corrective lenses; binoculars may supplement but not replace it.\"]",
     "note": "Unaided capability for specified crew, exercised by RPIC and controls operator or VO; video/binoculars not substitutes.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "legacy:55",
@@ -473,12 +485,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
-    "edited": false,
+    "questionQuality": "redesigned-pending-quality-review",
+    "edited": true,
     "key": "Yield and avoid interference",
-    "signature": "[\"What should a pilot do when a manned aircraft approaches?\",[\"Yield and avoid interference\",\"Maintain course regardless\",\"Climb toward it\"],\"Drones must yield and remain well clear of other aircraft.\"]",
+    "signature": "[\"A crewed aircraft approaches the drone's flight path. Which action takes priority under §107.37?\",[\"Yield and avoid interference\",\"Maintain the planned track if the drone remains below 400 ft AGL\",\"Maintain the planned track if the crewed aircraft approaches from the left\"],\"Drones must yield and remain well clear of other aircraft.\"]",
     "note": "Yield to all aircraft and specified vehicles; remain well clear.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "legacy:62",
@@ -548,12 +561,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
-    "edited": false,
+    "questionQuality": "redesigned-pending-quality-review",
+    "edited": true,
     "key": "No",
-    "signature": "[\"Does Category 1 automatically permit sustained flight over open-air assemblies?\",[\"No\",\"Yes without conditions\",\"Only with a camera\"],\"Sustained flight over open-air assemblies must meet §89.110 or §89.115(a) as specified in §107.110(b). An unequipped FRIA operation alone is not sufficient.\"]",
+    "signature": "[\"An aircraft meets Category 1 weight and rotating-part requirements. Is that eligibility alone sufficient for sustained flight over an open-air assembly?\",[\"No\",\"Yes, if the flight remains below 400 ft AGL\",\"Yes, if the unequipped aircraft and pilot are within a FRIA\"],\"Sustained flight over open-air assemblies must meet §89.110 or §89.115(a) as specified in §107.110(b). An unequipped FRIA operation alone is not sufficient.\"]",
     "note": "Sustained assembly operations require compliance with 89.110 or 89.115(a), not FRIA alone.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "legacy:71",
@@ -563,12 +577,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
-    "edited": false,
+    "questionQuality": "redesigned-pending-quality-review",
+    "edited": true,
     "key": "To the extent necessary to meet the emergency",
-    "signature": "[\"During an in-flight emergency requiring immediate action, how far may the RPIC deviate from Part 107?\",[\"To the extent necessary to meet the emergency\",\"Never\",\"For convenience\"],\"Only as necessary to meet the emergency; §107.21 requires a written report if requested by the Administrator.\"]",
+    "signature": "[\"A loss of control threatens people and immediate action requires deviation from a Part 107 limit. What is the permitted scope?\",[\"To the extent necessary to meet the emergency\",\"Any deviation until the aircraft returns to the originally planned route\",\"Only deviations expressly listed in a previously issued waiver\"],\"Only as necessary to meet the emergency; §107.21 requires a written report if requested by the Administrator.\"]",
     "note": "Necessary deviation for immediate in-flight emergency; written report on request, not an automatic deadline.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "legacy:319",
@@ -593,12 +608,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
-    "edited": false,
+    "questionQuality": "redesigned-pending-quality-review",
+    "edited": true,
     "key": "Use the briefed contingency and restore safe coordination",
-    "signature": "[\"A visual observer loses communication with the RPIC. What is the appropriate response?\",[\"Use the briefed contingency and restore safe coordination\",\"Continue as if nothing happened\",\"Let the observer independently authorize flight\"],\"If effective communication with the designated observer cannot be maintained, use a safe contingency and restore compliant coordination before continuing that operation under §107.33.\"]",
+    "signature": "[\"During a survey using a designated VO, the crew loses effective communication with that observer. What is the appropriate response?\",[\"Use the briefed contingency and restore safe coordination\",\"Continue the same VO-dependent operation if the observer can still see the aircraft\",\"Continue the same operation and relay the observer's hazard calls after landing\"],\"If effective communication with the designated observer cannot be maintained, use a safe contingency and restore compliant coordination before continuing that operation under §107.33.\"]",
     "note": "Observer assists hazard awareness; crew maintains effective communication and coordinates.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "legacy:385",
@@ -608,12 +624,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
-    "edited": false,
+    "questionQuality": "redesigned-pending-quality-review",
+    "edited": true,
     "key": "Takeoff location",
-    "signature": "[\"What does a Remote ID broadcast module report instead of control station location?\",[\"Takeoff location\",\"The pilot's home address\",\"The nearest airport frequency\"],\"Under §89.315, a broadcast module reports the aircraft takeoff location; Standard Remote ID includes control-station location under §89.305.\"]",
+    "signature": "[\"A compliant broadcast module replaces Standard Remote ID. Which location is broadcast by the module in place of control-station location?\",[\"Takeoff location\",\"The current position of the person manipulating the controls\",\"The current position of the RPIC if another person manipulates the controls\"],\"Under §89.315, a broadcast module reports the aircraft takeoff location; Standard Remote ID includes control-station location under §89.305.\"]",
     "note": "Broadcast identity and aircraft position; standard control station vs module takeoff position.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "legacy:387",
@@ -623,12 +640,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
-    "edited": false,
+    "questionQuality": "redesigned-pending-quality-review",
+    "edited": true,
     "key": "No",
-    "signature": "[\"Can a Category 3 drone operate over an open-air assembly?\",[\"No\",\"Yes if below 100 ft\",\"Yes with a strobe\"],\"Category 3 prohibits operation over open-air assemblies. See §107.125.\"]",
+    "signature": "[\"A Category 3 aircraft otherwise meets eligibility requirements. May it operate over an open-air assembly solely because access is restricted and attendees have notice?\",[\"No\",\"Yes, provided the restricted-access and notice conditions are met\",\"Yes, provided it does not maintain sustained flight over the assembly\"],\"Category 3 prohibits operation over open-air assemblies. See §107.125.\"]",
     "note": "Category 3 prohibits operations over open-air assemblies.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "legacy:388",
@@ -638,12 +656,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
-    "edited": false,
+    "questionQuality": "redesigned-pending-quality-review",
+    "edited": true,
     "key": "The RPIC determines reduction is in the interest of safety",
-    "signature": "[\"Which is a valid reason to reduce anti-collision light intensity under §107.29?\",[\"The RPIC determines reduction is in the interest of safety\",\"To make the drone invisible to others\",\"To avoid Remote ID\"],\"Intensity may be reduced in the interest of safety, but lights may not be extinguished.\"]",
+    "signature": "[\"During an ordinary night survey, the anti-collision light's glare interferes with safe operation. When may its intensity be reduced?\",[\"The RPIC determines reduction is in the interest of safety\",\"Whenever the flight remains within visual line of sight, even without a safety reason\",\"Whenever the aircraft is below the published facility-map altitude\"],\"Intensity may be reduced in the interest of safety, but lights may not be extinguished.\"]",
     "note": "Specified 3 SM and sufficient flash rate; safety reduction allowed, not extinguishment.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "legacy:389",
@@ -653,12 +672,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
+    "questionQuality": "redesigned-pending-quality-review",
     "edited": true,
     "key": "Discontinue flight safely",
-    "signature": "[\"What should an RPIC do if the aircraft becomes unsafe during flight?\",[\"Discontinue flight safely\",\"Finish the client mission regardless\",\"Transfer liability to the observer\"],\"Under §107.15(b), continued flight is prohibited when a person knows or has reason to know the aircraft is no longer safe to operate. Safely terminate; do not prioritize the client mission.\"]",
+    "signature": "[\"The RPIC has reason to know the aircraft is no longer safe to operate, although it still responds to commands. What is required?\",[\"Discontinue flight safely\",\"Continue to the planned landing point at reduced speed regardless of its distance\",\"Continue the remaining flight lines if telemetry still appears normal\"],\"Under §107.15(b), continued flight is prohibited when a person knows or has reason to know the aircraft is no longer safe to operate. Safely terminate; do not prioritize the client mission.\"]",
     "note": "Unsafe aircraft must not launch or continue; cracked propeller replacement is scenario-specific practical action, not verbatim rule.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "legacy:51",
@@ -668,12 +688,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
-    "edited": false,
+    "questionQuality": "redesigned-pending-quality-review",
+    "edited": true,
     "key": "Prevent shifting and interference with control",
-    "signature": "[\"Why secure a payload?\",[\"Prevent shifting and interference with control\",\"Increase radio range\",\"Avoid registration\"],\"Section 107.49(e) requires carried or attached objects to be secure and not adversely affect flight characteristics or controllability.\"]",
+    "signature": "[\"A survey sensor is within the manufacturer's weight limit but shifts on its mount. Why must the pilot secure it before launch?\",[\"Prevent shifting and interference with control\",\"To comply only with the aircraft's published weight limit\",\"To ensure the aircraft's registration remains valid\"],\"Section 107.49(e) requires carried or attached objects to be secure and not adversely affect flight characteristics or controllability.\"]",
     "note": "Secure carried/attached objects; no adverse flight or control effects.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "draft:REG-ALT-001",
@@ -743,12 +764,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
-    "edited": false,
+    "questionQuality": "redesigned-pending-quality-review",
+    "edited": true,
     "key": "Yield and remain well clear",
-    "signature": "[\"A helicopter approaches your mapping area. What is the appropriate priority?\",[\"Yield and remain well clear\",\"Finish the mapping line first\",\"Climb toward the helicopter\"],[\"Small UAS must yield right of way and remain well clear.\",\"Mission completion does not override yielding.\",\"Climbing toward conflicting traffic increases risk.\"],0]",
+    "signature": "[\"A helicopter approaches your survey flight path while you are below 200 ft AGL. What is your priority?\",[\"Yield and remain well clear\",\"Maintain your survey track because you are below the ordinary altitude ceiling\",\"Cross ahead of the helicopter even if separation is not assured\"],[\"Small UAS must yield right of way and remain well clear.\",\"The altitude ceiling does not give the drone priority.\",\"Passing ahead requires being well clear; do not create a collision hazard.\"],0]",
     "note": "Yield to all aircraft and specified vehicles; remain well clear.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "draft:REG-CERT-001",
@@ -833,12 +855,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
-    "edited": false,
+    "questionQuality": "redesigned-pending-quality-review",
+    "edited": true,
     "key": "No",
-    "signature": "[\"May a small UAS carry hazardous material under ordinary Part 107 operations?\",[\"No\",\"Yes if under 55 lb\",\"Yes with landowner consent\"],[\"Section 107.36 prohibits carriage of hazardous material.\",\"Weight does not remove this prohibition.\",\"Landowner consent does not remove it.\"],0]",
+    "signature": "[\"A client asks you to transport a substance that is hazardous material as defined in 49 CFR 171.8. May you do so under ordinary Part 107?\",[\"No\",\"Yes, if the total takeoff weight is below 55 lb\",\"Yes, if the shipment remains hazardous material but meets ground-transport packaging rules\"],[\"Section 107.36 prohibits carriage of hazardous material.\",\"The weight definition does not create a hazmat exception.\",\"Ground-transport packaging compliance does not remove §107.36's carriage prohibition.\"],0]",
     "note": "Hazardous-material carriage prohibition; altitude, consent and VO do not remove it.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "draft:OPS-PIC-001",
@@ -848,12 +871,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
-    "edited": false,
+    "questionQuality": "redesigned-pending-quality-review",
+    "edited": true,
     "key": "Remote pilot in command",
-    "signature": "[\"Who has final authority and responsibility for a small UAS operation?\",[\"Remote pilot in command\",\"Paying client\",\"Visual observer\"],[\"The RPIC is directly responsible and final authority.\",\"Payment does not transfer operational authority.\",\"An observer assists but does not replace RPIC responsibility.\"],0]",
+    "signature": "[\"A certificated crew member manipulates the controls while another person is designated RPIC. Who retains final operational authority?\",[\"Remote pilot in command\",\"The control operator whenever manipulating the controls\",\"The person designated as visual observer when spotting hazards\"],[\"The RPIC is directly responsible and final authority.\",\"Manipulating controls does not transfer the designated RPIC's final authority.\",\"Observer duties do not replace RPIC authority.\"],0]",
     "note": "RPIC retains final authority; client or VO does not assume it.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "draft:OPS-EMERG-001",
@@ -1073,12 +1097,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
-    "edited": false,
+    "questionQuality": "redesigned-pending-quality-review",
+    "edited": true,
     "key": "No",
-    "signature": "[\"A pilot wants to act as RPIC of two automated mapping drones simultaneously without a waiver. Is this allowed?\",[\"No\",\"Yes, because both use autopilot\",\"Yes, if each has Remote ID\"],[\"One person cannot serve in the specified roles for multiple aircraft simultaneously.\",\"Automation does not remove the restriction.\",\"Remote ID does not remove the restriction.\"],0]",
+    "signature": "[\"A single RPIC plans to supervise two simultaneous automated survey flights, each with its own control operator. No applicable waiver exists. May that RPIC act in both operations?\",[\"No\",\"Yes, because separate operators manipulate each set of controls\",\"Yes, because the aircraft fly separate automated routes\"],[\"One person cannot serve in the specified roles for multiple aircraft simultaneously.\",\"Separate control operators do not remove the restriction on acting as RPIC for multiple aircraft simultaneously.\",\"Separate routes and automation do not create an exception.\"],0]",
     "note": "One person may not act in specified roles for multiple aircraft simultaneously under ordinary rules.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "draft:REG-NIGHT-003",
@@ -1103,12 +1128,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
-    "edited": false,
+    "questionQuality": "redesigned-pending-quality-review",
+    "edited": true,
     "key": "No",
-    "signature": "[\"A drone is destroyed, with $1,800 damage to the drone only. No injury, loss of consciousness or other property damage occurs. Is §107.9 reporting triggered by these facts?\",[\"No\",\"Yes, because the drone damage exceeds $500\",\"Yes, every crash must be reported under §107.9\"],[\"The property threshold excludes damage to the small unmanned aircraft itself.\",\"Drone damage is excluded.\",\"Not every crash meets these reporting criteria.\"],0]",
+    "signature": "[\"A drone suffers $1,800 in damage. Repairable property other than the drone incurs $200 in total repair costs; there is no serious injury or loss of consciousness. Is §107.9 reporting required on these facts alone?\",[\"No\",\"Yes, because combined aircraft and other-property repair costs exceed $500\",\"Yes, because damage to the drone alone exceeds $500\"],[\"The property threshold excludes damage to the small unmanned aircraft itself.\",\"Aircraft damage is excluded from the property-damage calculation.\",\"The $500 threshold concerns other property, not the small unmanned aircraft itself.\"],0]",
     "note": "10 calendar days; serious injury or any loss of consciousness; repair threshold strictly over $500, excluding aircraft itself; total loss uses fair market value.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "draft:REG-REPORT-003",
@@ -1163,12 +1189,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
-    "edited": false,
+    "questionQuality": "redesigned-pending-quality-review",
+    "edited": true,
     "key": "No; dropping an object in a manner creating undue hazard is prohibited",
-    "signature": "[\"Does Part 107 prohibit every release of an object from a drone?\",[\"No; dropping an object in a manner creating undue hazard is prohibited\",\"Yes, any release is prohibited\",\"No restrictions apply to lightweight objects\"],[\"The rule addresses undue hazard; other rules may apply.\",\"The prohibition is not absolute.\",\"Weight alone does not eliminate hazard.\"],0]",
+    "signature": "[\"A survey team wants to release a lightweight marker from a drone. Does §107.23(b) impose a categorical prohibition on dropping objects?\",[\"No; dropping an object in a manner creating undue hazard is prohibited\",\"Yes, even if the release creates no undue hazard\",\"No, provided the object weighs less than 0.55 lb, regardless of risk\"],[\"The rule addresses undue hazard; other rules may apply.\",\"The provision addresses undue hazard, not all drops.\",\"The Category 1 weight criterion does not establish permission to create an undue hazard.\"],0]",
     "note": "Undue hazard criterion; not absolute prohibition on all object release.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "draft:REG-ADS-001",
@@ -1178,12 +1205,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
-    "edited": false,
+    "questionQuality": "redesigned-pending-quality-review",
+    "edited": true,
     "key": "No, unless authorized by the Administrator",
-    "signature": "[\"Can a Part 107 drone use ADS-B Out in transmit mode by default?\",[\"No, unless authorized by the Administrator\",\"Yes, whenever near an airport\",\"Yes, if Remote ID is also enabled\"],[\"Transmit mode requires specific authorization.\",\"Airport proximity does not grant permission.\",\"Remote ID is distinct from ADS-B Out.\"],0]",
+    "signature": "[\"A drone is equipped with ADS-B Out and Standard Remote ID. Without specific Administrator authorization, may the pilot operate ADS-B Out in transmit mode under Part 107?\",[\"No, unless authorized by the Administrator\",\"Yes, if operating in controlled airspace with ordinary ATC authorization\",\"Yes, if ADS-B Out is used in addition to Standard Remote ID\"],[\"Transmit mode requires specific authorization.\",\"Ordinary airspace authorization does not itself authorize ADS-B Out transmission under §107.53.\",\"Part 89 compliance is separate from the Part 107 transmit prohibition.\"],0]",
     "note": "ADS-B Out transmit prohibited absent Administrator authorization; Remote ID distinct.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "draft:REG-CERT-002",
@@ -1238,12 +1266,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
-    "edited": false,
+    "questionQuality": "redesigned-pending-quality-review",
+    "edited": true,
     "key": "Revise or postpone the mission to avoid interference",
-    "signature": "[\"A proposed survey in Class G would interfere with a nearby heliport's traffic pattern. What should the RPIC do?\",[\"Revise or postpone the mission to avoid interference\",\"Proceed because Class G is uncontrolled\",\"Proceed if under 400 feet\"],[\"Airport and heliport interference is prohibited regardless of class.\",\"Class G does not remove this obligation.\",\"Altitude alone does not prevent interference.\"],0]",
+    "signature": "[\"A Class G survey route crosses a heliport's traffic pattern and would interfere with arriving aircraft. What must the RPIC do?\",[\"Revise or postpone the mission to avoid interference\",\"Proceed once the crew monitors the advisory frequency, despite the interference\",\"Proceed below 400 ft AGL even though interference is expected\"],[\"Airport and heliport interference is prohibited regardless of class.\",\"Monitoring advisory calls does not permit interference.\",\"The altitude limit does not supersede the prohibition on interfering with airport or heliport operations.\"],0]",
     "note": "No interference with airport, heliport or seaplane base operations or patterns.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "draft:OPS-VO-002",
@@ -1253,12 +1282,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
-    "edited": false,
+    "questionQuality": "redesigned-pending-quality-review",
+    "edited": true,
     "key": "Use a safe contingency and restore compliant coordination before continuing that operation",
-    "signature": "[\"The crew cannot maintain effective communication with the designated visual observer. What should happen to the planned operation?\",[\"Use a safe contingency and restore compliant coordination before continuing that operation\",\"Continue unchanged if imagery is still recording\",\"Let the observer manage the flight alone\"],[\"Effective crew communication is required when a VO is used.\",\"Data collection does not take priority.\",\"RPIC responsibility remains.\"],0]",
+    "signature": "[\"The operation depends on a designated observer's visual monitoring. The communication link fails. What is the appropriate response?\",[\"Use a safe contingency and restore compliant coordination before continuing that operation\",\"Continue the VO-dependent route if the aircraft remains visible to the observer\",\"Continue the VO-dependent route and establish communication after the current flight line\"],[\"Effective crew communication is required when a VO is used.\",\"Visibility does not replace effective communication among required crew.\",\"Section 107.33 requires effective communication throughout a VO-assisted operation.\"],0]",
     "note": "Observer assists hazard awareness; crew maintains effective communication and coordinates.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "draft:OPS-VLOS-001",
@@ -1268,12 +1298,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
-    "edited": false,
+    "questionQuality": "redesigned-pending-quality-review",
+    "edited": true,
     "key": "No",
-    "signature": "[\"A building blocks the pilot's ability to see the aircraft and the camera feed remains available. Does the camera alone satisfy ordinary VLOS?\",[\"No\",\"Yes if the video is high resolution\",\"Yes if the drone has GPS\"],[\"The crew members specified in §107.31 must be able to see the aircraft unaided except for corrective lenses; the camera alone does not establish this capability.\",\"Resolution does not change the rule.\",\"GPS cannot replace visual capability.\"],0]",
+    "signature": "[\"A building prevents the pilot from being able to see the drone with unaided vision other than corrective lenses. A VO can still see it. Does a camera feed alone restore the pilot's required visual capability?\",[\"No\",\"Yes, provided the observer continues exercising direct visual observation\",\"Yes, provided the pilot can determine altitude and position from live telemetry\"],[\"The crew members specified in §107.31 must be able to see the aircraft unaided except for corrective lenses; the camera alone does not establish this capability.\",\"A VO may exercise the capability, but the other specified crew must still be able to see the aircraft under §107.31(a).\",\"Telemetry does not restore the required unaided visual capability.\"],0]",
     "note": "Unaided capability for specified crew, exercised by RPIC and controls operator or VO; video/binoculars not substitutes.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "draft:OPS-POWER-001",
@@ -1283,12 +1314,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
+    "questionQuality": "redesigned-pending-quality-review",
     "edited": true,
     "key": "Use a suitable battery or revise the mission within available power",
-    "signature": "[\"A battery cannot provide enough power for the intended mission. Which response is appropriate?\",[\"Use a suitable battery or revise the mission within available power\",\"Ignore the predicted shortfall\",\"Disable low-battery alerts\"],[\"Under §107.49(d), ensure available power is sufficient for the intended operating time; use an appropriate battery or plan a shorter safe operation.\",\"A predicted energy shortfall should not be disregarded.\",\"Disabling warnings does not add available power.\"],0]",
+    "signature": "[\"Preflight energy estimates show the battery cannot support the intended survey duration. Which response satisfies the applicable power requirement?\",[\"Use a suitable battery or revise the mission within available power\",\"Launch the full plan and rely on automatic low-battery return\",\"Launch the full plan because the pack meets its rated capacity despite the predicted shortfall\"],[\"Under §107.49(d), ensure available power is sufficient for the intended operating time; use an appropriate battery or plan a shorter safe operation.\",\"Automatic recovery is not a substitute for ensuring sufficient power before flight.\",\"Rated capacity does not establish sufficient available power for actual operating conditions.\"],0]",
     "note": "Sufficient power for intended operating time, no mandated universal percentage.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "draft:OPS-PAYLOAD-001",
@@ -1298,12 +1330,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
+    "questionQuality": "redesigned-pending-quality-review",
     "edited": true,
     "key": "Secure it and confirm acceptable flight characteristics",
-    "signature": "[\"An attached survey sensor shifts during the preflight inspection. What should happen before takeoff?\",[\"Secure it and confirm acceptable flight characteristics\",\"Launch because it is lightweight\",\"Compensate with extra speed\"],[\"Section 107.49(e) requires carried and attached objects to be secure and not adversely affect flight characteristics or controllability.\",\"A lightweight sensor can still shift or interfere with the aircraft.\",\"Extra speed cannot resolve an insecure load.\"],0]",
+    "signature": "[\"A survey payload shifts in its mount, although total takeoff weight and initial CG are within limits. What must happen before takeoff?\",[\"Secure it and confirm acceptable flight characteristics\",\"Proceed because the measured weight and initial CG are within limits\",\"Proceed at reduced speed without securing the mount\"],[\"Section 107.49(e) requires carried and attached objects to be secure and not adversely affect flight characteristics or controllability.\",\"Acceptable static weight and initial balance do not meet the secure-attachment requirement.\",\"Reduced speed does not secure the load or establish controllability.\"],0]",
     "note": "Secure carried/attached objects; no adverse flight or control effects.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "draft:OPS-MAINT-001",
@@ -1313,12 +1346,13 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
-    "edited": false,
+    "questionQuality": "redesigned-pending-quality-review",
+    "edited": true,
     "key": "Safely terminate the flight and investigate",
-    "signature": "[\"During flight an abnormal vibration indicates the drone may no longer be safe. What is the appropriate response?\",[\"Safely terminate the flight and investigate\",\"Finish every planned mapping line\",\"Ignore it until the next scheduled inspection\"],[\"Do not continue normal flight when unsafe condition is known or suspected.\",\"Mission completeness is secondary.\",\"Inspection intervals do not excuse known defects.\"],0]",
+    "signature": "[\"During a survey an abnormal vibration gives the RPIC reason to know the aircraft is no longer safe to operate. What is the appropriate response?\",[\"Safely terminate the flight and investigate\",\"Continue at reduced speed if the aircraft has no fault annunciation\",\"Finish the current survey line before recovering even though safe condition is no longer established\"],[\"Do not continue normal flight when unsafe condition is known or suspected.\",\"A lack of an electronic warning does not override the known unsafe condition.\",\"Section 107.15(b) requires discontinuing unsafe flight, not completing a data-collection segment.\"],0]",
     "note": "Unsafe aircraft must not launch or continue; cracked propeller replacement is scenario-specific practical action, not verbatim rule.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   },
   {
     "id": "draft:OPS-FIT-001",
@@ -1328,11 +1362,12 @@ const regulationAccuracyReview = [
     "sourceAsOf": "2026-12-03",
     "reviewDate": "2026-12-07",
     "sourceStatus": "editorial-primary-text-checked",
-    "questionQuality": "distractor-strength-hold",
-    "edited": false,
+    "questionQuality": "redesigned-pending-quality-review",
+    "edited": true,
     "key": "Replace the observer or postpone until safe participation is possible",
-    "signature": "[\"A designated visual observer knows a physical or mental condition would interfere with safe operation. What should the crew do?\",[\"Replace the observer or postpone until safe participation is possible\",\"Continue because only the RPIC must be fit\",\"Ask the observer to conceal the condition\"],[\"Under §107.17, a person with a known or reasonably apparent interfering physical or mental condition must not manipulate controls, act as RPIC or VO, or directly participate. Replace the observer if appropriate, or postpone.\",\"The prohibition applies to more than the remote pilot.\",\"Concealing the condition does not remove the safety risk or the regulatory prohibition.\"],0]",
+    "signature": "[\"A designated VO knows a medication causes impairment that would interfere with safe participation. What should the crew do?\",[\"Replace the observer or postpone until safe participation is possible\",\"Keep the observer in that role because the RPIC is not impaired\",\"Keep the observer in that role if the RPIC assumes responsibility for the observer's impairment\"],[\"Under §107.17, a person with a known or reasonably apparent interfering physical or mental condition must not manipulate controls, act as RPIC or VO, or directly participate. Replace the observer if appropriate, or postpone.\",\"Section 107.17 applies to the VO as well as the RPIC.\",\"RPIC responsibility does not remove the prohibition on unsafe participation.\"],0]",
     "note": "Known or reasonably apparent condition interfering with safe operation bars applicable crew participation.",
-    "approval": "pending"
+    "approval": "pending",
+    "distractorRevision": "2026-12-07"
   }
 ];
