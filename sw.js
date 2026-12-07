@@ -1,4 +1,4 @@
-const C='flight107-v40-release1';
+const C='flight107-v40-review2';
 const FILES=['./','./index.html','./bank.js','./lessons.js','./academy.js','./curriculum-v4.js','./study-review.js','./legacy-audit.js','./curated-concepts.js','./curated-exam.js','./exam-recovery.js','./academy-theme.css','./manifest.json','./icon.svg','./icon-180.png','./icon-192.png','./icon-512.png','./regulations-lab.html','./airspace-lab.html','./weather-lab.html','./performance-lab.html','./operations-lab.html','./chart-training.html','./calculation-lab.html','./illustrated-lessons.html'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('flight107-')&&k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
