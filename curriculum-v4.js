@@ -593,7 +593,13 @@ const curriculumV4 = [
     "acsTask": "UA.III.A",
     "status": "draft-review",
     "acsKnowledge": "UA.III.A.K2",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "guidance-checked",
+      "reference": "NWS Aviation Weather Center product information",
+      "scope": "keyed answer and distractors reviewed against retrieved guidance; independent approval pending"
+    }
   },
   {
     "id": "WX-CEIL-001",
@@ -614,7 +620,13 @@ const curriculumV4 = [
     "acsTask": "UA.III.A",
     "status": "draft-review",
     "acsKnowledge": "UA.III.A.K2",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "guidance-checked",
+      "reference": "NWS Aviation Weather Center product information",
+      "scope": "keyed answer and distractors reviewed against retrieved guidance; independent approval pending"
+    }
   },
   {
     "id": "WX-TAF-001",
@@ -626,7 +638,7 @@ const curriculumV4 = [
       "A current observation"
     ],
     "rationales": [
-      "TEMPO identifies temporary forecast conditions.",
+      "TEMPO signals short-lived forecast fluctuations, generally one hour or less per occurrence and less than half the specified period in aggregate.",
       "It does not replace prevailing conditions throughout the forecast.",
       "A TAF is a forecast, not an observation."
     ],
@@ -635,7 +647,13 @@ const curriculumV4 = [
     "acsTask": "UA.III.A",
     "status": "draft-review",
     "acsKnowledge": "UA.III.A.K3",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "guidance-checked",
+      "reference": "NWS Aviation Weather Center product information",
+      "scope": "keyed answer and distractors reviewed against retrieved guidance; independent approval pending"
+    }
   },
   {
     "id": "WX-DA-001",
@@ -1561,11 +1579,17 @@ const curriculumV4 = [
       "Even a below-grid operation needs authorization."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/uas/commercial_operators/part_107_airspace_authorizations",
+    "source": "https://www.faa.gov/uas/getting_started/laanc",
     "acsTask": "UA.II.B",
     "status": "draft-review",
     "acsKnowledge": "UA.II.B.K2",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "guidance-checked",
+      "reference": "FAA LAANC guidance and facility map FAQ",
+      "scope": "keyed answer and distractors reviewed against retrieved guidance; independent approval pending"
+    }
   },
   {
     "id": "AIR-GRID-002",
@@ -1582,11 +1606,17 @@ const curriculumV4 = [
       "400 ft is not permission."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/uas/commercial_operators/part_107_airspace_authorizations",
+    "source": "https://www.faa.gov/uas/getting_started/laanc",
     "acsTask": "UA.II.B",
     "status": "draft-review",
     "acsKnowledge": "UA.II.B.K2",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "guidance-checked",
+      "reference": "FAA LAANC guidance and facility map FAQ",
+      "scope": "keyed answer and distractors reviewed against retrieved guidance; independent approval pending"
+    }
   },
   {
     "id": "AIR-AUTH-002",
@@ -1607,7 +1637,13 @@ const curriculumV4 = [
     "acsTask": "UA.II.B",
     "status": "draft-review",
     "acsKnowledge": "UA.II.B.K2",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "guidance-checked",
+      "reference": "FAA LAANC guidance and facility map FAQ",
+      "scope": "keyed answer and distractors reviewed against retrieved guidance; independent approval pending"
+    }
   },
   {
     "id": "AIR-AUTH-003",
@@ -1628,7 +1664,13 @@ const curriculumV4 = [
     "acsTask": "UA.II.B",
     "status": "draft-review",
     "acsKnowledge": "UA.II.B.K2",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "guidance-checked",
+      "reference": "FAA on-airport operations FAQ",
+      "scope": "keyed answer and distractors reviewed against retrieved guidance; independent approval pending"
+    }
   },
   {
     "id": "AIR-AUTH-004",
@@ -1645,11 +1687,17 @@ const curriculumV4 = [
       "Another airport's grid does not grant access."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/uas/commercial_operators/part_107_airspace_authorizations",
+    "source": "https://www.faa.gov/uas/getting_started/laanc",
     "acsTask": "UA.II.B",
     "status": "draft-review",
     "acsKnowledge": "UA.II.B.K2",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "guidance-checked",
+      "reference": "FAA LAANC guidance and facility map FAQ",
+      "scope": "keyed answer and distractors reviewed against retrieved guidance; independent approval pending"
+    }
   },
   {
     "id": "AIR-AUTH-005",
@@ -1666,11 +1714,17 @@ const curriculumV4 = [
       "A client cannot grant ATC authorization."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/uas/commercial_operators/part_107_airspace_authorizations",
+    "source": "https://www.faa.gov/uas/getting_started/laanc",
     "acsTask": "UA.II.B",
     "status": "draft-review",
     "acsKnowledge": "UA.II.B.K2",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "guidance-checked",
+      "reference": "FAA LAANC guidance and facility map FAQ",
+      "scope": "keyed answer and distractors reviewed against retrieved guidance; independent approval pending"
+    }
   },
   {
     "id": "AIR-MEF-002",
@@ -1775,7 +1829,13 @@ const curriculumV4 = [
     "acsTask": "UA.II.A",
     "status": "draft-review",
     "acsKnowledge": "UA.II.A.K2",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "guidance-checked",
+      "reference": "FAA AIM 3-4",
+      "scope": "keyed answer and distractors reviewed against retrieved guidance; independent approval pending"
+    }
   },
   {
     "id": "AIR-SUA-002",
@@ -1823,7 +1883,13 @@ const curriculumV4 = [
     "acsTask": "UA.II.A",
     "status": "draft-review",
     "acsKnowledge": "UA.II.A.K2",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "guidance-checked",
+      "reference": "FAA AIM 3-4",
+      "scope": "keyed answer and distractors reviewed against retrieved guidance; independent approval pending"
+    }
   },
   {
     "id": "AIR-SUA-004",
@@ -1844,7 +1910,13 @@ const curriculumV4 = [
     "acsTask": "UA.II.A",
     "status": "draft-review",
     "acsKnowledge": "UA.II.A.K2",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "guidance-checked",
+      "reference": "FAA AIM 3-4",
+      "scope": "keyed answer and distractors reviewed against retrieved guidance; independent approval pending"
+    }
   },
   {
     "id": "AIR-TFR-002",
@@ -1865,7 +1937,13 @@ const curriculumV4 = [
     "acsTask": "UA.II.A",
     "status": "draft-review",
     "acsKnowledge": "UA.II.A.K3",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "guidance-checked",
+      "reference": "FAA operating restrictions and 107.47",
+      "scope": "keyed answer and distractors reviewed against retrieved guidance; independent approval pending"
+    }
   },
   {
     "id": "AIR-TFR-003",
@@ -1886,7 +1964,13 @@ const curriculumV4 = [
     "acsTask": "UA.II.A",
     "status": "draft-review",
     "acsKnowledge": "UA.II.A.K3",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "guidance-checked",
+      "reference": "FAA operating restrictions and 107.47",
+      "scope": "keyed answer and distractors reviewed against retrieved guidance; independent approval pending"
+    }
   },
   {
     "id": "AIR-CS-001",
@@ -1907,7 +1991,13 @@ const curriculumV4 = [
     "acsTask": "UA.V.B",
     "status": "draft-review",
     "acsKnowledge": "UA.V.B.K6b",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "guidance-checked",
+      "reference": "FAA Chart Supplement index",
+      "scope": "keyed answer and distractors reviewed against retrieved guidance; independent approval pending"
+    }
   },
   {
     "id": "AIR-CT-001",
@@ -1949,7 +2039,13 @@ const curriculumV4 = [
     "acsTask": "UA.V.A",
     "acsKnowledge": "UA.V.A.K2",
     "status": "draft-review",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "guidance-checked",
+      "reference": "FAA AIM 4-1-9 and UAS AIP ENR 8.8",
+      "scope": "keyed answer and distractors reviewed against retrieved guidance; independent approval pending"
+    }
   },
   {
     "id": "OPS-RADIO-001",
@@ -1970,7 +2066,13 @@ const curriculumV4 = [
     "acsTask": "UA.V.A",
     "acsKnowledge": "UA.V.A.K2",
     "status": "draft-review",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "guidance-checked",
+      "reference": "FAA AIM 4-1-9 and UAS AIP ENR 8.8",
+      "scope": "keyed answer and distractors reviewed against retrieved guidance; independent approval pending"
+    }
   },
   {
     "id": "OPS-RADIO-002",
@@ -1991,7 +2093,13 @@ const curriculumV4 = [
     "acsTask": "UA.V.A",
     "acsKnowledge": "UA.V.A.K2",
     "status": "draft-review",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "guidance-checked",
+      "reference": "FAA AIM 4-1-9 and UAS AIP ENR 8.8",
+      "scope": "keyed answer and distractors reviewed against retrieved guidance; independent approval pending"
+    }
   },
   {
     "id": "OPS-TOWER-001",
@@ -2012,7 +2120,13 @@ const curriculumV4 = [
     "acsTask": "UA.V.A",
     "acsKnowledge": "UA.V.A.K1",
     "status": "draft-review",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "guidance-checked",
+      "reference": "FAA AIM 4-1-9 and UAS AIP ENR 8.8",
+      "scope": "keyed answer and distractors reviewed against retrieved guidance; independent approval pending"
+    }
   },
   {
     "id": "OPS-PATTERN-001",
@@ -2033,7 +2147,13 @@ const curriculumV4 = [
     "acsTask": "UA.V.B",
     "status": "draft-review",
     "acsKnowledge": "UA.V.B.K4",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "guidance-checked",
+      "reference": "FAA AIM 4-3-3",
+      "scope": "keyed answer and distractors reviewed against retrieved guidance; independent approval pending"
+    }
   },
   {
     "id": "OPS-PATTERN-002",
@@ -2054,7 +2174,13 @@ const curriculumV4 = [
     "acsTask": "UA.V.B",
     "status": "draft-review",
     "acsKnowledge": "UA.V.B.K4",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "state": "guidance-checked",
+      "reference": "FAA AIM 4-3-3",
+      "scope": "keyed answer and distractors reviewed against retrieved guidance; independent approval pending"
+    }
   },
   {
     "id": "OPS-AIRPORT-001",
