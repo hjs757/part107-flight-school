@@ -9,9 +9,9 @@ const curriculumV4 = [
       "480 ft"
     ],
     "rationales": [
-      "180 + 400 = 580 ft; the structure exception applies within 400 ft horizontally.",
-      "400 ft is the ordinary limit without the structure exception.",
-      "480 ft incorrectly adds horizontal distance to structure height."
+      "On level terrain, 180 + 400 = 580 ft AGL. Section 107.51(b) requires flight within a 400-ft radius and no higher than 400 ft above the structure's immediate uppermost limit. Other restrictions still apply.",
+      "400 ft AGL is the ordinary maximum without the structure exception.",
+      "480 ft does not follow the stated height plus the permitted 400-ft vertical allowance."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-107.51",
@@ -29,7 +29,7 @@ const curriculumV4 = [
   {
     "id": "REG-REPORT-001",
     "topic": "Regulations",
-    "stem": "A flight causes exactly $500 in repair costs to property other than the drone, with no serious injury or loss of consciousness. Is reporting required solely because of that damage?",
+    "stem": "Repairable property other than the drone sustains exactly $500 in total repair costs, including labor and materials. No serious injury or loss of consciousness occurs. Is §107.9 reporting required solely because of that damage?",
     "choices": [
       "No",
       "Yes, within 10 days",
@@ -110,7 +110,7 @@ const curriculumV4 = [
   {
     "id": "PER-MASS-001",
     "topic": "Performance",
-    "stem": "A drone including battery weighs 48 lb and its attached payload weighs 7 lb. Does it meet the ordinary small UAS weight definition?",
+    "stem": "A small unmanned aircraft weighs 48 lb with its battery and all other onboard equipment before a 7 lb payload is attached. Does the 55 lb takeoff weight satisfy the ordinary small unmanned aircraft weight definition?",
     "choices": [
       "No, total is exactly 55 lb",
       "Yes, 55 lb is included",
@@ -279,9 +279,9 @@ const curriculumV4 = [
       "3 nautical miles"
     ],
     "rationales": [
-      "The stated minimum is 3 statute miles, with an adequate flash rate.",
-      "One statute mile is below the minimum.",
-      "Three nautical miles exceeds the minimum but is not the unit and distance specified by the rule."
+      "The specified minimum is 3 statute miles and the flash rate must be adequate to avoid collision; the RPIC may reduce intensity for safety but not extinguish it under the ordinary rule.",
+      "One statute mile is below the specified minimum.",
+      "Three nautical miles is a greater distance, not the minimum specified by the rule."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-107.29",
@@ -441,9 +441,9 @@ const curriculumV4 = [
       "No communication if the observer sees the drone"
     ],
     "rationales": [
-      "Effective communication must be maintained as specified in the rule.",
-      "Delayed communication does not meet the requirement.",
-      "Visual awareness alone does not remove the communication requirement."
+      "Under §107.33(a), the RPIC, person manipulating the controls and VO must maintain effective communication at all times when a VO is used.",
+      "Communication only after landing does not meet the requirement.",
+      "The observer's visual capability does not remove the communication requirement."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-107.33",
@@ -952,9 +952,9 @@ const curriculumV4 = [
       "Only if flown in controlled airspace"
     ],
     "rationales": [
-      "Part 107 requires registration regardless of this small weight.",
-      "The weight exception applies to qualifying recreational operations.",
-      "Airspace does not determine registration."
+      "Part 107 aircraft must be registered under the applicable registration rules, even below 250 g. Section 48.15(b)'s 0.55 lb exception is restricted to exclusively qualifying recreational operations.",
+      "The weight exception does not apply to a Part 107 mapping flight.",
+      "The registration requirement does not depend on airspace class."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-48.15",
@@ -999,16 +999,16 @@ const curriculumV4 = [
   {
     "id": "REG-OOP-001",
     "topic": "Regulations",
-    "stem": "A drone weighs 0.54 lb but has exposed rotating parts capable of lacerating skin. Does it meet Category 1 eligibility?",
+    "stem": "A drone weighs 0.54 lb including everything on board or attached, but has exposed rotating parts that would lacerate skin on impact with a person. Does it satisfy Category 1 aircraft eligibility?",
     "choices": [
       "No",
       "Yes, weight alone qualifies it",
       "Yes, if the pilot has a certificate"
     ],
     "rationales": [
-      "Both weight and rotating-part requirements must be met.",
+      "Section 107.110(a) requires both a weight of 0.55 lb or less throughout the operation and no exposed rotating parts that would lacerate human skin on impact.",
       "Weight alone is insufficient.",
-      "Certification does not change aircraft eligibility."
+      "The pilot's certificate does not change aircraft eligibility."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-107.110",
@@ -1114,9 +1114,9 @@ const curriculumV4 = [
       "Yes, if the drone is registered"
     ],
     "rationales": [
-      "Sustained flight requires the closed/restricted site and notice conditions for Categories 1–3.",
-      "Category eligibility alone is insufficient.",
-      "Registration does not waive the vehicle restrictions."
+      "Under §107.145(b), a Category 1–3 operation must either remain within or over a closed/restricted-access site with occupants on notice, or avoid sustained flight over moving vehicles. Sustained flight on the unrestricted road does not satisfy either option.",
+      "Category 2 eligibility alone does not meet the moving-vehicle operating rule.",
+      "Registration does not remove this operating restriction."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-107.145",
@@ -1296,7 +1296,7 @@ const curriculumV4 = [
   {
     "id": "REG-REPORT-003",
     "topic": "Regulations",
-    "stem": "A bystander briefly loses consciousness after a drone incident but has no property damage. What is required under §107.9?",
+    "stem": "A bystander briefly loses consciousness as a result of a small unmanned aircraft operation. There is no property damage. What is required under §107.9?",
     "choices": [
       "Report to FAA within 10 calendar days",
       "Report only if medical bills exceed $500",
@@ -2412,9 +2412,9 @@ const curriculumV4 = [
       "Disable low-battery alerts"
     ],
     "rationales": [
-      "Verify sufficient power for the planned operating time.",
-      "Known shortfalls are unacceptable.",
-      "Disabling alerts does not add energy."
+      "Under §107.49(d), ensure available power is sufficient for the intended operating time; use an appropriate battery or plan a shorter safe operation.",
+      "A predicted energy shortfall should not be disregarded.",
+      "Disabling warnings does not add available power."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-107.49",
@@ -2439,9 +2439,9 @@ const curriculumV4 = [
       "Compensate with extra speed"
     ],
     "rationales": [
-      "Attachments must be secure and not compromise control.",
-      "Light payloads can still create hazards.",
-      "Speed does not resolve an insecure attachment."
+      "Section 107.49(e) requires carried and attached objects to be secure and not adversely affect flight characteristics or controllability.",
+      "A lightweight sensor can still shift or interfere with the aircraft.",
+      "Extra speed cannot resolve an insecure load."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-107.49",
