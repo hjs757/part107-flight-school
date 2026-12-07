@@ -16,7 +16,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.51",
     "acsTask": "UA.I.B",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.B.K21b",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "REG-REPORT-001",
@@ -34,8 +36,10 @@ const curriculumV4 = [
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.9",
-    "acsTask": "UA.I.B",
-    "status": "draft-review"
+    "acsTask": "UA.I.A",
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.A.K4",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "AIR-AUTH-001",
@@ -54,7 +58,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.41",
     "acsTask": "UA.II.B",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.II.B.K2",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "WX-CLOUD-001",
@@ -72,8 +78,10 @@ const curriculumV4 = [
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.51",
-    "acsTask": "UA.III.B",
-    "status": "draft-review"
+    "acsTask": "UA.I.B",
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.B.K21d",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "PER-MASS-001",
@@ -91,8 +99,10 @@ const curriculumV4 = [
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.3",
-    "acsTask": "UA.IV.A",
-    "status": "draft-review"
+    "acsTask": "UA.I.A",
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.A.K2",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "OPS-YIELD-001",
@@ -110,8 +120,10 @@ const curriculumV4 = [
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.37",
-    "acsTask": "UA.V.B",
-    "status": "draft-review"
+    "acsTask": "UA.I.B",
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.B.K14",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "REG-CERT-001",
@@ -130,7 +142,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.12",
     "acsTask": "UA.I.C",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.C.K3",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "REG-SPEED-001",
@@ -149,7 +163,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.51",
     "acsTask": "UA.I.B",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.B.K21a",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "REG-VIS-001",
@@ -168,7 +184,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.51",
     "acsTask": "UA.I.B",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.B.K21c",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "REG-REC-001",
@@ -187,26 +205,30 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.65",
     "acsTask": "UA.I.C",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.C.K4",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "REG-NIGHT-001",
     "topic": "Regulations",
-    "stem": "What visibility capability is ordinarily required of anti-collision lighting for night operations?",
+    "stem": "What minimum visibility distance does §107.29 specify for ordinary night anti-collision lighting?",
     "choices": [
-      "At least 3 statute miles",
-      "At least 1 statute mile",
-      "At least 3 nautical miles"
+      "3 statute miles",
+      "1 statute mile",
+      "3 nautical miles"
     ],
     "rationales": [
-      "The rule specifies at least 3 statute miles, with a flash rate sufficient to avoid collision.",
-      "One statute mile is insufficient.",
-      "The specified unit is statute miles."
+      "The stated minimum is 3 statute miles, with an adequate flash rate.",
+      "One statute mile is below the minimum.",
+      "Three nautical miles exceeds the minimum but is not the unit and distance specified by the rule."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.29",
     "acsTask": "UA.I.B",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.B.K25",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "REG-HAZ-001",
@@ -225,7 +247,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.36",
     "acsTask": "UA.I.B",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.B.K13",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "AIR-CLASS-001",
@@ -244,7 +268,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.41",
     "acsTask": "UA.II.B",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.II.B.K2",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "OPS-PIC-001",
@@ -262,8 +288,10 @@ const curriculumV4 = [
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.19",
-    "acsTask": "UA.V.D",
-    "status": "draft-review"
+    "acsTask": "UA.I.B",
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.B.K4",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "OPS-INSPECT-001",
@@ -282,7 +310,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.15",
     "acsTask": "UA.V.F",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.V.F.K2",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "OPS-EMERG-001",
@@ -300,8 +330,10 @@ const curriculumV4 = [
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.21",
-    "acsTask": "UA.V.C",
-    "status": "draft-review"
+    "acsTask": "UA.I.B",
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.B.K5",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "OPS-VO-001",
@@ -319,8 +351,10 @@ const curriculumV4 = [
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.33",
-    "acsTask": "UA.V.D",
-    "status": "draft-review"
+    "acsTask": "UA.I.B",
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.B.K11",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "WX-HORIZ-001",
@@ -338,13 +372,15 @@ const curriculumV4 = [
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.51",
-    "acsTask": "UA.III.B",
-    "status": "draft-review"
+    "acsTask": "UA.I.B",
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.B.K21d",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "AIR-SHELF-001",
     "topic": "Airspace",
-    "stem": "A fictional shelf is labeled 100 over 30. What is its floor?",
+    "stem": "A fictional Class B shelf is labeled 100 over 30. What is its floor?",
     "choices": [
       "3000 ft MSL",
       "300 ft AGL",
@@ -358,7 +394,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/",
     "acsTask": "UA.II.A",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.II.A.K1a",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "AIR-ALT-001",
@@ -377,7 +415,8 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/",
     "acsTask": "UA.II.A",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsMappingStatus": "task-only"
   },
   {
     "id": "AIR-MEF-001",
@@ -395,8 +434,10 @@ const curriculumV4 = [
     ],
     "correct": 0,
     "source": "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/",
-    "acsTask": "UA.II.A",
-    "status": "draft-review"
+    "acsTask": "UA.V.B",
+    "status": "draft-review",
+    "acsKnowledge": "UA.V.B.K6a",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "AIR-TFR-001",
@@ -414,8 +455,10 @@ const curriculumV4 = [
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.47",
-    "acsTask": "UA.II.B",
-    "status": "draft-review"
+    "acsTask": "UA.II.A",
+    "status": "draft-review",
+    "acsKnowledge": "UA.II.A.K3",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "WX-WIND-001",
@@ -434,7 +477,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://aviationweather.gov/help/data/",
     "acsTask": "UA.III.A",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.III.A.K2",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "WX-CEIL-001",
@@ -453,7 +498,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://aviationweather.gov/help/data/",
     "acsTask": "UA.III.A",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.III.A.K2",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "WX-TAF-001",
@@ -472,7 +519,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://aviationweather.gov/help/data/",
     "acsTask": "UA.III.A",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.III.A.K3",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "WX-DA-001",
@@ -491,7 +540,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
     "acsTask": "UA.III.B",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.III.B.K1a",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "PER-CG-001",
@@ -510,7 +561,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
     "acsTask": "UA.IV.A",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.IV.A.K1b",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "PER-WIND-001",
@@ -528,8 +581,10 @@ const curriculumV4 = [
     ],
     "correct": 0,
     "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
-    "acsTask": "UA.IV.A",
-    "status": "draft-review"
+    "acsTask": "UA.III.B",
+    "status": "draft-review",
+    "acsKnowledge": "UA.III.B.K1b",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "PER-RESERVE-001",
@@ -548,7 +603,8 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
     "acsTask": "UA.IV.A",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsMappingStatus": "task-only"
   },
   {
     "id": "PER-DA-001",
@@ -566,8 +622,10 @@ const curriculumV4 = [
     ],
     "correct": 0,
     "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
-    "acsTask": "UA.IV.A",
-    "status": "draft-review"
+    "acsTask": "UA.III.B",
+    "status": "draft-review",
+    "acsKnowledge": "UA.III.B.K1a",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "OPS-FATIGUE-001",
@@ -586,7 +644,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.17",
     "acsTask": "UA.V.E",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.V.E.K5",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "OPS-PAVE-001",
@@ -605,7 +665,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
     "acsTask": "UA.V.D",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.V.D.K5",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "OPS-LOST-001",
@@ -624,7 +686,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.49",
     "acsTask": "UA.V.C",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.V.C.K3",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "REG-RID-001",
@@ -641,28 +705,32 @@ const curriculumV4 = [
       "Aircraft location alone is incomplete."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/uas/getting_started/remote_id",
+    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-89/section-89.305",
     "acsTask": "UA.I.F",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.F.K6",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "REG-RID-002",
     "topic": "Regulations",
-    "stem": "A drone without Remote ID equipment is operating under the ordinary FRIA provision. Where must it remain?",
+    "stem": "Under the ordinary FRIA provision, where must an unequipped drone and the person manipulating its controls remain?",
     "choices": [
-      "Within the FRIA and visual line of sight",
-      "Anywhere within five miles of the FRIA",
-      "Outside the FRIA if below 100 feet"
+      "Both within the FRIA, with the aircraft visible to that person throughout",
+      "The drone within the FRIA but the person outside",
+      "The drone outside the FRIA if below 100 feet"
     ],
     "rationales": [
-      "Both geographic and visual limits apply.",
-      "There is no five-mile extension.",
-      "Low altitude does not remove the FRIA condition."
+      "Section 89.115(b) requires both to remain inside and the control operator to see the aircraft throughout.",
+      "The control operator must also be inside.",
+      "Low altitude does not remove the geographic condition."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/uas/getting_started/remote_id",
+    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-89/section-89.115",
     "acsTask": "UA.I.F",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.F.K2",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "REG-REG-001",
@@ -680,8 +748,10 @@ const curriculumV4 = [
     ],
     "correct": 0,
     "source": "https://www.faa.gov/uas/getting_started/register_drone",
-    "acsTask": "UA.I.A",
-    "status": "draft-review"
+    "acsTask": "UA.I.B",
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.B.K1",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "REG-REG-002",
@@ -699,8 +769,10 @@ const curriculumV4 = [
     ],
     "correct": 0,
     "source": "https://www.faa.gov/uas/getting_started/register_drone",
-    "acsTask": "UA.I.A",
-    "status": "draft-review"
+    "acsTask": "UA.I.B",
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.B.K1",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "REG-OOP-001",
@@ -717,9 +789,11 @@ const curriculumV4 = [
       "Certification does not change aircraft eligibility."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/uas/commercial_operators/operations_over_people",
+    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.110",
     "acsTask": "UA.I.E",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.E.K3a",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "REG-OOP-002",
@@ -736,16 +810,18 @@ const curriculumV4 = [
       "Notice alone does not remove the prohibition."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/uas/commercial_operators/operations_over_people",
+    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.125",
     "acsTask": "UA.I.E",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.E.K3c",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "REG-OOP-003",
     "topic": "Regulations",
     "stem": "A Category 1 aircraft will maintain sustained flight over an open-air assembly. What additional condition applies?",
     "choices": [
-      "Remote ID compliance",
+      "Meet applicable Remote ID requirements for sustained flight over an open-air assembly",
       "A recreational registration only",
       "No additional condition"
     ],
@@ -755,9 +831,11 @@ const curriculumV4 = [
       "Category 1 eligibility alone is insufficient."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/uas/commercial_operators/operations_over_people",
+    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.110",
     "acsTask": "UA.I.E",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.E.K3a",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "REG-OOP-004",
@@ -774,9 +852,11 @@ const curriculumV4 = [
       "Category 3 uses performance-based eligibility."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/uas/commercial_operators/operations_over_people",
+    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.140",
     "acsTask": "UA.I.E",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.E.K3d",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "REG-VEH-001",
@@ -793,9 +873,11 @@ const curriculumV4 = [
       "Registration does not waive the vehicle restrictions."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/uas/commercial_operators/operations_over_people",
+    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.145",
     "acsTask": "UA.I.E",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.E.K6",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "REG-NIGHT-002",
@@ -813,8 +895,10 @@ const curriculumV4 = [
     ],
     "correct": 0,
     "source": "https://www.faa.gov/uas/commercial_operators/part_107_airspace_authorizations",
-    "acsTask": "UA.I.B",
-    "status": "draft-review"
+    "acsTask": "UA.II.B",
+    "status": "draft-review",
+    "acsKnowledge": "UA.II.B.K2",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "REG-SUP-001",
@@ -832,13 +916,15 @@ const curriculumV4 = [
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.12",
-    "acsTask": "UA.I.C",
-    "status": "draft-review"
+    "acsTask": "UA.I.B",
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.B.K4a",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "REG-MOVE-001",
     "topic": "Regulations",
-    "stem": "A pilot operates from a moving boat over a sparsely populated area, collecting survey imagery without transporting another person's property. Is the moving-vehicle condition met?",
+    "stem": "A pilot operates from a moving boat over a sparsely populated area, collecting survey imagery without transporting another person's property for compensation or hire. Is the moving-vehicle condition met?",
     "choices": [
       "Yes, assuming other applicable rules are met",
       "No, all operation from moving boats is prohibited",
@@ -852,12 +938,14 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.25",
     "acsTask": "UA.I.B",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.B.K7",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "REG-MULTI-001",
     "topic": "Regulations",
-    "stem": "An RPIC wants to supervise two automated mapping drones simultaneously without a waiver. Is this allowed?",
+    "stem": "A pilot wants to act as RPIC of two automated mapping drones simultaneously without a waiver. Is this allowed?",
     "choices": [
       "No",
       "Yes, because both use autopilot",
@@ -871,7 +959,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.35",
     "acsTask": "UA.I.B",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.B.K12",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "REG-NIGHT-003",
@@ -890,7 +980,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.29",
     "acsTask": "UA.I.B",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.B.K25",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "REG-REPORT-002",
@@ -909,7 +1001,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.9",
     "acsTask": "UA.I.A",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.A.K4",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "REG-REPORT-003",
@@ -928,7 +1022,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.9",
     "acsTask": "UA.I.A",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.A.K4",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "REG-EMERG-001",
@@ -947,7 +1043,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.21",
     "acsTask": "UA.I.B",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.B.K5",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "REG-RETEST-001",
@@ -966,7 +1064,8 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.71",
     "acsTask": "UA.I.C",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsMappingStatus": "task-only"
   },
   {
     "id": "REG-TEMP-001",
@@ -985,7 +1084,8 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.64",
     "acsTask": "UA.I.C",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsMappingStatus": "task-only"
   },
   {
     "id": "REG-DROP-001",
@@ -1004,7 +1104,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.23",
     "acsTask": "UA.I.B",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.B.K6b",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "REG-ADS-001",
@@ -1023,7 +1125,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.53",
     "acsTask": "UA.I.B",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.B.K28",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "REG-CERT-002",
@@ -1041,8 +1145,10 @@ const curriculumV4 = [
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.7",
-    "acsTask": "UA.I.C",
-    "status": "draft-review"
+    "acsTask": "UA.I.A",
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.A.K5",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "AIR-SYM-001",
@@ -1061,7 +1167,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/",
     "acsTask": "UA.II.A",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.II.A.K1b",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "AIR-SYM-002",
@@ -1080,7 +1188,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/",
     "acsTask": "UA.II.A",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.II.A.K1c",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "AIR-SYM-003",
@@ -1099,7 +1209,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/",
     "acsTask": "UA.II.A",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.II.A.K1d",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "AIR-SHELF-002",
@@ -1118,7 +1230,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/",
     "acsTask": "UA.II.A",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.II.A.K1b",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "AIR-E-001",
@@ -1137,7 +1251,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.41",
     "acsTask": "UA.II.B",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.II.B.K2",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "AIR-E-002",
@@ -1156,7 +1272,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.41",
     "acsTask": "UA.II.B",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.II.B.K2",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "AIR-GRID-001",
@@ -1175,26 +1293,30 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.faa.gov/uas/commercial_operators/part_107_airspace_authorizations",
     "acsTask": "UA.II.B",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.II.B.K2",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "AIR-GRID-002",
     "topic": "Airspace",
     "stem": "A controlled-airspace facility grid shows zero feet. What does that mean for a proposed off-airport Part 107 operation?",
     "choices": [
-      "No positive altitude is preapproved for routine automatic processing; request applicable coordination",
+      "No positive altitude is available for routine automatic approval based on that grid; request applicable coordination",
       "All flight is permanently prohibited",
       "You may fly at 400 ft"
     ],
     "rationales": [
-      "Eligible further-coordination requests may include zero grids.",
+      "A zero grid does not itself grant approval; eligible requests may be considered through further coordination.",
       "Zero does not by itself establish a permanent prohibition.",
       "400 ft is not permission."
     ],
     "correct": 0,
     "source": "https://www.faa.gov/uas/commercial_operators/part_107_airspace_authorizations",
     "acsTask": "UA.II.B",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.II.B.K2",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "AIR-AUTH-002",
@@ -1213,7 +1335,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.faa.gov/uas/commercial_operators/uas_facility_maps/faq",
     "acsTask": "UA.II.B",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.II.B.K2",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "AIR-AUTH-003",
@@ -1232,7 +1356,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.faa.gov/airports/new_entrants/on_airport_operations",
     "acsTask": "UA.II.B",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.II.B.K2",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "AIR-AUTH-004",
@@ -1251,7 +1377,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.faa.gov/uas/commercial_operators/part_107_airspace_authorizations",
     "acsTask": "UA.II.B",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.II.B.K2",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "AIR-AUTH-005",
@@ -1270,7 +1398,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.faa.gov/uas/commercial_operators/part_107_airspace_authorizations",
     "acsTask": "UA.II.B",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.II.B.K2",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "AIR-MEF-002",
@@ -1288,8 +1418,10 @@ const curriculumV4 = [
     ],
     "correct": 0,
     "source": "https://aeronav.faa.gov/user_guide/cug-complete_20250612.pdf#page=12",
-    "acsTask": "UA.II.A",
-    "status": "draft-review"
+    "acsTask": "UA.V.B",
+    "status": "draft-review",
+    "acsKnowledge": "UA.V.B.K6a",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "AIR-MEF-003",
@@ -1307,8 +1439,10 @@ const curriculumV4 = [
     ],
     "correct": 0,
     "source": "https://aeronav.faa.gov/user_guide/cug-complete_20250612.pdf#page=12",
-    "acsTask": "UA.II.A",
-    "status": "draft-review"
+    "acsTask": "UA.V.B",
+    "status": "draft-review",
+    "acsKnowledge": "UA.V.B.K6a",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "AIR-OBS-001",
@@ -1326,13 +1460,15 @@ const curriculumV4 = [
     ],
     "correct": 0,
     "source": "https://aeronav.faa.gov/user_guide/cug-complete_20250612.pdf#page=11",
-    "acsTask": "UA.II.A",
-    "status": "draft-review"
+    "acsTask": "UA.V.B",
+    "status": "draft-review",
+    "acsKnowledge": "UA.V.B.K6a",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "AIR-OBS-002",
     "topic": "Airspace",
-    "stem": "An obstacle is labeled 780 (320). What is the implied elevation of its base, assuming both figures share the same vertical reference?",
+    "stem": "An obstacle is labeled 780 (320), meaning top elevation 780 ft MSL and height 320 ft AGL. What is the implied ground elevation at its base?",
     "choices": [
       "460 ft MSL",
       "1,100 ft MSL",
@@ -1345,8 +1481,10 @@ const curriculumV4 = [
     ],
     "correct": 0,
     "source": "https://aeronav.faa.gov/user_guide/cug-complete_20250612.pdf#page=11",
-    "acsTask": "UA.II.A",
-    "status": "draft-review"
+    "acsTask": "UA.V.B",
+    "status": "draft-review",
+    "acsKnowledge": "UA.V.B.K6a",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "AIR-SUA-001",
@@ -1364,8 +1502,10 @@ const curriculumV4 = [
     ],
     "correct": 0,
     "source": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_4.html",
-    "acsTask": "UA.II.B",
-    "status": "draft-review"
+    "acsTask": "UA.II.A",
+    "status": "draft-review",
+    "acsKnowledge": "UA.II.A.K2",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "AIR-SUA-002",
@@ -1382,9 +1522,11 @@ const curriculumV4 = [
       "A facility grid is not permission."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/uas/getting_started/where_can_i_fly/airspace_restrictions/tfr",
-    "acsTask": "UA.II.B",
-    "status": "draft-review"
+    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.45",
+    "acsTask": "UA.II.A",
+    "status": "draft-review",
+    "acsKnowledge": "UA.II.A.K2",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "AIR-SUA-003",
@@ -1402,8 +1544,10 @@ const curriculumV4 = [
     ],
     "correct": 0,
     "source": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_4.html",
-    "acsTask": "UA.II.B",
-    "status": "draft-review"
+    "acsTask": "UA.II.A",
+    "status": "draft-review",
+    "acsKnowledge": "UA.II.A.K2",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "AIR-SUA-004",
@@ -1421,8 +1565,10 @@ const curriculumV4 = [
     ],
     "correct": 0,
     "source": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_4.html",
-    "acsTask": "UA.II.B",
-    "status": "draft-review"
+    "acsTask": "UA.II.A",
+    "status": "draft-review",
+    "acsKnowledge": "UA.II.A.K2",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "AIR-TFR-002",
@@ -1440,8 +1586,10 @@ const curriculumV4 = [
     ],
     "correct": 0,
     "source": "https://www.faa.gov/uas/getting_started/where_can_i_fly/airspace_restrictions/tfr",
-    "acsTask": "UA.II.B",
-    "status": "draft-review"
+    "acsTask": "UA.II.A",
+    "status": "draft-review",
+    "acsKnowledge": "UA.II.A.K3",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "AIR-TFR-003",
@@ -1459,8 +1607,10 @@ const curriculumV4 = [
     ],
     "correct": 0,
     "source": "https://www.faa.gov/uas/getting_started/where_can_i_fly/airspace_restrictions/tfr",
-    "acsTask": "UA.II.B",
-    "status": "draft-review"
+    "acsTask": "UA.II.A",
+    "status": "draft-review",
+    "acsKnowledge": "UA.II.A.K3",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "AIR-CS-001",
@@ -1478,8 +1628,10 @@ const curriculumV4 = [
     ],
     "correct": 0,
     "source": "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dafd/",
-    "acsTask": "UA.II.B",
-    "status": "draft-review"
+    "acsTask": "UA.V.B",
+    "status": "draft-review",
+    "acsKnowledge": "UA.V.B.K6b",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "AIR-CT-001",
@@ -1497,8 +1649,10 @@ const curriculumV4 = [
     ],
     "correct": 0,
     "source": "https://aeronav.faa.gov/user_guide/cug-complete_20250612.pdf#page=21",
-    "acsTask": "UA.II.A",
-    "status": "draft-review"
+    "acsTask": "UA.V.B",
+    "status": "draft-review",
+    "acsKnowledge": "UA.V.B.K6a",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "OPS-CTAF-001",
@@ -1518,7 +1672,8 @@ const curriculumV4 = [
     "source": "https://www.faa.gov/air_traffic/publications/aim_html/chap4_section_1.html",
     "acsTask": "UA.V.A",
     "acsKnowledge": "UA.V.A.K2",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "OPS-RADIO-001",
@@ -1538,7 +1693,8 @@ const curriculumV4 = [
     "source": "https://www.faa.gov/Air_traffic/publications/atpubs/aIP_html/part2_enr_section_8.8.html",
     "acsTask": "UA.V.A",
     "acsKnowledge": "UA.V.A.K2",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "OPS-RADIO-002",
@@ -1558,7 +1714,8 @@ const curriculumV4 = [
     "source": "https://www.faa.gov/Air_traffic/publications/atpubs/aIP_html/part2_enr_section_8.8.html",
     "acsTask": "UA.V.A",
     "acsKnowledge": "UA.V.A.K2",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "OPS-TOWER-001",
@@ -1578,7 +1735,8 @@ const curriculumV4 = [
     "source": "https://www.faa.gov/air_traffic/publications/aim_html/chap4_section_1.html",
     "acsTask": "UA.V.A",
     "acsKnowledge": "UA.V.A.K1",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "OPS-PATTERN-001",
@@ -1597,7 +1755,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.faa.gov/air_traffic/publications/aim_html/chap4_section_3.html",
     "acsTask": "UA.V.B",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.V.B.K4",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "OPS-PATTERN-002",
@@ -1616,7 +1776,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.faa.gov/air_traffic/publications/aim_html/chap4_section_3.html",
     "acsTask": "UA.V.B",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.V.B.K4",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "OPS-AIRPORT-001",
@@ -1634,8 +1796,10 @@ const curriculumV4 = [
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.43",
-    "acsTask": "UA.V.B",
-    "status": "draft-review"
+    "acsTask": "UA.I.B",
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.B.K17",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "OPS-VO-002",
@@ -1653,8 +1817,10 @@ const curriculumV4 = [
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.33",
-    "acsTask": "UA.V.C",
-    "status": "draft-review"
+    "acsTask": "UA.I.B",
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.B.K11",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "OPS-VLOS-001",
@@ -1672,8 +1838,10 @@ const curriculumV4 = [
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.31",
-    "acsTask": "UA.V.C",
-    "status": "draft-review"
+    "acsTask": "UA.I.B",
+    "status": "draft-review",
+    "acsKnowledge": "UA.I.B.K10",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "OPS-PREFLIGHT-001",
@@ -1692,7 +1860,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.49",
     "acsTask": "UA.V.F",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.V.F.K2",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "OPS-POWER-001",
@@ -1711,7 +1881,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.49",
     "acsTask": "UA.V.F",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.V.F.K2",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "OPS-PAYLOAD-001",
@@ -1730,7 +1902,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.49",
     "acsTask": "UA.V.F",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.V.F.K2",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "OPS-MAINT-001",
@@ -1749,7 +1923,8 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.15",
     "acsTask": "UA.V.F",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsMappingStatus": "task-only"
   },
   {
     "id": "OPS-FIT-001",
@@ -1768,7 +1943,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.17",
     "acsTask": "UA.V.E",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.V.E.K7",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "OPS-IMSAFE-001",
@@ -1787,7 +1964,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
     "acsTask": "UA.V.E",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.V.E.K7",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "OPS-ATT-001",
@@ -1806,7 +1985,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
     "acsTask": "UA.V.D",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.V.D.K4",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "OPS-ATT-002",
@@ -1825,7 +2006,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
     "acsTask": "UA.V.D",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.V.D.K4",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "OPS-ATT-003",
@@ -1844,7 +2027,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
     "acsTask": "UA.V.D",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.V.D.K4",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "OPS-CRM-001",
@@ -1863,7 +2048,9 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
     "acsTask": "UA.V.D",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.V.D.K2",
+    "acsMappingStatus": "editor-mapped"
   },
   {
     "id": "OPS-ABORT-001",
@@ -1882,6 +2069,8 @@ const curriculumV4 = [
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.19",
     "acsTask": "UA.V.C",
-    "status": "draft-review"
+    "status": "draft-review",
+    "acsKnowledge": "UA.V.C.K1",
+    "acsMappingStatus": "editor-mapped"
   }
 ];
