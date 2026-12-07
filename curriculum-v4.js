@@ -2,7 +2,7 @@ const curriculumV4 = [
   {
     "id": "REG-ALT-001",
     "topic": "Regulations",
-    "stem": "A tower is 180 ft AGL. You remain within 300 ft horizontally of it. Under the ordinary structure exception, what is the maximum altitude AGL, assuming all other restrictions permit it?",
+    "stem": "A tower is 180 ft AGL on level terrain. You remain within 300 ft horizontally of it. Under the ordinary structure exception, what is the maximum altitude AGL, assuming all other restrictions permit it?",
     "choices": [
       "580 ft",
       "400 ft",
@@ -14,11 +14,17 @@ const curriculumV4 = [
       "480 ft incorrectly adds horizontal distance to structure height."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.51",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
     "acsTask": "UA.I.B",
     "status": "draft-review",
     "acsKnowledge": "UA.I.B.K21b",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "REG-REPORT-001",
@@ -35,11 +41,17 @@ const curriculumV4 = [
       "The stated damage alone does not trigger the rule."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.9",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.9",
     "acsTask": "UA.I.A",
     "status": "draft-review",
     "acsKnowledge": "UA.I.A.K4",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "AIR-AUTH-001",
@@ -56,11 +68,17 @@ const curriculumV4 = [
       "Landowner permission does not replace ATC authorization."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.41",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.41",
     "acsTask": "UA.II.B",
     "status": "draft-review",
     "acsKnowledge": "UA.II.B.K2",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "WX-CLOUD-001",
@@ -77,11 +95,17 @@ const curriculumV4 = [
       "800 ft is the cloud base, not the separation."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.51",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
     "acsTask": "UA.I.B",
     "status": "draft-review",
     "acsKnowledge": "UA.I.B.K21d",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "PER-MASS-001",
@@ -98,11 +122,17 @@ const curriculumV4 = [
       "Attached equipment counts toward takeoff weight."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.3",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.3",
     "acsTask": "UA.I.A",
     "status": "draft-review",
     "acsKnowledge": "UA.I.A.K2",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "OPS-YIELD-001",
@@ -119,16 +149,22 @@ const curriculumV4 = [
       "Climbing toward conflicting traffic increases risk."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.37",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.37",
     "acsTask": "UA.I.B",
     "status": "draft-review",
     "acsKnowledge": "UA.I.B.K14",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "REG-CERT-001",
     "topic": "Regulations",
-    "stem": "Does passing the initial knowledge test alone authorize a person to act as a certificated remote pilot?",
+    "stem": "Under ordinary U.S. Part 107 certification rules, does passing the initial knowledge test alone authorize a person to act as RPIC?",
     "choices": [
       "No; certification requirements must also be satisfied",
       "Yes, immediately",
@@ -140,11 +176,17 @@ const curriculumV4 = [
       "Aircraft registration is separate from pilot certification."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.12",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.12",
     "acsTask": "UA.I.C",
     "status": "draft-review",
     "acsKnowledge": "UA.I.C.K3",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "REG-SPEED-001",
@@ -161,11 +203,17 @@ const curriculumV4 = [
       "100 knots exceeds the ordinary limit."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.51",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
     "acsTask": "UA.I.B",
     "status": "draft-review",
     "acsKnowledge": "UA.I.B.K21a",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "REG-VIS-001",
@@ -182,11 +230,17 @@ const curriculumV4 = [
       "Camera imagery is not the specified measurement."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.51",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
     "acsTask": "UA.I.B",
     "status": "draft-review",
     "acsKnowledge": "UA.I.B.K21c",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "REG-REC-001",
@@ -203,11 +257,17 @@ const curriculumV4 = [
       "36 months exceeds the interval."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.65",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.65",
     "acsTask": "UA.I.C",
     "status": "draft-review",
     "acsKnowledge": "UA.I.C.K4",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "REG-NIGHT-001",
@@ -224,11 +284,17 @@ const curriculumV4 = [
       "Three nautical miles exceeds the minimum but is not the unit and distance specified by the rule."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.29",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.29",
     "acsTask": "UA.I.B",
     "status": "draft-review",
     "acsKnowledge": "UA.I.B.K25",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "REG-HAZ-001",
@@ -245,11 +311,17 @@ const curriculumV4 = [
       "Landowner consent does not remove it."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.36",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.36",
     "acsTask": "UA.I.B",
     "status": "draft-review",
     "acsKnowledge": "UA.I.B.K13",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "AIR-CLASS-001",
@@ -266,11 +338,17 @@ const curriculumV4 = [
       "The rule specifies certain surface Class E airspace designated for an airport, not all Class E."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.41",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.41",
     "acsTask": "UA.II.B",
     "status": "draft-review",
     "acsKnowledge": "UA.II.B.K2",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "OPS-PIC-001",
@@ -287,11 +365,17 @@ const curriculumV4 = [
       "An observer assists but does not replace RPIC responsibility."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.19",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.19",
     "acsTask": "UA.I.B",
     "status": "draft-review",
     "acsKnowledge": "UA.I.B.K4",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "OPS-INSPECT-001",
@@ -308,11 +392,17 @@ const curriculumV4 = [
       "Client acceptance does not override the requirement."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.15",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.15",
     "acsTask": "UA.V.F",
     "status": "draft-review",
     "acsKnowledge": "UA.V.F.K2",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "OPS-EMERG-001",
@@ -329,11 +419,17 @@ const curriculumV4 = [
       "The rule expressly permits necessary deviation."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.21",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.21",
     "acsTask": "UA.I.B",
     "status": "draft-review",
     "acsKnowledge": "UA.I.B.K5",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "OPS-VO-001",
@@ -350,11 +446,17 @@ const curriculumV4 = [
       "Visual awareness alone does not remove the communication requirement."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.33",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.33",
     "acsTask": "UA.I.B",
     "status": "draft-review",
     "acsKnowledge": "UA.I.B.K11",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "WX-HORIZ-001",
@@ -371,11 +473,17 @@ const curriculumV4 = [
       "The rule uses feet, not meters."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.51",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.51",
     "acsTask": "UA.I.B",
     "status": "draft-review",
     "acsKnowledge": "UA.I.B.K21d",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "AIR-SHELF-001",
@@ -454,11 +562,17 @@ const curriculumV4 = [
       "A printed chart cannot show every current temporary restriction."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.47",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.47",
     "acsTask": "UA.II.A",
     "status": "draft-review",
     "acsKnowledge": "UA.II.A.K3",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "WX-WIND-001",
@@ -642,11 +756,17 @@ const curriculumV4 = [
       "The client cannot remove pilot responsibility."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.17",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.17",
     "acsTask": "UA.V.E",
     "status": "draft-review",
     "acsKnowledge": "UA.V.E.K5",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "OPS-PAVE-001",
@@ -684,11 +804,17 @@ const curriculumV4 = [
       "Visual awareness remains necessary."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.49",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.49",
     "acsTask": "UA.V.C",
     "status": "draft-review",
     "acsKnowledge": "UA.V.C.K3",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "REG-RID-001",
@@ -705,11 +831,17 @@ const curriculumV4 = [
       "Aircraft location alone is incomplete."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-89/section-89.305",
+    "source": "https://www.ecfr.gov/current/title-14/section-89.305",
     "acsTask": "UA.I.F",
     "status": "draft-review",
     "acsKnowledge": "UA.I.F.K6",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "REG-RID-002",
@@ -726,11 +858,17 @@ const curriculumV4 = [
       "Low altitude does not remove the geographic condition."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-89/section-89.115",
+    "source": "https://www.ecfr.gov/current/title-14/section-89.115",
     "acsTask": "UA.I.F",
     "status": "draft-review",
     "acsKnowledge": "UA.I.F.K2",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "REG-REG-001",
@@ -747,32 +885,44 @@ const curriculumV4 = [
       "Airspace does not determine registration."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/uas/getting_started/register_drone",
+    "source": "https://www.ecfr.gov/current/title-14/section-48.15",
     "acsTask": "UA.I.B",
     "status": "draft-review",
     "acsKnowledge": "UA.I.B.K1",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "REG-REG-002",
     "topic": "Regulations",
-    "stem": "How long is ordinary Part 107 small drone registration valid?",
+    "stem": "What is the ordinary renewal interval for an aircraft registration issued under Part 48 for Part 107 operations?",
     "choices": [
       "Three years",
       "24 calendar months",
       "One year"
     ],
     "rationales": [
-      "FAA registration is valid for three years.",
+      "A Part 48 certificate for non-exclusively-recreational operations ordinarily expires three years after issuance unless renewed; it may terminate earlier.",
       "24 calendar months relates to pilot recency.",
       "One year is not the ordinary registration term."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/uas/getting_started/register_drone",
+    "source": "https://www.ecfr.gov/current/title-14/section-48.100",
     "acsTask": "UA.I.B",
     "status": "draft-review",
     "acsKnowledge": "UA.I.B.K1",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "REG-OOP-001",
@@ -789,11 +939,17 @@ const curriculumV4 = [
       "Certification does not change aircraft eligibility."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.110",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.110",
     "acsTask": "UA.I.E",
     "status": "draft-review",
     "acsKnowledge": "UA.I.E.K3a",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "REG-OOP-002",
@@ -810,11 +966,17 @@ const curriculumV4 = [
       "Notice alone does not remove the prohibition."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.125",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.125",
     "acsTask": "UA.I.E",
     "status": "draft-review",
     "acsKnowledge": "UA.I.E.K3c",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "REG-OOP-003",
@@ -826,16 +988,22 @@ const curriculumV4 = [
       "No additional condition"
     ],
     "rationales": [
-      "Remote ID compliance is required for this operation.",
+      "Section 107.110(b) requires compliance with §89.110 or §89.115(a); an unequipped FRIA operation alone does not satisfy this sustained-flight provision.",
       "Recreational registration is not sufficient.",
       "Category 1 eligibility alone is insufficient."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.110",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.110",
     "acsTask": "UA.I.E",
     "status": "draft-review",
     "acsKnowledge": "UA.I.E.K3a",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "REG-OOP-004",
@@ -852,16 +1020,22 @@ const curriculumV4 = [
       "Category 3 uses performance-based eligibility."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.140",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.140",
     "acsTask": "UA.I.E",
     "status": "draft-review",
     "acsKnowledge": "UA.I.E.K3d",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "REG-VEH-001",
     "topic": "Regulations",
-    "stem": "A Category 2 drone plans sustained flight over moving vehicles on an unrestricted public road. Does the ordinary moving-vehicle rule permit this?",
+    "stem": "A Category 2 drone plans sustained flight directly over occupants of moving vehicles on an unrestricted public road. Does the ordinary moving-vehicle rule permit this?",
     "choices": [
       "No",
       "Yes, because Category 2 permits all vehicle operations",
@@ -873,11 +1047,17 @@ const curriculumV4 = [
       "Registration does not waive the vehicle restrictions."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.145",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.145",
     "acsTask": "UA.I.E",
     "status": "draft-review",
     "acsKnowledge": "UA.I.E.K6",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "REG-NIGHT-002",
@@ -894,11 +1074,17 @@ const curriculumV4 = [
       "Property permission does not grant ATC authorization."
     ],
     "correct": 0,
-    "source": "https://www.faa.gov/uas/commercial_operators/part_107_airspace_authorizations",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.41",
     "acsTask": "UA.II.B",
     "status": "draft-review",
     "acsKnowledge": "UA.II.B.K2",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "REG-SUP-001",
@@ -915,11 +1101,17 @@ const curriculumV4 = [
       "Passing the exam alone does not confer privileges."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.12",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.12",
     "acsTask": "UA.I.B",
     "status": "draft-review",
     "acsKnowledge": "UA.I.B.K4a",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "REG-MOVE-001",
@@ -936,11 +1128,17 @@ const curriculumV4 = [
       "Anchoring is not required by this exception."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.25",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.25",
     "acsTask": "UA.I.B",
     "status": "draft-review",
     "acsKnowledge": "UA.I.B.K7",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "REG-MULTI-001",
@@ -957,11 +1155,17 @@ const curriculumV4 = [
       "Remote ID does not remove the restriction."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.35",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.35",
     "acsTask": "UA.I.B",
     "status": "draft-review",
     "acsKnowledge": "UA.I.B.K12",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "REG-NIGHT-003",
@@ -978,11 +1182,17 @@ const curriculumV4 = [
       "A safety-based intensity reduction is allowed."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.29",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.29",
     "acsTask": "UA.I.B",
     "status": "draft-review",
     "acsKnowledge": "UA.I.B.K25",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "REG-REPORT-002",
@@ -999,11 +1209,17 @@ const curriculumV4 = [
       "Not every crash meets these reporting criteria."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.9",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.9",
     "acsTask": "UA.I.A",
     "status": "draft-review",
     "acsKnowledge": "UA.I.A.K4",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "REG-REPORT-003",
@@ -1020,11 +1236,17 @@ const curriculumV4 = [
       "Recovery does not cancel this trigger."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.9",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.9",
     "acsTask": "UA.I.A",
     "status": "draft-review",
     "acsKnowledge": "UA.I.A.K4",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "REG-EMERG-001",
@@ -1041,11 +1263,17 @@ const curriculumV4 = [
       "The Administrator can require the report."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.21",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.21",
     "acsTask": "UA.I.B",
     "status": "draft-review",
     "acsKnowledge": "UA.I.B.K5",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "REG-RETEST-001",
@@ -1062,10 +1290,16 @@ const curriculumV4 = [
       "Seven business days is not the rule."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.71",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.71",
     "acsTask": "UA.I.C",
     "status": "draft-review",
-    "acsMappingStatus": "task-only"
+    "acsMappingStatus": "task-only",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "REG-TEMP-001",
@@ -1082,10 +1316,16 @@ const curriculumV4 = [
       "Recency is a separate concept."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.64",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.64",
     "acsTask": "UA.I.C",
     "status": "draft-review",
-    "acsMappingStatus": "task-only"
+    "acsMappingStatus": "task-only",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "REG-DROP-001",
@@ -1102,11 +1342,17 @@ const curriculumV4 = [
       "Weight alone does not eliminate hazard."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.23",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.23",
     "acsTask": "UA.I.B",
     "status": "draft-review",
     "acsKnowledge": "UA.I.B.K6b",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "REG-ADS-001",
@@ -1123,11 +1369,17 @@ const curriculumV4 = [
       "Remote ID is distinct from ADS-B Out."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.53",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.53",
     "acsTask": "UA.I.B",
     "status": "draft-review",
     "acsKnowledge": "UA.I.B.K28",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "REG-CERT-002",
@@ -1144,11 +1396,17 @@ const curriculumV4 = [
       "Aircraft registration is not a substitute."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.7",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.7",
     "acsTask": "UA.I.A",
     "status": "draft-review",
     "acsKnowledge": "UA.I.A.K5",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "AIR-SYM-001",
@@ -1249,11 +1507,17 @@ const curriculumV4 = [
       "Land access does not replace ATC authorization."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.41",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.41",
     "acsTask": "UA.II.B",
     "status": "draft-review",
     "acsKnowledge": "UA.II.B.K2",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "AIR-E-002",
@@ -1270,11 +1534,17 @@ const curriculumV4 = [
       "Distance alone does not establish the requirement."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.41",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.41",
     "acsTask": "UA.II.B",
     "status": "draft-review",
     "acsKnowledge": "UA.II.B.K2",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "AIR-GRID-001",
@@ -1522,11 +1792,17 @@ const curriculumV4 = [
       "A facility grid is not permission."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.45",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.45",
     "acsTask": "UA.II.A",
     "status": "draft-review",
     "acsKnowledge": "UA.II.A.K2",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "AIR-SUA-003",
@@ -1795,11 +2071,17 @@ const curriculumV4 = [
       "Altitude alone does not prevent interference."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.43",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.43",
     "acsTask": "UA.I.B",
     "status": "draft-review",
     "acsKnowledge": "UA.I.B.K17",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "OPS-VO-002",
@@ -1816,11 +2098,17 @@ const curriculumV4 = [
       "RPIC responsibility remains."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.33",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.33",
     "acsTask": "UA.I.B",
     "status": "draft-review",
     "acsKnowledge": "UA.I.B.K11",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "OPS-VLOS-001",
@@ -1832,16 +2120,22 @@ const curriculumV4 = [
       "Yes if the drone has GPS"
     ],
     "rationales": [
-      "A camera alone does not meet unaided visual capability.",
+      "The crew members specified in §107.31 must be able to see the aircraft unaided except for corrective lenses; the camera alone does not establish this capability.",
       "Resolution does not change the rule.",
       "GPS cannot replace visual capability."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.31",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.31",
     "acsTask": "UA.I.B",
     "status": "draft-review",
     "acsKnowledge": "UA.I.B.K10",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "OPS-PREFLIGHT-001",
@@ -1858,11 +2152,17 @@ const curriculumV4 = [
       "A failsafe does not establish a working link."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.49",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.49",
     "acsTask": "UA.V.F",
     "status": "draft-review",
     "acsKnowledge": "UA.V.F.K2",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "OPS-POWER-001",
@@ -1879,11 +2179,17 @@ const curriculumV4 = [
       "Disabling alerts does not add energy."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.49",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.49",
     "acsTask": "UA.V.F",
     "status": "draft-review",
     "acsKnowledge": "UA.V.F.K2",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "OPS-PAYLOAD-001",
@@ -1900,11 +2206,17 @@ const curriculumV4 = [
       "Speed does not resolve an insecure attachment."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.49",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.49",
     "acsTask": "UA.V.F",
     "status": "draft-review",
     "acsKnowledge": "UA.V.F.K2",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "OPS-MAINT-001",
@@ -1921,10 +2233,17 @@ const curriculumV4 = [
       "Inspection intervals do not excuse known defects."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.15",
-    "acsTask": "UA.V.F",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.15",
+    "acsTask": "UA.I.B",
     "status": "draft-review",
-    "acsMappingStatus": "task-only"
+    "acsMappingStatus": "editor-mapped",
+    "acsKnowledge": "UA.I.B.K2",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "OPS-FIT-001",
@@ -1941,11 +2260,17 @@ const curriculumV4 = [
       "Concealment cannot mitigate impairment."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.17",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.17",
     "acsTask": "UA.V.E",
     "status": "draft-review",
     "acsKnowledge": "UA.V.E.K7",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   },
   {
     "id": "OPS-IMSAFE-001",
@@ -2067,10 +2392,16 @@ const curriculumV4 = [
       "Depleting available power worsens the problem."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.19",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.19",
     "acsTask": "UA.V.C",
     "status": "draft-review",
     "acsKnowledge": "UA.V.C.K1",
-    "acsMappingStatus": "editor-mapped"
+    "acsMappingStatus": "editor-mapped",
+    "sourceReview": {
+      "date": "2026-12-07",
+      "asOf": "2026-12-03",
+      "state": "regulatory-text-checked",
+      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+    }
   }
 ];
