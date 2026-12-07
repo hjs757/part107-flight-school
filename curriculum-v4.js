@@ -1043,5 +1043,233 @@ const curriculumV4 = [
     "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.7",
     "acsTask": "UA.I.C",
     "status": "draft-review"
+  },
+  {
+    "id": "AIR-SYM-001",
+    "topic": "Airspace",
+    "stem": "Which line convention normally depicts a Class C boundary on a sectional chart?",
+    "choices": [
+      "Solid magenta",
+      "Dashed blue",
+      "Solid blue"
+    ],
+    "rationales": [
+      "Solid magenta identifies Class C boundaries.",
+      "Dashed blue normally denotes Class D.",
+      "Solid blue normally denotes Class B."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/",
+    "acsTask": "UA.II.A",
+    "status": "draft-review"
+  },
+  {
+    "id": "AIR-SYM-002",
+    "topic": "Airspace",
+    "stem": "A dashed blue boundary encloses a towered airport. What class does this convention normally indicate?",
+    "choices": [
+      "Class D",
+      "Class B",
+      "Class G"
+    ],
+    "rationales": [
+      "Dashed blue denotes Class D; check vertical limits and effective hours.",
+      "Class B boundaries are solid blue.",
+      "Class G is not depicted by dashed blue."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/",
+    "acsTask": "UA.II.A",
+    "status": "draft-review"
+  },
+  {
+    "id": "AIR-SYM-003",
+    "topic": "Airspace",
+    "stem": "A sectional shows a shaded magenta transition boundary. What is its ordinary purpose?",
+    "choices": [
+      "Class E beginning at 700 ft AGL on the shaded side",
+      "Class E beginning at the surface everywhere",
+      "An automatic 700 ft drone authorization"
+    ],
+    "rationales": [
+      "The vignette ordinarily marks a 700 ft AGL Class E floor on the shaded side.",
+      "Dashed magenta denotes designated surface Class E areas.",
+      "Chart classification is not authorization."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/",
+    "acsTask": "UA.II.A",
+    "status": "draft-review"
+  },
+  {
+    "id": "AIR-SHELF-002",
+    "topic": "Airspace",
+    "stem": "A fictional Class C shelf is labeled 40/15. Terrain is 1,200 ft MSL. Your planned 300 ft AGL flight is inside the shelf footprint. What happens?",
+    "choices": [
+      "The aircraft reaches the shelf floor at 1,500 ft MSL",
+      "The aircraft remains 1,200 ft below the shelf",
+      "The shelf starts at 4,000 ft MSL"
+    ],
+    "rationales": [
+      "1,200 + 300 = 1,500 ft MSL; the lower label is the floor.",
+      "AGL cannot be compared directly with MSL.",
+      "4,000 ft is the ceiling."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/aero_guide/",
+    "acsTask": "UA.II.A",
+    "status": "draft-review"
+  },
+  {
+    "id": "AIR-E-001",
+    "topic": "Airspace",
+    "stem": "An airport-designated Class E surface area contains your proposed flight. What does §107.41 require?",
+    "choices": [
+      "Prior ATC authorization",
+      "No authorization because it is Class E",
+      "Only landowner permission"
+    ],
+    "rationales": [
+      "Airport-designated surface Class E is included in §107.41.",
+      "Not all Class E is treated alike under this rule.",
+      "Land access does not replace ATC authorization."
+    ],
+    "correct": 0,
+    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.41",
+    "acsTask": "UA.II.B",
+    "status": "draft-review"
+  },
+  {
+    "id": "AIR-E-002",
+    "topic": "Airspace",
+    "stem": "Assume your aircraft remains in Class G beneath a Class E transition area beginning at 700 ft AGL, with no other controlled-airspace boundary. Is §107.41 authorization required solely because Class E is overhead?",
+    "choices": [
+      "No",
+      "Yes, all Class E requires authorization",
+      "Yes, within five miles of any airport"
+    ],
+    "rationales": [
+      "The aircraft stays outside the listed airspace; other rules still apply.",
+      "The rule specifies certain classes and airport-designated surface E.",
+      "Distance alone does not establish the requirement."
+    ],
+    "correct": 0,
+    "source": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/section-107.41",
+    "acsTask": "UA.II.B",
+    "status": "draft-review"
+  },
+  {
+    "id": "AIR-GRID-001",
+    "topic": "Airspace",
+    "stem": "A fictional LAANC-enabled off-airport Class C grid shows 100 ft. You plan 200 ft AGL. What is the appropriate next action?",
+    "choices": [
+      "Request further coordination or adjust the mission and obtain authorization",
+      "Fly at 200 ft because it is below 400 ft",
+      "Fly at 100 ft without applying"
+    ],
+    "rationales": [
+      "Above-grid requests may receive further coordination, not automatic approval.",
+      "400 ft is not a blanket authorization.",
+      "Even a below-grid operation needs authorization."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/uas/commercial_operators/part_107_airspace_authorizations",
+    "acsTask": "UA.II.B",
+    "status": "draft-review"
+  },
+  {
+    "id": "AIR-GRID-002",
+    "topic": "Airspace",
+    "stem": "A controlled-airspace facility grid shows zero feet. What does that mean for a proposed off-airport Part 107 operation?",
+    "choices": [
+      "No positive altitude is preapproved for routine automatic processing; request applicable coordination",
+      "All flight is permanently prohibited",
+      "You may fly at 400 ft"
+    ],
+    "rationales": [
+      "Eligible further-coordination requests may include zero grids.",
+      "Zero does not by itself establish a permanent prohibition.",
+      "400 ft is not permission."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/uas/commercial_operators/part_107_airspace_authorizations",
+    "acsTask": "UA.II.B",
+    "status": "draft-review"
+  },
+  {
+    "id": "AIR-AUTH-002",
+    "topic": "Airspace",
+    "stem": "Your authorization permits 100 ft AGL but the facility map later shows 200 ft. What is your applicable authorization limit?",
+    "choices": [
+      "100 ft until the authorization is changed",
+      "200 ft automatically",
+      "400 ft"
+    ],
+    "rationales": [
+      "Comply with the issued terms; a map change is not an amended approval.",
+      "A grid is not approval.",
+      "The general ceiling does not supersede the terms."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/uas/commercial_operators/uas_facility_maps/faq",
+    "acsTask": "UA.II.B",
+    "status": "draft-review"
+  },
+  {
+    "id": "AIR-AUTH-003",
+    "topic": "Airspace",
+    "stem": "A planned controlled-airspace flight is on airport property. Which application route does the FAA specify?",
+    "choices": [
+      "FAADroneZone, with applicable airport coordination",
+      "Routine LAANC automatic approval",
+      "No application if the airport hires you"
+    ],
+    "rationales": [
+      "FAA guidance directs on-airport requests through DroneZone.",
+      "LAANC is not used for on-airport requests.",
+      "A contract is not airspace approval."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/airports/new_entrants/on_airport_operations",
+    "acsTask": "UA.II.B",
+    "status": "draft-review"
+  },
+  {
+    "id": "AIR-AUTH-004",
+    "topic": "Airspace",
+    "stem": "Your airport is not LAANC-enabled and you need controlled-airspace authorization. What is the ordinary application route?",
+    "choices": [
+      "FAADroneZone manual authorization",
+      "Notify the airport by radio and depart",
+      "Use the nearest other airport's LAANC grid"
+    ],
+    "rationales": [
+      "The FAA offers a manual application process.",
+      "Notification is not an issued authorization.",
+      "Another airport's grid does not grant access."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/uas/commercial_operators/part_107_airspace_authorizations",
+    "acsTask": "UA.II.B",
+    "status": "draft-review"
+  },
+  {
+    "id": "AIR-AUTH-005",
+    "topic": "Airspace",
+    "stem": "A pilot submits a further-coordination request but has no approval by the scheduled flight time. What should the pilot do?",
+    "choices": [
+      "Do not begin the operation requiring authorization",
+      "Fly because submission is proof of permission",
+      "Fly at the requested altitude if the client agrees"
+    ],
+    "rationales": [
+      "Approval is required before entering applicable airspace.",
+      "A pending request is not authorization.",
+      "A client cannot grant ATC authorization."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/uas/commercial_operators/part_107_airspace_authorizations",
+    "acsTask": "UA.II.B",
+    "status": "draft-review"
   }
 ];
