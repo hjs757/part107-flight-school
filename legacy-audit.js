@@ -3173,5 +3173,707 @@ const legacyAudit = [
     "reviewScope": "editorial review; NOAA AWC/NWS, FAA AIM or applicable regulatory guidance; no independent signoff",
     "editorialReview": "2026-12-07",
     "revised": true
+  },
+  {
+    "id": 44,
+    "topic": "Performance",
+    "concept": "payload-endurance",
+    "disposition": "exam-candidate",
+    "source": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=37",
+    "reviewScope": "editorial review of applicable rule or handbook principle; independent signoff pending",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 45,
+    "topic": "Performance",
+    "concept": "cg",
+    "disposition": "exam-candidate",
+    "source": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=37",
+    "reviewScope": "editorial review of applicable rule or handbook principle; independent signoff pending",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 46,
+    "topic": "Performance",
+    "concept": "lift-weight",
+    "disposition": "exam-candidate",
+    "source": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=37",
+    "reviewScope": "editorial review of applicable rule or handbook principle; independent signoff pending",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 47,
+    "topic": "Performance",
+    "concept": "drag",
+    "disposition": "exam-candidate",
+    "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/phak",
+    "reviewScope": "editorial review of applicable rule or handbook principle; independent signoff pending",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 48,
+    "topic": "Performance",
+    "concept": "cold-battery",
+    "disposition": "exam-candidate",
+    "source": "https://www.dji.com/media-center/announcements/safety-tips-for-flying-in-cold-weather",
+    "reviewScope": "manufacturer general cold-weather guidance; model-specific limits not reviewed",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 49,
+    "topic": "Performance",
+    "concept": "wind-limits",
+    "disposition": "exam-candidate",
+    "source": "https://www.faa.gov/air_traffic/publications/atpubs/aip_html/part2_enr_section_8.8.html",
+    "reviewScope": "editorial review of applicable rule or handbook principle; independent signoff pending",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 50,
+    "topic": "Performance",
+    "concept": "headwind-energy",
+    "disposition": "exam-candidate",
+    "source": "https://www.faa.gov/Air_Traffic/publications/atpubs/pcg_html/glossary-a.html",
+    "reviewScope": "editorial review of applicable rule or handbook principle; independent signoff pending",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 51,
+    "topic": "Performance",
+    "concept": "payload-security",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.49",
+    "reviewScope": "editorial review of applicable rule or handbook principle; independent signoff pending",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 88,
+    "topic": "Performance",
+    "concept": "mass-addition",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.3",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 89,
+    "topic": "Performance",
+    "concept": "mass-addition",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.3",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 90,
+    "topic": "Performance",
+    "concept": "mass-addition",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.3",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 91,
+    "topic": "Performance",
+    "concept": "mass-addition",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.3",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 92,
+    "topic": "Performance",
+    "concept": "mass-boundary",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.3",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 110,
+    "topic": "Performance",
+    "concept": "density-temperature",
+    "disposition": "exam-candidate",
+    "source": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_6.html",
+    "reviewScope": "editorial review of applicable rule or handbook principle; independent signoff pending",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 111,
+    "topic": "Performance",
+    "concept": "headwind-energy",
+    "disposition": "duplicate-practice",
+    "representative": 50,
+    "source": "https://www.faa.gov/Air_Traffic/publications/atpubs/pcg_html/glossary-a.html",
+    "reviewScope": "editorial review of applicable rule or handbook principle; independent signoff pending",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 221,
+    "topic": "Performance",
+    "concept": "mass-addition",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.3",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 222,
+    "topic": "Performance",
+    "concept": "mass-addition",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.3",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 223,
+    "topic": "Performance",
+    "concept": "mass-addition",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.3",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 224,
+    "topic": "Performance",
+    "concept": "mass-addition",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.3",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 225,
+    "topic": "Performance",
+    "concept": "mass-addition",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.3",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 226,
+    "topic": "Performance",
+    "concept": "mass-addition",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.3",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 227,
+    "topic": "Performance",
+    "concept": "mass-addition",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.3",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 228,
+    "topic": "Performance",
+    "concept": "mass-addition",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.3",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 229,
+    "topic": "Performance",
+    "concept": "mass-addition",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.3",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 230,
+    "topic": "Performance",
+    "concept": "mass-addition",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.3",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 231,
+    "topic": "Performance",
+    "concept": "mass-addition",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.3",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 232,
+    "topic": "Performance",
+    "concept": "mass-addition",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.3",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 233,
+    "topic": "Performance",
+    "concept": "mass-addition",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.3",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 234,
+    "topic": "Performance",
+    "concept": "mass-addition",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.3",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 235,
+    "topic": "Performance",
+    "concept": "mass-addition",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.3",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 236,
+    "topic": "Performance",
+    "concept": "mass-addition",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.3",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 237,
+    "topic": "Performance",
+    "concept": "mass-addition",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.3",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 238,
+    "topic": "Performance",
+    "concept": "mass-addition",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.3",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 239,
+    "topic": "Performance",
+    "concept": "mass-addition",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.3",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 240,
+    "topic": "Performance",
+    "concept": "mass-addition",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.3",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 241,
+    "topic": "Performance",
+    "concept": "mass-addition",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.3",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 242,
+    "topic": "Performance",
+    "concept": "mass-addition",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.3",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 243,
+    "topic": "Performance",
+    "concept": "mass-addition",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.3",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 244,
+    "topic": "Performance",
+    "concept": "mass-addition",
+    "disposition": "drill-only",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.3",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 269,
+    "topic": "Performance",
+    "concept": "headwind-arithmetic",
+    "disposition": "drill-only",
+    "source": "https://www.faa.gov/Air_Traffic/publications/atpubs/pcg_html/glossary-a.html",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 270,
+    "topic": "Performance",
+    "concept": "headwind-arithmetic",
+    "disposition": "drill-only",
+    "source": "https://www.faa.gov/Air_Traffic/publications/atpubs/pcg_html/glossary-a.html",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 271,
+    "topic": "Performance",
+    "concept": "headwind-arithmetic",
+    "disposition": "drill-only",
+    "source": "https://www.faa.gov/Air_Traffic/publications/atpubs/pcg_html/glossary-a.html",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 272,
+    "topic": "Performance",
+    "concept": "headwind-arithmetic",
+    "disposition": "drill-only",
+    "source": "https://www.faa.gov/Air_Traffic/publications/atpubs/pcg_html/glossary-a.html",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 273,
+    "topic": "Performance",
+    "concept": "headwind-arithmetic",
+    "disposition": "drill-only",
+    "source": "https://www.faa.gov/Air_Traffic/publications/atpubs/pcg_html/glossary-a.html",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 274,
+    "topic": "Performance",
+    "concept": "headwind-arithmetic",
+    "disposition": "drill-only",
+    "source": "https://www.faa.gov/Air_Traffic/publications/atpubs/pcg_html/glossary-a.html",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 275,
+    "topic": "Performance",
+    "concept": "headwind-arithmetic",
+    "disposition": "drill-only",
+    "source": "https://www.faa.gov/Air_Traffic/publications/atpubs/pcg_html/glossary-a.html",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 276,
+    "topic": "Performance",
+    "concept": "headwind-arithmetic",
+    "disposition": "drill-only",
+    "source": "https://www.faa.gov/Air_Traffic/publications/atpubs/pcg_html/glossary-a.html",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 277,
+    "topic": "Performance",
+    "concept": "headwind-arithmetic",
+    "disposition": "drill-only",
+    "source": "https://www.faa.gov/Air_Traffic/publications/atpubs/pcg_html/glossary-a.html",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 278,
+    "topic": "Performance",
+    "concept": "headwind-arithmetic",
+    "disposition": "drill-only",
+    "source": "https://www.faa.gov/Air_Traffic/publications/atpubs/pcg_html/glossary-a.html",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 279,
+    "topic": "Performance",
+    "concept": "headwind-arithmetic",
+    "disposition": "drill-only",
+    "source": "https://www.faa.gov/Air_Traffic/publications/atpubs/pcg_html/glossary-a.html",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 280,
+    "topic": "Performance",
+    "concept": "headwind-arithmetic",
+    "disposition": "drill-only",
+    "source": "https://www.faa.gov/Air_Traffic/publications/atpubs/pcg_html/glossary-a.html",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 281,
+    "topic": "Performance",
+    "concept": "headwind-arithmetic",
+    "disposition": "drill-only",
+    "source": "https://www.faa.gov/Air_Traffic/publications/atpubs/pcg_html/glossary-a.html",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 282,
+    "topic": "Performance",
+    "concept": "headwind-arithmetic",
+    "disposition": "drill-only",
+    "source": "https://www.faa.gov/Air_Traffic/publications/atpubs/pcg_html/glossary-a.html",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 283,
+    "topic": "Performance",
+    "concept": "headwind-arithmetic",
+    "disposition": "drill-only",
+    "source": "https://www.faa.gov/Air_Traffic/publications/atpubs/pcg_html/glossary-a.html",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 284,
+    "topic": "Performance",
+    "concept": "headwind-arithmetic",
+    "disposition": "drill-only",
+    "source": "https://www.faa.gov/Air_Traffic/publications/atpubs/pcg_html/glossary-a.html",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 285,
+    "topic": "Performance",
+    "concept": "headwind-arithmetic",
+    "disposition": "drill-only",
+    "source": "https://www.faa.gov/Air_Traffic/publications/atpubs/pcg_html/glossary-a.html",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 286,
+    "topic": "Performance",
+    "concept": "headwind-arithmetic",
+    "disposition": "drill-only",
+    "source": "https://www.faa.gov/Air_Traffic/publications/atpubs/pcg_html/glossary-a.html",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 287,
+    "topic": "Performance",
+    "concept": "headwind-arithmetic",
+    "disposition": "drill-only",
+    "source": "https://www.faa.gov/Air_Traffic/publications/atpubs/pcg_html/glossary-a.html",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 288,
+    "topic": "Performance",
+    "concept": "headwind-arithmetic",
+    "disposition": "drill-only",
+    "source": "https://www.faa.gov/Air_Traffic/publications/atpubs/pcg_html/glossary-a.html",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 289,
+    "topic": "Performance",
+    "concept": "headwind-arithmetic",
+    "disposition": "drill-only",
+    "source": "https://www.faa.gov/Air_Traffic/publications/atpubs/pcg_html/glossary-a.html",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 290,
+    "topic": "Performance",
+    "concept": "headwind-arithmetic",
+    "disposition": "drill-only",
+    "source": "https://www.faa.gov/Air_Traffic/publications/atpubs/pcg_html/glossary-a.html",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 291,
+    "topic": "Performance",
+    "concept": "headwind-arithmetic",
+    "disposition": "drill-only",
+    "source": "https://www.faa.gov/Air_Traffic/publications/atpubs/pcg_html/glossary-a.html",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 292,
+    "topic": "Performance",
+    "concept": "headwind-arithmetic",
+    "disposition": "drill-only",
+    "source": "https://www.faa.gov/Air_Traffic/publications/atpubs/pcg_html/glossary-a.html",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 328,
+    "topic": "Performance",
+    "concept": "density-relationship",
+    "disposition": "exam-candidate",
+    "source": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_6.html",
+    "reviewScope": "editorial review of applicable rule or handbook principle; independent signoff pending",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 329,
+    "topic": "Performance",
+    "concept": "payload-security",
+    "disposition": "duplicate-practice",
+    "representative": 51,
+    "source": "https://www.ecfr.gov/current/title-14/section-107.49",
+    "reviewScope": "editorial review of applicable rule or handbook principle; independent signoff pending",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 375,
+    "topic": "Performance",
+    "concept": "off-center-load",
+    "disposition": "exam-candidate",
+    "source": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/remote_pilot_study_guide.pdf#page=37",
+    "reviewScope": "editorial review of applicable rule or handbook principle; independent signoff pending",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 376,
+    "topic": "Performance",
+    "concept": "density-performance",
+    "disposition": "exam-candidate",
+    "source": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_6.html",
+    "reviewScope": "editorial review of applicable rule or handbook principle; independent signoff pending",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 377,
+    "topic": "Performance",
+    "concept": "headwind-arithmetic",
+    "disposition": "exam-candidate",
+    "source": "https://www.faa.gov/Air_Traffic/publications/atpubs/pcg_html/glossary-a.html",
+    "reviewScope": "numerical answer independently recalculated; simplified scenario",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 378,
+    "topic": "Performance",
+    "concept": "reserve",
+    "disposition": "exam-candidate",
+    "source": "https://www.ecfr.gov/current/title-14/section-107.49",
+    "reviewScope": "editorial review of applicable rule or handbook principle; independent signoff pending",
+    "editorialReview": "2026-12-07",
+    "revised": true
+  },
+  {
+    "id": 379,
+    "topic": "Performance",
+    "concept": "rotor-thrust-vector",
+    "disposition": "exam-candidate",
+    "source": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook",
+    "reviewScope": "rotor thrust principle; FAA helicopter handbook indexed text, not a multirotor-specific manual",
+    "editorialReview": "2026-12-07",
+    "revised": true
   }
 ];
