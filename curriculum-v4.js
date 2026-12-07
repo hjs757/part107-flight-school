@@ -1271,5 +1271,233 @@ const curriculumV4 = [
     "source": "https://www.faa.gov/uas/commercial_operators/part_107_airspace_authorizations",
     "acsTask": "UA.II.B",
     "status": "draft-review"
+  },
+  {
+    "id": "AIR-MEF-002",
+    "topic": "Airspace",
+    "stem": "A sectional quadrant shows a large 2 followed by a smaller 8. What elevation does this MEF represent?",
+    "choices": [
+      "2,800 ft MSL",
+      "280 ft AGL",
+      "28,000 ft MSL"
+    ],
+    "rationales": [
+      "MEF notation omits the final two digits.",
+      "It uses MSL, not AGL.",
+      "The digits represent hundreds of feet."
+    ],
+    "correct": 0,
+    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20250612.pdf#page=12",
+    "acsTask": "UA.II.A",
+    "status": "draft-review"
+  },
+  {
+    "id": "AIR-MEF-003",
+    "topic": "Airspace",
+    "stem": "What does a maximum elevation figure represent?",
+    "choices": [
+      "A rounded estimate accounting for the highest terrain and obstacles in a quadrant",
+      "The permitted drone altitude in that quadrant",
+      "The airport elevation at the center of the quadrant"
+    ],
+    "rationales": [
+      "It is a quadrant-wide elevation reference with allowances.",
+      "It does not grant flight permission.",
+      "It is not tied to a single airport."
+    ],
+    "correct": 0,
+    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20250612.pdf#page=12",
+    "acsTask": "UA.II.A",
+    "status": "draft-review"
+  },
+  {
+    "id": "AIR-OBS-001",
+    "topic": "Airspace",
+    "stem": "A fictional obstacle is labeled 780 (320). Which figure is its height above local ground?",
+    "choices": [
+      "320 ft",
+      "780 ft",
+      "460 ft"
+    ],
+    "rationales": [
+      "Parentheses indicate obstacle height AGL where shown.",
+      "780 is the top elevation MSL.",
+      "460 is the implied ground elevation MSL."
+    ],
+    "correct": 0,
+    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20250612.pdf#page=11",
+    "acsTask": "UA.II.A",
+    "status": "draft-review"
+  },
+  {
+    "id": "AIR-OBS-002",
+    "topic": "Airspace",
+    "stem": "An obstacle is labeled 780 (320). What is the implied elevation of its base, assuming both figures share the same vertical reference?",
+    "choices": [
+      "460 ft MSL",
+      "1,100 ft MSL",
+      "320 ft MSL"
+    ],
+    "rationales": [
+      "780 minus 320 equals 460.",
+      "Adding the height double-counts it.",
+      "320 is the height above ground."
+    ],
+    "correct": 0,
+    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20250612.pdf#page=11",
+    "acsTask": "UA.II.A",
+    "status": "draft-review"
+  },
+  {
+    "id": "AIR-SUA-001",
+    "topic": "Airspace",
+    "stem": "Which two types of special use airspace are regulatory under Part 73?",
+    "choices": [
+      "Prohibited and restricted areas",
+      "MOAs and alert areas",
+      "Warning areas and controlled firing areas"
+    ],
+    "rationales": [
+      "The FAA classifies prohibited and restricted areas as regulatory SUA.",
+      "MOAs and alert areas are nonregulatory SUA.",
+      "Warning and controlled firing areas are nonregulatory SUA."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_4.html",
+    "acsTask": "UA.II.B",
+    "status": "draft-review"
+  },
+  {
+    "id": "AIR-SUA-002",
+    "topic": "Airspace",
+    "stem": "Your proposed survey lies within an active restricted area at the planned altitude. What is the prudent next step?",
+    "choices": [
+      "Do not enter without applicable permission from the responsible agency",
+      "Assume 400 ft AGL makes the restriction irrelevant",
+      "Use a facility grid as permission to enter"
+    ],
+    "rationales": [
+      "Restricted areas may contain hazards and require agency permission.",
+      "Ordinary altitude limits do not override restrictions.",
+      "A facility grid is not permission."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/uas/getting_started/where_can_i_fly/airspace_restrictions/tfr",
+    "acsTask": "UA.II.B",
+    "status": "draft-review"
+  },
+  {
+    "id": "AIR-SUA-003",
+    "topic": "Airspace",
+    "stem": "A chart shows an MOA near the survey site. What should you do?",
+    "choices": [
+      "Check its altitude limits, activity status and associated hazards before deciding",
+      "Treat every MOA as a prohibited area",
+      "Ignore it because drone flight is below 400 ft"
+    ],
+    "rationales": [
+      "MOAs can involve hazardous military activity and changing status.",
+      "MOAs are not automatically prohibited areas.",
+      "Low altitude does not eliminate nearby traffic risk."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_4.html",
+    "acsTask": "UA.II.B",
+    "status": "draft-review"
+  },
+  {
+    "id": "AIR-SUA-004",
+    "topic": "Airspace",
+    "stem": "Which source helps identify a temporary restricted area or temporary MOA absent from a printed sectional?",
+    "choices": [
+      "Current NOTAMs and FAA SUA information",
+      "Only the printed chart",
+      "Only the drone's battery display"
+    ],
+    "rationales": [
+      "Temporary areas may not appear on printed charts.",
+      "A dated chart alone is insufficient.",
+      "Battery status does not establish airspace status."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_4.html",
+    "acsTask": "UA.II.B",
+    "status": "draft-review"
+  },
+  {
+    "id": "AIR-TFR-002",
+    "topic": "Airspace",
+    "stem": "What information should you obtain from the actual TFR notice?",
+    "choices": [
+      "Its geographic limits, altitude, effective period and applicable restrictions",
+      "Only the center point",
+      "Only the name of the event"
+    ],
+    "rationales": [
+      "All listed dimensions and conditions matter.",
+      "A center point does not define the affected volume.",
+      "The event name is insufficient."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/uas/getting_started/where_can_i_fly/airspace_restrictions/tfr",
+    "acsTask": "UA.II.B",
+    "status": "draft-review"
+  },
+  {
+    "id": "AIR-TFR-003",
+    "topic": "Airspace",
+    "stem": "An existing controlled-airspace authorization overlaps a newly effective TFR. What should the pilot do?",
+    "choices": [
+      "Check the TFR and refrain from any operation it prohibits unless separately permitted",
+      "Fly because the earlier authorization overrides it",
+      "Fly below the facility grid without checking"
+    ],
+    "rationales": [
+      "Separate restrictions must be satisfied.",
+      "Prior authorization does not automatically override a TFR.",
+      "Grid altitude is not permission."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/uas/getting_started/where_can_i_fly/airspace_restrictions/tfr",
+    "acsTask": "UA.II.B",
+    "status": "draft-review"
+  },
+  {
+    "id": "AIR-CS-001",
+    "topic": "Airspace",
+    "stem": "Which FAA publication supplies detailed airport communication and operational information alongside sectional charts?",
+    "choices": [
+      "Chart Supplement",
+      "Aircraft registration certificate",
+      "Remote pilot certificate"
+    ],
+    "rationales": [
+      "Chart Supplements provide airport, communications and operational information.",
+      "Registration identifies the aircraft.",
+      "The pilot certificate does not provide airport data."
+    ],
+    "correct": 0,
+    "source": "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dafd/",
+    "acsTask": "UA.II.B",
+    "status": "draft-review"
+  },
+  {
+    "id": "AIR-CT-001",
+    "topic": "Airspace",
+    "stem": "What does CT followed by a frequency in a VFR airport information block normally identify?",
+    "choices": [
+      "Control tower primary VHF frequency",
+      "Cloud top altitude",
+      "Aircraft registration number"
+    ],
+    "rationales": [
+      "CT denotes control tower information.",
+      "Cloud top altitude is unrelated.",
+      "Registration is unrelated."
+    ],
+    "correct": 0,
+    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20250612.pdf#page=21",
+    "acsTask": "UA.II.A",
+    "status": "draft-review"
   }
 ];
