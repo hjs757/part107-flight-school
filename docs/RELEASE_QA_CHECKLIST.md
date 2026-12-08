@@ -34,3 +34,6 @@ Main must remain unchanged until release decision. No claim of FAA approval or o
 
 ## Release integrity automated checks
 Added tests/release-integrity.spec.cjs: unique cache entries and file existence, all nine entry pages, manifest icon files, local HTML references and runtime same-origin HTTP failures and uncaught errors across academy navigation. These checks are pending CI; they do not verify remote URLs or physical PWA behavior.
+
+## Review 29 visual and integrity checkpoint
+Workflow 47975381010: 245 passed, four skipped, zero failures. Artifact 16129398162 downloaded and all 30 PNG captures inspected as a contact sheet. Academy navigation open-state, current-page styling and visible focus indicators appear consistent across the sampled desktop/mobile views. Full-page dashboard/exam captures are too reduced at contact-sheet scale for detailed text or contrast verification. This is a sampled visual inspection, not comprehensive accessibility or physical-device certification. Expanded mobile navigation occupies considerable vertical space; closed-state and individual full-resolution review remain necessary. Release integrity workflow 47975851373 succeeded. Additional data-preservation and keyboard navigation suite 47976039504 pending at time of review. No production change.
