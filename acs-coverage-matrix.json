@@ -1848,7 +1848,7 @@
     "code": "UA.II.B.K4b",
     "topic": "Unmanned balloon hazards",
     "printedPage": 10,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "airspace-lab.html",
@@ -1857,7 +1857,7 @@
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": "Draft workshop instruction and unscored scenario present. FAA AIM Chapter 7 Section 6 source located during December 7 stabilization; retain partial classification pending detailed semantic review and independent approval.",
+    "supplemental": "Direct instruction and unscored practice compared with FAA-S-ACS-10B printed pages 10, 16 and 18 and relevant FAA AIM, PackSafe or OSHA guidance on December 7, 2026. Teaching presence only; independent approval pending.",
     "independentApproval": "pending"
   },
   {
@@ -1880,7 +1880,7 @@
     "code": "UA.II.B.K4d",
     "topic": "Precipitation static",
     "printedPage": 10,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "airspace-lab.html",
@@ -1889,7 +1889,7 @@
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": "Draft workshop instruction and unscored scenario present. FAA AIM Chapter 7 Section 6 source located during December 7 stabilization; retain partial classification pending detailed semantic review and independent approval.",
+    "supplemental": "Direct instruction and unscored practice compared with FAA-S-ACS-10B printed pages 10, 16 and 18 and relevant FAA AIM, PackSafe or OSHA guidance on December 7, 2026. Teaching presence only; independent approval pending.",
     "independentApproval": "pending"
   },
   {
@@ -1912,7 +1912,7 @@
     "code": "UA.II.B.K4f",
     "topic": "Thermal plumes",
     "printedPage": 10,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "airspace-lab.html",
@@ -1921,7 +1921,7 @@
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": "Draft workshop instruction and unscored scenario present. FAA AIM Chapter 7 Section 6 source located during December 7 stabilization; retain partial classification pending detailed semantic review and independent approval.",
+    "supplemental": "Direct instruction and unscored practice compared with FAA-S-ACS-10B printed pages 10, 16 and 18 and relevant FAA AIM, PackSafe or OSHA guidance on December 7, 2026. Teaching presence only; independent approval pending.",
     "independentApproval": "pending"
   },
   {
@@ -2927,7 +2927,7 @@
     "code": "UA.V.C.K2a",
     "topic": "Battery transport",
     "printedPage": 16,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "operations-lab.html",
@@ -2936,7 +2936,7 @@
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
+    "supplemental": "Direct instruction and unscored practice compared with FAA-S-ACS-10B printed pages 10, 16 and 18 and relevant FAA AIM, PackSafe or OSHA guidance on December 7, 2026. Teaching presence only; independent approval pending.",
     "independentApproval": "pending"
   },
   {
@@ -3278,7 +3278,7 @@
     "code": "UA.V.E.K1",
     "topic": "Heat illness and hydration",
     "printedPage": 18,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "operations-lab.html",
@@ -3287,7 +3287,7 @@
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
+    "supplemental": "Direct instruction and unscored practice compared with FAA-S-ACS-10B printed pages 10, 16 and 18 and relevant FAA AIM, PackSafe or OSHA guidance on December 7, 2026. Teaching presence only; independent approval pending.",
     "independentApproval": "pending"
   },
   {
@@ -3310,7 +3310,7 @@
     "code": "UA.V.E.K3",
     "topic": "Medication",
     "printedPage": 18,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "operations-lab.html",
@@ -3323,14 +3323,14 @@
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
+    "supplemental": "Direct instruction and unscored practice compared with FAA-S-ACS-10B printed pages 10, 16 and 18 and relevant FAA AIM, PackSafe or OSHA guidance on December 7, 2026. Teaching presence only; independent approval pending.",
     "independentApproval": "pending"
   },
   {
     "code": "UA.V.E.K4",
     "topic": "Hyperventilation",
     "printedPage": 18,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "operations-lab.html",
@@ -3339,7 +3339,7 @@
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
+    "supplemental": "Direct instruction and unscored practice compared with FAA-S-ACS-10B printed pages 10, 16 and 18 and relevant FAA AIM, PackSafe or OSHA guidance on December 7, 2026. Teaching presence only; independent approval pending.",
     "independentApproval": "pending"
   },
   {
@@ -3372,7 +3372,7 @@
     "code": "UA.V.E.K6",
     "topic": "Vision factors",
     "printedPage": 18,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "academy.js",
@@ -3385,7 +3385,7 @@
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
+    "supplemental": "Direct instruction and unscored practice compared with FAA-S-ACS-10B printed pages 10, 16 and 18 and relevant FAA AIM, PackSafe or OSHA guidance on December 7, 2026. Teaching presence only; independent approval pending.",
     "independentApproval": "pending"
   },
   {
@@ -3412,7 +3412,7 @@
     "code": "UA.V.E.K8",
     "topic": "Night physiology",
     "printedPage": 18,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "academy.js",
@@ -3425,14 +3425,14 @@
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
+    "supplemental": "Direct instruction and unscored practice compared with FAA-S-ACS-10B printed pages 10, 16 and 18 and relevant FAA AIM, PackSafe or OSHA guidance on December 7, 2026. Teaching presence only; independent approval pending.",
     "independentApproval": "pending"
   },
   {
     "code": "UA.V.E.K9",
     "topic": "Night illusions",
     "printedPage": 18,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "lessons.js",
@@ -3445,7 +3445,7 @@
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
+    "supplemental": "Direct instruction and unscored practice compared with FAA-S-ACS-10B printed pages 10, 16 and 18 and relevant FAA AIM, PackSafe or OSHA guidance on December 7, 2026. Teaching presence only; independent approval pending.",
     "independentApproval": "pending"
   },
   {
