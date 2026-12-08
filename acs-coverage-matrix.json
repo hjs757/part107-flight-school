@@ -3,7 +3,7 @@
     "code": "UA.I.A.K1",
     "topic": "Part 107 scope",
     "printedPage": 2,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "academy.js",
@@ -12,11 +12,15 @@
       {
         "file": "lessons.js",
         "locator": "chapter 16"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Part 107 applicability"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Review 28 editorial teaching presence, compared with FAA-S-ACS-10B printed page 2. Independent approval pending.",
     "independentApproval": "pending"
   },
   {
@@ -394,16 +398,20 @@
     "code": "UA.I.B.K9",
     "topic": "Daylight",
     "printedPage": 3,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "academy.js",
         "locator": "chapter 14"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Daylight and automation"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Review 28 editorial teaching presence, compared with FAA-S-ACS-10B printed page 3. Independent approval pending.",
     "independentApproval": "pending"
   },
   {
@@ -1022,7 +1030,7 @@
     "code": "UA.I.E.K1",
     "topic": "Duties over people",
     "printedPage": 7,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "academy.js",
@@ -1031,11 +1039,15 @@
       {
         "file": "operations-lab.html",
         "locator": "Unexpected people or vehicles"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Site selection and overflight duties"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Review 28 editorial teaching presence, compared with FAA-S-ACS-10B printed page 7. Independent approval pending.",
     "independentApproval": "pending"
   },
   {
@@ -1300,16 +1312,20 @@
     "code": "UA.I.E.K10",
     "topic": "Components and declarations",
     "printedPage": 7,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "regulations-lab.html",
         "locator": "Category declaration"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Aircraft changes and operating instructions"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Review 28 editorial teaching presence, compared with FAA-S-ACS-10B printed page 7. Independent approval pending.",
     "independentApproval": "pending"
   },
   {
@@ -1723,7 +1739,7 @@
     "code": "UA.II.A.K3",
     "topic": "Other airspace types",
     "printedPage": 9,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "chart-training.html",
@@ -1732,6 +1748,10 @@
       {
         "file": "chart-training.html",
         "locator": "Special-use airspace field guide"
+      },
+      {
+        "file": "airspace-lab.html",
+        "locator": "Other airspace areas"
       }
     ],
     "mappedIds": [
@@ -1743,7 +1763,7 @@
       "draft:AIR-TFR-001",
       "draft:AIR-TFR-002"
     ],
-    "supplemental": null,
+    "supplemental": "Review 28 editorial teaching presence, compared with FAA-S-ACS-10B printed page 9. Independent approval pending.",
     "independentApproval": "pending"
   },
   {
@@ -1856,7 +1876,7 @@
     "code": "UA.II.B.K4",
     "topic": "Flight hazards",
     "printedPage": 10,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "academy.js",
@@ -1865,11 +1885,15 @@
       {
         "file": "operations-lab.html",
         "locator": "Field mission risk decisions"
+      },
+      {
+        "file": "airspace-lab.html",
+        "locator": "Flight hazards and accident prevention"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Review 28 editorial teaching presence, compared with FAA-S-ACS-10B printed page 10. Independent approval pending.",
     "independentApproval": "pending"
   },
   {
@@ -1944,7 +1968,7 @@
     "code": "UA.II.B.K4e",
     "topic": "Laser hazard reporting",
     "printedPage": 10,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "airspace-lab.html",
@@ -1953,7 +1977,7 @@
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
+    "supplemental": "Review 28 editorial teaching presence, compared with FAA-S-ACS-10B printed page 10. Independent approval pending.",
     "independentApproval": "pending"
   },
   {
@@ -2971,7 +2995,7 @@
     "code": "UA.V.C.K2",
     "topic": "Lithium battery hazards",
     "printedPage": 16,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "performance-lab.html",
@@ -2988,7 +3012,7 @@
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
+    "supplemental": "Review 28 editorial teaching presence, compared with FAA-S-ACS-10B printed page 16. Independent approval pending.",
     "independentApproval": "pending"
   },
   {
@@ -3107,7 +3131,7 @@
     "code": "UA.V.C.K5",
     "topic": "Frequency limitations",
     "printedPage": 16,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "operations-lab.html",
@@ -3116,7 +3140,7 @@
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
+    "supplemental": "Review 28 editorial teaching presence, compared with FAA-S-ACS-10B printed page 16. Independent approval pending.",
     "independentApproval": "pending"
   },
   {
