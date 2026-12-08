@@ -1,0 +1,204 @@
+# FAA ACS knowledge-element coverage audit — December 7, 2026
+
+Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs.pdf), printed pp. 2–19. FAA ACS index still lists the April 6, 2021 effective version. Code inventory checked against the extracted tables and visually spot-checked printed pages 3, 7 and 14. Topic labels are editorial shorthand. This is an inventory of teaching presence, not content certification or mastery; parent and child labels overlap. The review inspected lessons.js, academy.js, and the workshop instruction sections; not-located means not found in that inspected scope, not proven absent everywhere. Exact candidate mappings are separately joined from exam-area-review.js and exam-eligibility-review.js; no inference that questions without a mapping are absent. The seven task-only mappings are excluded. No scored items approved.
+
+## Summary
+
+| Area | Labels | Explicit | Partial | Not located | Exact mapped | Provisional mapped |
+|---|---:|---:|---:|---:|---:|---:|
+| I | 77 | 39 | 22 | 16 | 36 | 28 |
+| II | 26 | 12 | 8 | 6 | 8 | 6 |
+| III | 17 | 8 | 6 | 3 | 8 | 7 |
+| IV | 4 | 3 | 1 | 0 | 4 | 3 |
+| V | 52 | 23 | 16 | 13 | 20 | 19 |
+| Total | 176 | 85 | 53 | 38 | 76 | 63 |
+
+## Prioritized remediation
+
+1. Regulations: compliance, records, moving platforms, concurrent aircraft, ADS-B Out, certification offenses and refusals, category-specific components and means of compliance, full RID messages. Verify current regulatory text before authoring.
+2. Weather: briefing sources, weather charts, ASOS/AWOS, fronts, icing, hail, lightning and tornado risk. Use dated official products and practice interpretation.
+3. Operations: radio alphabet and numerical phraseology, UNICOM/ATIS, airport types, signs and lighting, security and wildlife, battery fire/transport/charging, GPS loss, frequency limits, physiology and night inspection.
+4. Airspace: additional NAS airspace types, NOTAM workflow, hazard-specific lessons, night equipment and aircraft/structure lighting; performance: applied manufacturer-style data exercise.
+
+## Full inventory
+
+| Code | Topic | Teaching presence | Instruction locator | Exact mapped | Provisional |
+|---|---|---|---|---:|---:|
+| UA.I.A.K1 | Part 107 scope | partial-treatment | academy.js — chapter 08; lessons.js — chapter 16 | 0 | 0 |
+| UA.I.A.K2 | Definitions | partial-treatment | academy.js — chapter 08; performance-lab.html — Weight and balance | 2 | 2 |
+| UA.I.A.K3 | Falsification | not-located | Not located | 0 | 0 |
+| UA.I.A.K4 | Incident reporting | explicit-treatment | regulations-lab.html — Accident reporting | 7 | 4 |
+| UA.I.A.K5 | FAA compliance checks | not-located | Not located | 2 | 2 |
+| UA.I.A.K6 | Multiple categories | explicit-treatment | regulations-lab.html — Multiple category aircraft | 0 | 0 |
+| UA.I.A.K7 | Record retention | not-located | Not located | 0 | 0 |
+| UA.I.A.K8 | Previously produced aircraft | not-located | Not located | 0 | 0 |
+| UA.I.B.K1 | Registration | explicit-treatment | regulations-lab.html — Registration | 3 | 2 |
+| UA.I.B.K2 | Safe aircraft condition | explicit-treatment | academy.js — chapter 13; operations-lab.html — Preflight defect investigation | 3 | 1 |
+| UA.I.B.K3 | Medical limitations | partial-treatment | operations-lab.html — Personal fitness and hazardous attitudes | 1 | 0 |
+| UA.I.B.K4 | RPIC authority | explicit-treatment | academy.js — chapter 01 | 2 | 0 |
+| UA.I.B.K4a | Supervised controls | explicit-treatment | academy.js — chapter 01 | 2 | 2 |
+| UA.I.B.K5 | Emergency deviation | explicit-treatment | regulations-lab.html — Emergency authority | 4 | 2 |
+| UA.I.B.K6 | Hazardous operation | partial-treatment | operations-lab.html — Field mission risk decisions | 0 | 0 |
+| UA.I.B.K6a | Recklessness | partial-treatment | operations-lab.html — Field mission risk decisions | 0 | 0 |
+| UA.I.B.K6b | Object dropping | not-located | Not located | 1 | 0 |
+| UA.I.B.K7 | Moving launch platform | not-located | Not located | 1 | 1 |
+| UA.I.B.K8 | Alcohol and drugs | explicit-treatment | regulations-lab.html — Alcohol and crew fitness | 0 | 0 |
+| UA.I.B.K9 | Daylight | partial-treatment | academy.js — chapter 14 | 0 | 0 |
+| UA.I.B.K10 | Visual line of sight | partial-treatment | academy.js — chapter 14; regulations-lab.html — Waiver versus authorization | 4 | 1 |
+| UA.I.B.K11 | Visual observer | explicit-treatment | academy.js — chapter 12 | 4 | 2 |
+| UA.I.B.K12 | Simultaneous aircraft | not-located | Not located | 2 | 1 |
+| UA.I.B.K13 | Hazardous materials | explicit-treatment | regulations-lab.html — Waiver versus authorization | 2 | 0 |
+| UA.I.B.K14 | Right of way | explicit-treatment | academy.js — chapter 05; operations-lab.html — Unexpected crewed aircraft | 3 | 1 |
+| UA.I.B.K14a | See and avoid | explicit-treatment | operations-lab.html — Unexpected crewed aircraft | 0 | 0 |
+| UA.I.B.K15 | People below aircraft | explicit-treatment | regulations-lab.html — Operations over people | 0 | 0 |
+| UA.I.B.K16 | Airspace authorization | explicit-treatment | airspace-lab.html — Remember these distinctions | 1 | 0 |
+| UA.I.B.K17 | Airport vicinity | explicit-treatment | academy.js — chapter 05 | 1 | 0 |
+| UA.I.B.K18 | Prohibited and restricted areas | explicit-treatment | chart-training.html — Special-use airspace field guide | 2 | 2 |
+| UA.I.B.K19 | Flight restrictions | explicit-treatment | chart-training.html — Temporary restriction decision exercise | 2 | 1 |
+| UA.I.B.K20 | Preflight duties | explicit-treatment | academy.js — chapter 13; operations-lab.html — Commercial survey mission planning | 4 | 0 |
+| UA.I.B.K21 | Flight limits | explicit-treatment | regulations-lab.html — Operating limitations | 0 | 0 |
+| UA.I.B.K21a | Speed | explicit-treatment | regulations-lab.html — Operating limitations | 2 | 2 |
+| UA.I.B.K21b | Height | explicit-treatment | regulations-lab.html — Interactive operating limits | 3 | 3 |
+| UA.I.B.K21c | Visibility | explicit-treatment | weather-lab.html — Explore cloud clearance | 2 | 2 |
+| UA.I.B.K21d | Cloud spacing | explicit-treatment | weather-lab.html — Explore cloud clearance | 4 | 4 |
+| UA.I.B.K22 | Certificate requirements | explicit-treatment | academy.js — chapter 01; regulations-lab.html — Certification and recency | 3 | 2 |
+| UA.I.B.K23 | Automation | partial-treatment | academy.js — chapter 10 | 0 | 0 |
+| UA.I.B.K24 | Civil twilight | explicit-treatment | regulations-lab.html — Civil twilight | 0 | 0 |
+| UA.I.B.K25 | Night | explicit-treatment | academy.js — chapter 14; regulations-lab.html — Night operations | 4 | 3 |
+| UA.I.B.K26 | Property transport | partial-treatment | regulations-lab.html — Waiver policy knowledge check | 0 | 0 |
+| UA.I.B.K27 | Transponder | explicit-treatment | regulations-lab.html — Transponder equipment | 0 | 0 |
+| UA.I.B.K28 | ADS-B Out | not-located | Not located | 1 | 0 |
+| UA.I.C.K1 | Alcohol or drug offenses | not-located | Not located | 0 | 0 |
+| UA.I.C.K2 | Test refusal and results | not-located | Not located | 0 | 0 |
+| UA.I.C.K3 | Certificate eligibility | partial-treatment | academy.js — chapter 01; regulations-lab.html — Certification and recency | 1 | 1 |
+| UA.I.C.K4 | Recency | explicit-treatment | regulations-lab.html — Certification and recency | 3 | 2 |
+| UA.I.D.K1 | Waiver policy | explicit-treatment | regulations-lab.html — Waiver policy knowledge check | 0 | 0 |
+| UA.I.E.K1 | Duties over people | partial-treatment | academy.js — chapter 15; operations-lab.html — Unexpected people or vehicles | 0 | 0 |
+| UA.I.E.K2 | People and night | partial-treatment | academy.js — chapter 14; academy.js — chapter 15 | 0 | 0 |
+| UA.I.E.K3 | Operating categories | explicit-treatment | regulations-lab.html — Operations over people | 0 | 0 |
+| UA.I.E.K3a | Category 1 | explicit-treatment | regulations-lab.html — Operations over people | 4 | 3 |
+| UA.I.E.K3b | Category 2 | explicit-treatment | regulations-lab.html — Category 2 eligibility; regulations-lab.html — Category declaration | 0 | 0 |
+| UA.I.E.K3c | Category 3 | partial-treatment | academy.js — chapter 15; regulations-lab.html — Operations over people | 2 | 1 |
+| UA.I.E.K3d | Category 4 | partial-treatment | academy.js — chapter 15 | 1 | 1 |
+| UA.I.E.K4 | Site selection | partial-treatment | operations-lab.html — Unexpected people or vehicles | 0 | 0 |
+| UA.I.E.K5 | Separation from people | not-located | Not located | 0 | 0 |
+| UA.I.E.K6 | Moving vehicles | explicit-treatment | regulations-lab.html — Moving vehicles | 1 | 1 |
+| UA.I.E.K7 | Aircraft changes | partial-treatment | regulations-lab.html — Multiple category aircraft | 0 | 0 |
+| UA.I.E.K8 | Restricted-access site | partial-treatment | academy.js — chapter 15; regulations-lab.html — Moving vehicles | 0 | 0 |
+| UA.I.E.K9 | Category operating instructions | partial-treatment | regulations-lab.html — Multiple category aircraft | 0 | 0 |
+| UA.I.E.K10 | Components and declarations | partial-treatment | regulations-lab.html — Category declaration | 0 | 0 |
+| UA.I.E.K11 | Optional components | not-located | Not located | 0 | 0 |
+| UA.I.E.K12 | Applicant-built or modified aircraft | not-located | Not located | 0 | 0 |
+| UA.I.E.K13 | Compliance declaration | explicit-treatment | regulations-lab.html — Category declaration | 0 | 0 |
+| UA.I.E.K14 | Eligible aircraft maintenance | partial-treatment | academy.js — chapter 13; academy.js — chapter 15 | 0 | 0 |
+| UA.I.E.K15 | Means of compliance | not-located | Not located | 0 | 0 |
+| UA.I.E.K16 | Impact energy | partial-treatment | regulations-lab.html — Category 2 eligibility | 0 | 0 |
+| UA.I.E.K17 | Exposed rotating parts | explicit-treatment | regulations-lab.html — Operations over people; regulations-lab.html — Category 2 eligibility | 0 | 0 |
+| UA.I.F.K1 | Standard RID | explicit-treatment | regulations-lab.html — Loss of Standard Remote ID; academy.js — chapter 16 | 0 | 0 |
+| UA.I.F.K2 | Alternative RID | explicit-treatment | regulations-lab.html — Remote ID; academy.js — chapter 16 | 2 | 1 |
+| UA.I.F.K3 | Research operations | not-located | Not located | 0 | 0 |
+| UA.I.F.K4 | ADS-B Out | not-located | Not located | 0 | 0 |
+| UA.I.F.K5 | Identification confirmation | explicit-treatment | regulations-lab.html — Foreign registered aircraft | 0 | 0 |
+| UA.I.F.K6 | Broadcast message content | partial-treatment | academy.js — chapter 16 | 3 | 2 |
+| UA.I.F.K7 | Product labeling | explicit-treatment | regulations-lab.html — Remote ID equipment labeling | 0 | 0 |
+| UA.II.A.K1 | Airspace overview | explicit-treatment | airspace-lab.html — Airspace field guide | 0 | 0 |
+| UA.II.A.K1a | Class B | explicit-treatment | airspace-lab.html — Airspace field guide | 4 | 1 |
+| UA.II.A.K1b | Class C | explicit-treatment | chart-training.html — Norfolk sectional challenge | 3 | 2 |
+| UA.II.A.K1c | Class D | explicit-treatment | chart-training.html — Norfolk sectional challenge | 2 | 0 |
+| UA.II.A.K1d | Class E | explicit-treatment | chart-training.html — Millville Municipal (MIV); academy.js — chapter 04 | 3 | 0 |
+| UA.II.A.K1e | Class G | explicit-treatment | airspace-lab.html — Airspace field guide | 0 | 0 |
+| UA.II.A.K2 | Special-use areas | explicit-treatment | chart-training.html — Special-use airspace field guide | 4 | 4 |
+| UA.II.A.K3 | Other airspace types | partial-treatment | chart-training.html — Temporary restriction decision exercise; chart-training.html — Special-use airspace field guide | 3 | 2 |
+| UA.II.A.K4 | ATC and national airspace | partial-treatment | airspace-lab.html — Remember these distinctions | 0 | 0 |
+| UA.II.B.K1 | Weather minima | explicit-treatment | weather-lab.html — Explore cloud clearance | 0 | 0 |
+| UA.II.B.K2 | ATC approval and limits | explicit-treatment | chart-training.html — Authorization decision workshop | 16 | 16 |
+| UA.II.B.K3 | Airport vicinity | explicit-treatment | academy.js — chapter 05; operations-lab.html — Listen, interpret, maintain awareness | 0 | 0 |
+| UA.II.B.K4 | Flight hazards | partial-treatment | academy.js — chapter 13; operations-lab.html — Field mission risk decisions | 0 | 0 |
+| UA.II.B.K4a | Accident causes | partial-treatment | operations-lab.html — Decision framework | 0 | 0 |
+| UA.II.B.K4b | Unmanned balloon hazards | not-located | Not located | 0 | 0 |
+| UA.II.B.K4c | Airborne aircraft emergency inspection | not-located | Not located | 0 | 0 |
+| UA.II.B.K4d | Precipitation static | not-located | Not located | 0 | 0 |
+| UA.II.B.K4e | Laser hazard reporting | not-located | Not located | 0 | 0 |
+| UA.II.B.K4f | Thermal plumes | not-located | Not located | 0 | 0 |
+| UA.II.B.K4g | Wires | partial-treatment | academy.js — chapter 14 | 0 | 0 |
+| UA.II.B.K5 | NOTAM retrieval | partial-treatment | lessons.js — chapter 03; chart-training.html — Temporary restriction decision exercise | 2 | 1 |
+| UA.II.B.K6 | Night operator equipment | partial-treatment | academy.js — chapter 14 | 0 | 0 |
+| UA.II.B.K7 | Structure lighting | partial-treatment | academy.js — chapter 14 | 0 | 0 |
+| UA.II.B.K8 | Unlit ground hazards | explicit-treatment | academy.js — chapter 14 | 0 | 0 |
+| UA.II.B.K9 | Crewed aircraft lights | not-located | Not located | 0 | 0 |
+| UA.II.B.K10 | Drone lighting | explicit-treatment | regulations-lab.html — Night operations; regulations-lab.html — Civil twilight | 0 | 0 |
+| UA.III.A.K1 | Online briefing resources | partial-treatment | weather-lab.html — Forecasts and hazards | 1 | 0 |
+| UA.III.A.K2 | METAR | explicit-treatment | weather-lab.html — Decode a METAR | 14 | 6 |
+| UA.III.A.K3 | TAF | explicit-treatment | weather-lab.html — Forecast interpretation workshop | 5 | 2 |
+| UA.III.A.K4 | Weather maps | not-located | Not located | 0 | 0 |
+| UA.III.A.K5 | ASOS and AWOS | partial-treatment | chart-training.html — Millville: weather and airspace | 0 | 0 |
+| UA.III.B.K1 | Weather effects | explicit-treatment | weather-lab.html — Weather hazards and mission decisions | 0 | 0 |
+| UA.III.B.K1a | Density altitude | explicit-treatment | weather-lab.html — Density altitude; performance-lab.html — Density altitude | 6 | 1 |
+| UA.III.B.K1b | Wind and currents | explicit-treatment | performance-lab.html — Wind and return time | 3 | 3 |
+| UA.III.B.K1c | Stability and atmospheric conditions | partial-treatment | academy.js — chapter 06; weather-lab.html — Temperature and dew point | 1 | 1 |
+| UA.III.B.K1d | Fronts and air masses | partial-treatment | academy.js — chapter 06 | 0 | 0 |
+| UA.III.B.K1e | Convective storms and microbursts | explicit-treatment | weather-lab.html — Weather hazards and mission decisions | 2 | 2 |
+| UA.III.B.K1f | Tornadoes | not-located | Not located | 0 | 0 |
+| UA.III.B.K1g | Icing | partial-treatment | weather-lab.html — Forecasts and hazards | 0 | 0 |
+| UA.III.B.K1h | Hail | not-located | Not located | 0 | 0 |
+| UA.III.B.K1i | Fog | explicit-treatment | lessons.js — chapter 06; weather-lab.html — Coastal fog | 2 | 2 |
+| UA.III.B.K1j | Ceiling and visibility | explicit-treatment | weather-lab.html — Explore cloud clearance; illustrated-lessons.html — Reported cloud ceilings | 0 | 0 |
+| UA.III.B.K1k | Lightning | partial-treatment | lessons.js — chapter 06 | 0 | 0 |
+| UA.IV.A.K1 | Loading and performance | explicit-treatment | performance-lab.html — Weight and balance | 3 | 1 |
+| UA.IV.A.K1a | Loading changes | explicit-treatment | performance-lab.html — Survey payloads | 1 | 0 |
+| UA.IV.A.K1b | CG and stability | explicit-treatment | performance-lab.html — Weight and balance | 3 | 2 |
+| UA.IV.A.K2 | Performance data calculations | partial-treatment | performance-lab.html — Worked mapping mission | 1 | 1 |
+| UA.V.A.K1 | Tower operating status | explicit-treatment | operations-lab.html — Listen, interpret, maintain awareness; chart-training.html — Grand Canyon National Park (GCN) | 1 | 1 |
+| UA.V.A.K2 | CTAF monitoring | explicit-treatment | operations-lab.html — Listen, interpret, maintain awareness | 4 | 3 |
+| UA.V.A.K3 | Traffic self-announcements | explicit-treatment | operations-lab.html — Traffic call (simulated) | 0 | 0 |
+| UA.V.A.K4 | UNICOM | not-located | Not located | 0 | 0 |
+| UA.V.A.K5 | ATIS | partial-treatment | chart-training.html — Grand Canyon: distinguish airport frequencies | 0 | 0 |
+| UA.V.A.K6 | Aircraft identifiers | not-located | Not located | 0 | 0 |
+| UA.V.A.K7 | Phonetic alphabet | not-located | Not located | 0 | 0 |
+| UA.V.A.K8 | Radio numerical phraseology | not-located | Not located | 0 | 0 |
+| UA.V.B.K1 | Airport types | partial-treatment | academy.js — chapter 05; airspace-lab.html — Airspace field guide | 0 | 0 |
+| UA.V.B.K2 | Interpreting tower communications | partial-treatment | operations-lab.html — Listen, interpret, maintain awareness | 0 | 0 |
+| UA.V.B.K3 | Runway signs and markings | partial-treatment | academy.js — chapter 05 | 0 | 0 |
+| UA.V.B.K4 | Traffic patterns | explicit-treatment | academy.js — chapter 05; operations-lab.html — Traffic call (simulated) | 2 | 2 |
+| UA.V.B.K5 | Airport security areas | not-located | Not located | 0 | 0 |
+| UA.V.B.K6 | Airport data sources | explicit-treatment | chart-training.html — Official chart workflow; chart-training.html — Airport information block | 0 | 0 |
+| UA.V.B.K6a | Aeronautical charts | explicit-treatment | chart-training.html — Norfolk sectional challenge | 9 | 1 |
+| UA.V.B.K6b | Chart Supplements | partial-treatment | chart-training.html — Airport information block | 1 | 1 |
+| UA.V.B.K7 | Wildlife and collision reporting | not-located | Not located | 0 | 0 |
+| UA.V.B.K8 | Airport and seaplane lighting | not-located | Not located | 0 | 0 |
+| UA.V.C.K1 | Emergency planning | explicit-treatment | operations-lab.html — Emergency response principles; academy.js — chapter 10 | 4 | 4 |
+| UA.V.C.K2 | Lithium battery hazards | partial-treatment | performance-lab.html — Battery and payload planning; academy.js — chapter 13 | 0 | 0 |
+| UA.V.C.K2a | Battery transport | not-located | Not located | 0 | 0 |
+| UA.V.C.K2b | Battery charging | partial-treatment | performance-lab.html — Cold batteries | 0 | 0 |
+| UA.V.C.K2c | Battery use | explicit-treatment | performance-lab.html — Battery and payload planning | 1 | 0 |
+| UA.V.C.K2d | Battery fire | not-located | Not located | 0 | 0 |
+| UA.V.C.K3 | Lost link and flyaway | explicit-treatment | operations-lab.html — Lost control link | 2 | 2 |
+| UA.V.C.K4 | GPS loss | partial-treatment | academy.js — chapter 10 | 0 | 0 |
+| UA.V.C.K5 | Frequency limitations | not-located | Not located | 0 | 0 |
+| UA.V.C.K6 | Emergency procedures over people | partial-treatment | operations-lab.html — Unexpected people or vehicles | 0 | 0 |
+| UA.V.C.K7 | Night emergency procedures | partial-treatment | academy.js — chapter 14; academy.js — chapter 10 | 0 | 0 |
+| UA.V.D.K1 | Decision-making | explicit-treatment | operations-lab.html — Decision framework | 1 | 1 |
+| UA.V.D.K1a | Crew communication | explicit-treatment | academy.js — chapter 12 | 2 | 2 |
+| UA.V.D.K1b | Task management | explicit-treatment | operations-lab.html — Survey quality versus flight safety | 1 | 1 |
+| UA.V.D.K2 | Crew resource management | explicit-treatment | operations-lab.html — Decision framework; academy.js — chapter 12 | 2 | 2 |
+| UA.V.D.K3 | Situational awareness | explicit-treatment | operations-lab.html — Listen, interpret, maintain awareness | 1 | 1 |
+| UA.V.D.K4 | Hazardous attitudes | explicit-treatment | operations-lab.html — Recognize hazardous attitudes | 9 | 9 |
+| UA.V.D.K5 | Risk assessment | explicit-treatment | illustrated-lessons.html — Aeronautical decision-making; operations-lab.html — Field mission risk decisions | 7 | 6 |
+| UA.V.E.K1 | Heat illness and hydration | not-located | Not located | 0 | 0 |
+| UA.V.E.K2 | Drugs and alcohol | explicit-treatment | regulations-lab.html — Alcohol and crew fitness | 0 | 0 |
+| UA.V.E.K3 | Medication | partial-treatment | operations-lab.html — Personal fitness and hazardous attitudes | 0 | 0 |
+| UA.V.E.K4 | Hyperventilation | not-located | Not located | 0 | 0 |
+| UA.V.E.K5 | Stress and fatigue | explicit-treatment | academy.js — chapter 11; lessons.js — chapter 11 | 2 | 2 |
+| UA.V.E.K6 | Vision factors | partial-treatment | academy.js — chapter 14 | 0 | 0 |
+| UA.V.E.K7 | Flight fitness | explicit-treatment | operations-lab.html — Personal fitness and hazardous attitudes | 1 | 1 |
+| UA.V.E.K8 | Night physiology | partial-treatment | academy.js — chapter 14 | 0 | 0 |
+| UA.V.E.K9 | Night illusions | partial-treatment | lessons.js — chapter 14 | 0 | 0 |
+| UA.V.F.K1 | Maintenance | explicit-treatment | academy.js — chapter 13; operations-lab.html — Preflight defect investigation | 1 | 1 |
+| UA.V.F.K2 | Preflight inspection | explicit-treatment | academy.js — chapter 13; operations-lab.html — Preflight defect investigation | 2 | 2 |
+| UA.V.F.K3 | Failure mitigation | explicit-treatment | operations-lab.html — Preflight defect investigation; academy.js — chapter 13 | 1 | 1 |
+| UA.V.F.K4 | Maintenance records | partial-treatment | operations-lab.html — Preflight defect investigation | 0 | 0 |
+| UA.V.F.K5 | Maintenance personnel | not-located | Not located | 0 | 0 |
+| UA.V.F.K6 | Night inspection | partial-treatment | academy.js — chapter 14; academy.js — chapter 13 | 0 | 0 |
+| UA.V.F.K7 | Category 2 and 3 declaration | explicit-treatment | regulations-lab.html — Category declaration | 0 | 0 |
+
+Machine-readable inventory: acs-coverage-matrix.json. Supplemental waiver self-checks explicitly recorded; other unmapped exercises are not enumerated as candidate mappings. No runtime, bank, selector or progress changes. Follow-up requires a fresh source-verified lesson review, assessment breadth review, and qualified independent approval.
