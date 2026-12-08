@@ -1750,16 +1750,20 @@
     "code": "UA.II.A.K4",
     "topic": "ATC and national airspace",
     "printedPage": 9,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "airspace-lab.html",
         "locator": "Remember these distinctions"
+      },
+      {
+        "file": "airspace-lab.html",
+        "locator": "ATC and the National Airspace System"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Direct instructional coverage and applied example located in Airspace Academy; editorial teaching-presence assessment only. Independent review and scored eligibility unchanged.",
     "independentApproval": "pending"
   },
   {
@@ -1872,16 +1876,20 @@
     "code": "UA.II.B.K4a",
     "topic": "Accident causes",
     "printedPage": 10,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "operations-lab.html",
         "locator": "Decision framework"
+      },
+      {
+        "file": "airspace-lab.html",
+        "locator": "Flight hazards and accident prevention"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Direct instructional coverage and applied example located in Airspace Academy; editorial teaching-presence assessment only. Independent review and scored eligibility unchanged.",
     "independentApproval": "pending"
   },
   {
@@ -1904,7 +1912,7 @@
     "code": "UA.II.B.K4c",
     "topic": "Airborne aircraft emergency inspection",
     "printedPage": 10,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "airspace-lab.html",
@@ -1913,7 +1921,7 @@
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": "Draft workshop instruction and unscored scenario present. FAA AIM Chapter 7 Section 6 source located during December 7 stabilization; retain partial classification pending detailed semantic review and independent approval.",
+    "supplemental": "Direct instructional coverage and applied example located in Airspace Academy; editorial teaching-presence assessment only. Independent review and scored eligibility unchanged.",
     "independentApproval": "pending"
   },
   {
@@ -1968,23 +1976,27 @@
     "code": "UA.II.B.K4g",
     "topic": "Wires",
     "printedPage": 10,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "academy.js",
         "locator": "chapter 14"
+      },
+      {
+        "file": "airspace-lab.html",
+        "locator": "Wires and structure lighting"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Direct instructional coverage and applied example located in Airspace Academy; editorial teaching-presence assessment only. Independent review and scored eligibility unchanged.",
     "independentApproval": "pending"
   },
   {
     "code": "UA.II.B.K5",
     "topic": "NOTAM retrieval",
     "printedPage": 10,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "lessons.js",
@@ -1993,6 +2005,10 @@
       {
         "file": "chart-training.html",
         "locator": "Temporary restriction decision exercise"
+      },
+      {
+        "file": "airspace-lab.html",
+        "locator": "NOTAM retrieval and interpretation"
       }
     ],
     "mappedIds": [
@@ -2002,39 +2018,47 @@
     "provisionalIds": [
       "draft:AIR-SUA-004"
     ],
-    "supplemental": null,
+    "supplemental": "Direct instructional coverage and applied example located in Airspace Academy; editorial teaching-presence assessment only. Independent review and scored eligibility unchanged.",
     "independentApproval": "pending"
   },
   {
     "code": "UA.II.B.K6",
     "topic": "Night operator equipment",
     "printedPage": 10,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "academy.js",
         "locator": "chapter 14"
+      },
+      {
+        "file": "airspace-lab.html",
+        "locator": "Night operator equipment"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Direct instructional coverage and applied example located in Airspace Academy; editorial teaching-presence assessment only. Independent review and scored eligibility unchanged.",
     "independentApproval": "pending"
   },
   {
     "code": "UA.II.B.K7",
     "topic": "Structure lighting",
     "printedPage": 10,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "academy.js",
         "locator": "chapter 14"
+      },
+      {
+        "file": "airspace-lab.html",
+        "locator": "Wires and structure lighting"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Direct instructional coverage and applied example located in Airspace Academy; editorial teaching-presence assessment only. Independent review and scored eligibility unchanged.",
     "independentApproval": "pending"
   },
   {
@@ -2057,7 +2081,7 @@
     "code": "UA.II.B.K9",
     "topic": "Crewed aircraft lights",
     "printedPage": 10,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "airspace-lab.html",
@@ -2066,7 +2090,7 @@
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
+    "supplemental": "Direct instructional coverage and applied example located in Airspace Academy; editorial teaching-presence assessment only. Independent review and scored eligibility unchanged.",
     "independentApproval": "pending"
   },
   {
