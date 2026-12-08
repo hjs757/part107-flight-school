@@ -296,7 +296,7 @@ const examEligibilityReview = [
     "examArea": "Airspace",
     "acsCode": "UA.II.A.K1c",
     "concept": "class-d-symbol",
-    "disposition": "chart-visual-hold",
+    "disposition": "recall-only-hold",
     "approval": "pending",
     "eligible": false
   },
@@ -306,7 +306,7 @@ const examEligibilityReview = [
     "examArea": "Airspace",
     "acsCode": "UA.II.A.K1d",
     "concept": "surface-e-symbol",
-    "disposition": "chart-visual-hold",
+    "disposition": "recall-only-hold",
     "approval": "pending",
     "eligible": false
   },
@@ -316,7 +316,7 @@ const examEligibilityReview = [
     "examArea": "Airspace",
     "acsCode": "UA.II.A.K1d",
     "concept": "700-agl-e",
-    "disposition": "chart-visual-hold",
+    "disposition": "recall-only-hold",
     "approval": "pending",
     "eligible": false
   },
@@ -406,7 +406,7 @@ const examEligibilityReview = [
     "examArea": "Airspace",
     "acsCode": "UA.II.A.K1a",
     "concept": "class-b-symbol",
-    "disposition": "chart-visual-hold",
+    "disposition": "recall-only-hold",
     "approval": "pending",
     "eligible": false
   },
@@ -416,7 +416,7 @@ const examEligibilityReview = [
     "examArea": "Airspace",
     "acsCode": "UA.II.A.K1a",
     "concept": "shelf-notation",
-    "disposition": "chart-visual-hold",
+    "disposition": "recall-only-hold",
     "approval": "pending",
     "eligible": false
   },
@@ -426,7 +426,7 @@ const examEligibilityReview = [
     "examArea": "Operations",
     "acsCode": "UA.V.B.K6a",
     "concept": "obstacle-height",
-    "disposition": "chart-visual-hold",
+    "disposition": "recall-only-hold",
     "approval": "pending",
     "eligible": false
   },
@@ -436,7 +436,7 @@ const examEligibilityReview = [
     "examArea": "Operations",
     "acsCode": "UA.V.B.K6a",
     "concept": "mef",
-    "disposition": "chart-visual-hold",
+    "disposition": "recall-only-hold",
     "approval": "pending",
     "eligible": false
   },
@@ -446,7 +446,7 @@ const examEligibilityReview = [
     "examArea": "Operations",
     "acsCode": "UA.V.B.K6a",
     "concept": "towered-airport-symbol",
-    "disposition": "chart-visual-hold",
+    "disposition": "recall-only-hold",
     "approval": "pending",
     "eligible": false
   },
@@ -1486,7 +1486,7 @@ const examEligibilityReview = [
     "examArea": "Airspace",
     "acsCode": "UA.II.A.K1a",
     "concept": "shelf-notation",
-    "disposition": "chart-visual-hold",
+    "disposition": "duplicate-practice-hold",
     "approval": "pending",
     "eligible": false
   },
@@ -1506,7 +1506,7 @@ const examEligibilityReview = [
     "examArea": "Operations",
     "acsCode": "UA.V.B.K6a",
     "concept": "mef",
-    "disposition": "chart-visual-hold",
+    "disposition": "recall-only-hold",
     "approval": "pending",
     "eligible": false
   },
@@ -1856,7 +1856,7 @@ const examEligibilityReview = [
     "examArea": "Airspace",
     "acsCode": "UA.II.A.K1b",
     "concept": "class-c-symbol",
-    "disposition": "chart-visual-hold",
+    "disposition": "recall-only-hold",
     "approval": "pending",
     "eligible": false
   },
@@ -1866,7 +1866,7 @@ const examEligibilityReview = [
     "examArea": "Airspace",
     "acsCode": "UA.II.A.K1c",
     "concept": "class-d-symbol",
-    "disposition": "chart-visual-hold",
+    "disposition": "duplicate-practice-hold",
     "approval": "pending",
     "eligible": false
   },
@@ -1876,7 +1876,7 @@ const examEligibilityReview = [
     "examArea": "Airspace",
     "acsCode": "UA.II.A.K1d",
     "concept": "700-agl-e",
-    "disposition": "chart-visual-hold",
+    "disposition": "duplicate-practice-hold",
     "approval": "pending",
     "eligible": false
   },
@@ -1886,7 +1886,7 @@ const examEligibilityReview = [
     "examArea": "Airspace",
     "acsCode": "UA.II.A.K1b",
     "concept": "shelf-notation",
-    "disposition": "chart-visual-hold",
+    "disposition": "candidate-pending-independent-review",
     "approval": "pending",
     "eligible": false
   },
@@ -1976,7 +1976,7 @@ const examEligibilityReview = [
     "examArea": "Operations",
     "acsCode": "UA.V.B.K6a",
     "concept": "mef",
-    "disposition": "chart-visual-hold",
+    "disposition": "duplicate-practice-hold",
     "approval": "pending",
     "eligible": false
   },
@@ -1986,7 +1986,7 @@ const examEligibilityReview = [
     "examArea": "Operations",
     "acsCode": "UA.V.B.K6a",
     "concept": "mef",
-    "disposition": "chart-visual-hold",
+    "disposition": "duplicate-practice-hold",
     "approval": "pending",
     "eligible": false
   },
@@ -1996,7 +1996,7 @@ const examEligibilityReview = [
     "examArea": "Operations",
     "acsCode": "UA.V.B.K6a",
     "concept": "obstacle-height",
-    "disposition": "chart-visual-hold",
+    "disposition": "duplicate-practice-hold",
     "approval": "pending",
     "eligible": false
   },
@@ -2006,7 +2006,7 @@ const examEligibilityReview = [
     "examArea": "Operations",
     "acsCode": "UA.V.B.K6a",
     "concept": "obstacle-height",
-    "disposition": "chart-visual-hold",
+    "disposition": "candidate-pending-independent-review",
     "approval": "pending",
     "eligible": false
   },
@@ -2086,7 +2086,7 @@ const examEligibilityReview = [
     "examArea": "Operations",
     "acsCode": "UA.V.B.K6a",
     "concept": "tower-frequency",
-    "disposition": "chart-visual-hold",
+    "disposition": "recall-only-hold",
     "approval": "pending",
     "eligible": false
   },
