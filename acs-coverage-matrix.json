@@ -1824,55 +1824,80 @@
     "code": "UA.II.B.K4b",
     "topic": "Unmanned balloon hazards",
     "printedPage": 10,
-    "status": "not-located",
-    "evidence": [],
+    "status": "partial-treatment",
+    "evidence": [
+      {
+        "file": "airspace-lab.html",
+        "locator": "Unmanned balloon hazards"
+      }
+    ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
     "independentApproval": "pending"
   },
   {
     "code": "UA.II.B.K4c",
     "topic": "Airborne aircraft emergency inspection",
     "printedPage": 10,
-    "status": "not-located",
-    "evidence": [],
+    "status": "partial-treatment",
+    "evidence": [
+      {
+        "file": "airspace-lab.html",
+        "locator": "Airborne aircraft emergency inspection"
+      }
+    ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
     "independentApproval": "pending"
   },
   {
     "code": "UA.II.B.K4d",
     "topic": "Precipitation static",
     "printedPage": 10,
-    "status": "not-located",
-    "evidence": [],
+    "status": "partial-treatment",
+    "evidence": [
+      {
+        "file": "airspace-lab.html",
+        "locator": "Precipitation static"
+      }
+    ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
     "independentApproval": "pending"
   },
   {
     "code": "UA.II.B.K4e",
     "topic": "Laser hazard reporting",
     "printedPage": 10,
-    "status": "not-located",
-    "evidence": [],
+    "status": "partial-treatment",
+    "evidence": [
+      {
+        "file": "airspace-lab.html",
+        "locator": "Laser hazard reporting"
+      }
+    ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
     "independentApproval": "pending"
   },
   {
     "code": "UA.II.B.K4f",
     "topic": "Thermal plumes",
     "printedPage": 10,
-    "status": "not-located",
-    "evidence": [],
+    "status": "partial-treatment",
+    "evidence": [
+      {
+        "file": "airspace-lab.html",
+        "locator": "Thermal plumes"
+      }
+    ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
     "independentApproval": "pending"
   },
   {
@@ -1968,11 +1993,16 @@
     "code": "UA.II.B.K9",
     "topic": "Crewed aircraft lights",
     "printedPage": 10,
-    "status": "not-located",
-    "evidence": [],
+    "status": "partial-treatment",
+    "evidence": [
+      {
+        "file": "airspace-lab.html",
+        "locator": "Crewed aircraft lighting"
+      }
+    ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
     "independentApproval": "pending"
   },
   {
