@@ -2943,7 +2943,7 @@
     "code": "UA.V.C.K2b",
     "topic": "Battery charging",
     "printedPage": 16,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "performance-lab.html",
@@ -2956,7 +2956,7 @@
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
+    "supplemental": "Compared ACS printed p.16 and USFA battery fire safety guidance with existing charging/fire scenarios. Direct instructional presence; independent approval pending.",
     "independentApproval": "pending"
   },
   {
@@ -2981,7 +2981,7 @@
     "code": "UA.V.C.K2d",
     "topic": "Battery fire",
     "printedPage": 16,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "operations-lab.html",
@@ -2990,7 +2990,7 @@
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
+    "supplemental": "Compared ACS printed p.16 and USFA battery fire safety guidance with existing charging/fire scenarios. Direct instructional presence; independent approval pending.",
     "independentApproval": "pending"
   },
   {
@@ -3526,7 +3526,7 @@
     "code": "UA.V.F.K4",
     "topic": "Maintenance records",
     "printedPage": 19,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "operations-lab.html",
@@ -3539,7 +3539,7 @@
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
+    "supplemental": "Compared ACS printed p.19 and AC 107-2A §7.3.5 (printed 7-4) with Maintenance records lesson. Direct recordkeeping instruction; independent approval pending.",
     "independentApproval": "pending"
   },
   {
