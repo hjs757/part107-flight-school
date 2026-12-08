@@ -6,12 +6,12 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 
 | Area | Labels | Explicit | Partial | Not located | Exact mapped | Provisional mapped |
 |---|---:|---:|---:|---:|---:|---:|
-| I | 77 | 75 | 2 | 0 | 36 | 28 |
+| I | 77 | 77 | 0 | 0 | 36 | 28 |
 | II | 26 | 26 | 0 | 0 | 8 | 6 |
 | III | 17 | 17 | 0 | 0 | 8 | 7 |
 | IV | 4 | 4 | 0 | 0 | 4 | 3 |
 | V | 52 | 52 | 0 | 0 | 20 | 19 |
-| Total | 176 | 174 | 2 | 0 | 76 | 63 |
+| Total | 176 | 176 | 0 | 0 | 76 | 63 |
 
 ## Prioritized remediation
 
@@ -25,7 +25,7 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | Code | Topic | Teaching presence | Instruction locator | Exact mapped | Provisional |
 |---|---|---|---|---:|---:|
 | UA.I.A.K1 | Part 107 scope | explicit-treatment | academy.js — chapter 08; lessons.js — chapter 16; regulations-lab.html — Part 107 applicability | 0 | 0 |
-| UA.I.A.K2 | Definitions | partial-treatment | academy.js — chapter 08; performance-lab.html — Weight and balance | 2 | 2 |
+| UA.I.A.K2 | Definitions | explicit-treatment | academy.js — chapter 08; performance-lab.html — Weight and balance; regulations-lab.html — Part 107 definitions | 2 | 2 |
 | UA.I.A.K3 | Falsification | explicit-treatment | regulations-lab.html — Falsification and material omissions | 0 | 0 |
 | UA.I.A.K4 | Incident reporting | explicit-treatment | regulations-lab.html — Accident reporting | 7 | 4 |
 | UA.I.A.K5 | FAA compliance checks | explicit-treatment | regulations-lab.html — Inspection and compliance | 2 | 2 |
@@ -90,7 +90,7 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | UA.I.E.K11 | Optional components | explicit-treatment | regulations-lab.html — Optional components | 0 | 0 |
 | UA.I.E.K12 | Applicant-built or modified aircraft | explicit-treatment | regulations-lab.html — Applicant-built or modified aircraft | 0 | 0 |
 | UA.I.E.K13 | Compliance declaration | explicit-treatment | regulations-lab.html — Category declaration | 0 | 0 |
-| UA.I.E.K14 | Eligible aircraft maintenance | partial-treatment | academy.js — chapter 13; academy.js — chapter 15 | 0 | 0 |
+| UA.I.E.K14 | Eligible aircraft maintenance | explicit-treatment | academy.js — chapter 13; academy.js — chapter 15; regulations-lab.html — Maintenance for operations over people | 0 | 0 |
 | UA.I.E.K15 | Means of compliance | explicit-treatment | regulations-lab.html — Means versus declaration of compliance | 0 | 0 |
 | UA.I.E.K16 | Impact energy | explicit-treatment | regulations-lab.html — Category 2 eligibility; regulations-lab.html — Impact injury benchmarks | 0 | 0 |
 | UA.I.E.K17 | Exposed rotating parts | explicit-treatment | regulations-lab.html — Operations over people; regulations-lab.html — Category 2 eligibility | 0 | 0 |
@@ -235,3 +235,6 @@ Five operations labels and UA.IV.A.K2 now have direct teaching presence. Checked
 
 ## Review 28 residual reconciliation
 Compared FAA-S-ACS-10B printed pages 2, 3, 7, 9, 10 and 16 directly (PDF pages 8, 9, 13, 15, 16, 22), https://www.faa.gov/training_testing/testing/acs/uas_acs.pdf . Nine additional elements have explicit instructional presence. Retain UA.I.A.K2 definitions and UA.I.E.K14 eligible aircraft maintenance as partial until the complete definition set and category-specific maintenance distinctions are addressed. References consulted: current Part 107, FAA AIM other airspace areas and safety of flight, FAA Laser Incidents, USFA battery safety, 47 CFR 15.5. No independent approval or scored eligibility change.
+
+## Review 29 final instructional reconciliation
+All 176 inventoried labels now have explicit editorial teaching presence. The final two locators are Part 107 definitions and Maintenance for operations over people in regulations-lab.html. This is not a certification of completeness, accuracy, mastery, or independent approval. All independent approvals remain pending. No scored eligibility changes. Review 29 CI and source audit remain outstanding.
