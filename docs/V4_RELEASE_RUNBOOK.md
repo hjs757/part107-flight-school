@@ -37,3 +37,9 @@ Verify stale-worker replacement by waiting for the browser to adopt the new work
 1. Check the public v3.0 origin, record the deployed SHA, and export study data from the existing browser. Do not clear Safari's site data. Close or finish any active exam before updating; the original v3 has no v4 session format.
 2. Merge the reviewed PR using a merge strategy that leaves a clean, reviewable rollback. Record the merge SHA and Pages workflow result. Verify that the Pages deployment points to the merge SHA and that a fresh browser shows v4.0 on the existing public address. On an already-installed client, allow the new service worker to take control, then reopen; confirm saved progress and the offline academy again.
 3. If a release-blocking defect appears, open a **revert pull request** that restores the prior runtime without rewriting main's history. Review the tree against the known-good baseline, run the browser checks, merge the revert and verify the new Pages deployment. Use no steps that erase the user's local storage. An unfinished v4 exam is not readable by v3; do not claim an active session can be used during rollback.
+
+## Final exam presentation and automated rehearsal
+
+The standard and curated exam screen now moves keyboard focus to the numbered heading and scrolls the timer into view when an exam starts, advances, jumps, or resumes. Toggling a flag keeps focus on the flag control. This changes presentation only: timing, questions, scoring, and the recovery record format are unchanged. The browser suite checks timer visibility (including overlay occlusion), focus on start and resume, and flag focus.
+
+The `browser-tests` job now also runs the same-origin upgrade/rollback rehearsal against the pinned v3 deployment. A successful job must pass both the browser suite and that rehearsal. This supplements, but does not replace, installed-device verification and GitHub branch protection.

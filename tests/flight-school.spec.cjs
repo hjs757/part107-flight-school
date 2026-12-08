@@ -149,3 +149,26 @@ test('Review 28 evidence remains intact after Review 29 reconciliation',()=>{con
 test('final regulatory reference includes seven definitions and category maintenance distinctions',async({page})=>{await page.goto('/regulations-lab.html');const root=page.locator('#reg-reference');await expect(root.locator('dt')).toHaveCount(7);await expect(root).toContainText('Part 91 Subpart E');await expect(root).toContainText('Do not apply Category 4');for(const detail of await root.locator('details').all()){await detail.locator('summary').click();await expect(detail.locator('p')).toBeVisible()}await expect(root.locator('a[href^="https://www.govinfo.gov/"]')).toHaveCount(3)});
 
 test('final two teaching locators are present and independent approval remains pending',()=>{const rows=require('../acs-coverage-matrix.json'),html=require('node:fs').readFileSync(require('node:path').join(__dirname,'..','regulations-lab.html'),'utf8');for(const [code,locator] of Object.entries({"UA.I.A.K2":"Part 107 definitions","UA.I.E.K14":"Maintenance for operations over people"})){const row=rows.find(r=>r.code===code);expect(row.status).toBe('explicit-treatment');expect(row.independentApproval).toBe('pending');expect(row.evidence).toContainEqual({file:'regulations-lab.html',locator});expect(html).toContain('<h3>'+locator+'</h3>')}});
+
+test('exam start, next question and resume bring the timer into view and retain useful keyboard focus',async({page})=>{
+ const check=async(n)=>{
+  await expect(page.getByRole('heading',{name:'Exam • '+n+'/65',exact:true})).toBeFocused();
+  const timer=page.getByRole('timer');
+  await expect(timer).toBeInViewport();
+  expect(await timer.evaluate(node=>{
+   const rect=node.getBoundingClientRect();
+   return node.contains(document.elementFromPoint(rect.left+8,rect.top+rect.height/2));
+  })).toBe(true);
+ };
+ await nav(page,'Exam');
+ await page.getByRole('button',{name:'Full exam · 120 minutes',exact:true}).press('Enter');
+ await check(1);
+ await page.getByRole('button',{name:'Flag for review',exact:true}).press('Enter');
+ await expect(page.getByRole('button',{name:'Remove flag',exact:true})).toBeFocused();
+ await page.getByRole('button',{name:'Next',exact:true}).press('Enter');
+ await check(2);
+ await page.reload();
+ await nav(page,'Exam');
+ await page.getByRole('button',{name:'Resume unfinished exam',exact:true}).press('Enter');
+ await check(2);
+});
