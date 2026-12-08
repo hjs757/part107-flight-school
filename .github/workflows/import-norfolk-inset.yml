@@ -1,0 +1,48 @@
+name: Import reviewed Norfolk inset
+on:
+  push:
+    branches: ['development/v4.0']
+    paths: ['.github/workflows/import-norfolk-inset.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  import:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: development/v4.0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pymupdf==1.26.7
+      - uses: actions/download-artifact@v4
+        with:
+          name: faa-legend-norfolk-review
+          run-id: '47951306994'
+          github-token: ${{ github.token }}
+          path: reviewed-chart-input
+      - name: Render exact visually reviewed crop
+        run: |
+          python - <<'PY'
+          import fitz, hashlib
+          from pathlib import Path
+          src=Path("reviewed-chart-input/washington.pdf")
+          assert hashlib.sha256(src.read_bytes()).hexdigest()=="888cb7d512a00451f61facd026e4eabf4ce231dcda77363ea1f719c9bd28312b"
+          out=Path("assets/charts/norfolk-inset.png")
+          out.parent.mkdir(parents=True,exist_ok=True)
+          with fitz.open(src) as doc:
+              assert len(doc)==1
+              p=doc[0].get_pixmap(matrix=fitz.Matrix(3,3),clip=fitz.Rect(3380,1555,4000,2195),alpha=False)
+              assert (p.width,p.height)==(1860,1920)
+              p.save(out)
+          assert hashlib.sha256(out.read_bytes()).hexdigest()=="e144c4b451eb9c017e4d1dd20528daa66217049571899d8e6a1f2773b5cb8705", "Rendered bytes differ from reviewed crop; no import"
+          PY
+      - name: Commit reviewed crop only
+        run: |
+          git add -- assets/charts/norfolk-inset.png
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'assets: add verified FAA Norfolk sectional inset crop'
+          git push origin HEAD:refs/heads/development/v4.0
