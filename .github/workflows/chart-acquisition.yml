@@ -1,0 +1,30 @@
+name: Acquire FAA training chart assets
+on:
+  workflow_dispatch:
+  push:
+    branches: ['development/v4.0']
+    paths:
+      - 'scripts/acquire-faa-chart-assets.py'
+      - 'scripts/test-acquire-faa-chart-assets.py'
+      - '.github/workflows/chart-acquisition.yml'
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pymupdf==1.26.7
+      - run: python scripts/test-acquire-faa-chart-assets.py
+      - run: python scripts/acquire-faa-chart-assets.py --out chart-acquisition
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: faa-chart-acquisition-review
+          path: chart-acquisition/
+          retention-days: 14
+          if-no-files-found: warn
