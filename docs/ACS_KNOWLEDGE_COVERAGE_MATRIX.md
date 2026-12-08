@@ -9,9 +9,9 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | I | 77 | 71 | 6 | 0 | 36 | 28 |
 | II | 26 | 23 | 3 | 0 | 8 | 6 |
 | III | 17 | 17 | 0 | 0 | 8 | 7 |
-| IV | 4 | 3 | 1 | 0 | 4 | 3 |
-| V | 52 | 45 | 7 | 0 | 20 | 19 |
-| Total | 176 | 159 | 17 | 0 | 76 | 63 |
+| IV | 4 | 4 | 0 | 0 | 4 | 3 |
+| V | 52 | 50 | 2 | 0 | 20 | 19 |
+| Total | 176 | 165 | 11 | 0 | 76 | 63 |
 
 ## Prioritized remediation
 
@@ -147,7 +147,7 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | UA.IV.A.K1 | Loading and performance | explicit-treatment | performance-lab.html — Weight and balance | 3 | 1 |
 | UA.IV.A.K1a | Loading changes | explicit-treatment | performance-lab.html — Survey payloads | 1 | 0 |
 | UA.IV.A.K1b | CG and stability | explicit-treatment | performance-lab.html — Weight and balance | 3 | 2 |
-| UA.IV.A.K2 | Performance data calculations | partial-treatment | performance-lab.html — Worked mapping mission | 1 | 1 |
+| UA.IV.A.K2 | Performance data calculations | explicit-treatment | performance-lab.html — Worked mapping mission; performance-lab.html — Using aircraft performance data | 1 | 1 |
 | UA.V.A.K1 | Tower operating status | explicit-treatment | operations-lab.html — Listen, interpret, maintain awareness; chart-training.html — Grand Canyon National Park (GCN) | 1 | 1 |
 | UA.V.A.K2 | CTAF monitoring | explicit-treatment | operations-lab.html — Listen, interpret, maintain awareness | 4 | 3 |
 | UA.V.A.K3 | Traffic self-announcements | explicit-treatment | operations-lab.html — Traffic call (simulated) | 0 | 0 |
@@ -173,10 +173,10 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | UA.V.C.K2c | Battery use | explicit-treatment | performance-lab.html — Battery and payload planning | 1 | 0 |
 | UA.V.C.K2d | Battery fire | explicit-treatment | operations-lab.html — Battery fire | 0 | 0 |
 | UA.V.C.K3 | Lost link and flyaway | explicit-treatment | operations-lab.html — Lost control link | 2 | 2 |
-| UA.V.C.K4 | GPS loss | partial-treatment | academy.js — chapter 10; operations-lab.html — GPS loss | 0 | 0 |
+| UA.V.C.K4 | GPS loss | explicit-treatment | academy.js — chapter 10; operations-lab.html — GPS loss | 0 | 0 |
 | UA.V.C.K5 | Frequency limitations | partial-treatment | operations-lab.html — Radio frequency limitations | 0 | 0 |
-| UA.V.C.K6 | Emergency procedures over people | partial-treatment | operations-lab.html — Unexpected people or vehicles; operations-lab.html — Emergencies over people | 0 | 0 |
-| UA.V.C.K7 | Night emergency procedures | partial-treatment | academy.js — chapter 14; academy.js — chapter 10; operations-lab.html — Night emergencies | 0 | 0 |
+| UA.V.C.K6 | Emergency procedures over people | explicit-treatment | operations-lab.html — Unexpected people or vehicles; operations-lab.html — Emergencies over people | 0 | 0 |
+| UA.V.C.K7 | Night emergency procedures | explicit-treatment | academy.js — chapter 14; academy.js — chapter 10; operations-lab.html — Night emergencies | 0 | 0 |
 | UA.V.D.K1 | Decision-making | explicit-treatment | operations-lab.html — Decision framework | 1 | 1 |
 | UA.V.D.K1a | Crew communication | explicit-treatment | academy.js — chapter 12 | 2 | 2 |
 | UA.V.D.K1b | Task management | explicit-treatment | operations-lab.html — Survey quality versus flight safety | 1 | 1 |
@@ -197,8 +197,8 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | UA.V.F.K2 | Preflight inspection | explicit-treatment | academy.js — chapter 13; operations-lab.html — Preflight defect investigation | 2 | 2 |
 | UA.V.F.K3 | Failure mitigation | explicit-treatment | operations-lab.html — Preflight defect investigation; academy.js — chapter 13 | 1 | 1 |
 | UA.V.F.K4 | Maintenance records | explicit-treatment | operations-lab.html — Preflight defect investigation; operations-lab.html — Maintenance records | 0 | 0 |
-| UA.V.F.K5 | Maintenance personnel | partial-treatment | operations-lab.html — Maintenance personnel and return to service | 0 | 0 |
-| UA.V.F.K6 | Night inspection | partial-treatment | academy.js — chapter 14; academy.js — chapter 13; operations-lab.html — Night inspection and lighting | 0 | 0 |
+| UA.V.F.K5 | Maintenance personnel | explicit-treatment | operations-lab.html — Maintenance personnel and return to service | 0 | 0 |
+| UA.V.F.K6 | Night inspection | explicit-treatment | academy.js — chapter 14; academy.js — chapter 13; operations-lab.html — Night inspection and lighting | 0 | 0 |
 | UA.V.F.K7 | Category 2 and 3 declaration | explicit-treatment | regulations-lab.html — Category declaration | 0 | 0 |
 
 Machine-readable inventory: acs-coverage-matrix.json. Supplemental waiver self-checks explicitly recorded; other unmapped exercises are not enumerated as candidate mappings. No runtime, bank, selector or progress changes. Follow-up requires a fresh source-verified lesson review, assessment breadth review, and qualified independent approval.
@@ -229,3 +229,6 @@ Ten Area I labels now have direct workshop instruction and applied scenarios. Si
 
 ## Airspace consolidation reconciliation
 Eight labels have direct instructional presence in the existing hazard checks and six new consolidation scenarios. Three Area II labels remain partial: other airspace types, the overarching flight-hazards element and laser hazard reporting. Do not infer comprehensive coverage from a lesson heading or source URL. Source scope, link validity and independent approval remain separate review gates. No question eligibility changes.
+
+## Operations and performance reconciliation
+Five operations labels and UA.IV.A.K2 now have direct teaching presence. Checked emergency deviation and Category 4 maintenance text against 2026 CFR §§107.21 and 107.140, and GPS interference context against FAA AIM 1-2. The fictional endurance example independently recalculates 22 − (18 + 5) = −1 minute and (32 − 22)/32 = 31.25%. Retain lithium battery hazards and RF limitations as partial pending broader scope and source review. No independent approval or scored eligibility changed.
