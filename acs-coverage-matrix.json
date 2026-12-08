@@ -398,7 +398,7 @@
     "code": "UA.I.B.K10",
     "topic": "Visual line of sight",
     "printedPage": 3,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "academy.js",
@@ -407,6 +407,10 @@
       {
         "file": "regulations-lab.html",
         "locator": "Waiver versus authorization"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Visual line of sight"
       }
     ],
     "mappedIds": [
@@ -418,7 +422,7 @@
     "provisionalIds": [
       "legacy:319"
     ],
-    "supplemental": null,
+    "supplemental": "Expanded direct instruction in the Regulations Academy during stabilization. Teaching-presence classification only; independent approval pending.",
     "independentApproval": "pending"
   },
   {
@@ -849,16 +853,20 @@
     "code": "UA.I.B.K26",
     "topic": "Property transport",
     "printedPage": 4,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "regulations-lab.html",
         "locator": "Waiver policy knowledge check"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Property transportation"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Expanded direct instruction in the Regulations Academy during stabilization. Teaching-presence classification only; independent approval pending.",
     "independentApproval": "pending"
   },
   {
@@ -931,11 +939,15 @@
     "code": "UA.I.C.K3",
     "topic": "Certificate eligibility",
     "printedPage": 5,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "academy.js",
         "locator": "chapter 01"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Certification and recency"
       },
       {
         "file": "regulations-lab.html",
@@ -948,7 +960,7 @@
     "provisionalIds": [
       "legacy:0"
     ],
-    "supplemental": null,
+    "supplemental": "Expanded direct instruction in the Regulations Academy during stabilization. Teaching-presence classification only; independent approval pending.",
     "independentApproval": "pending"
   },
   {
@@ -1095,11 +1107,15 @@
     "code": "UA.I.E.K3c",
     "topic": "Category 3",
     "printedPage": 7,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "academy.js",
         "locator": "chapter 15"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Operations over people"
       },
       {
         "file": "regulations-lab.html",
@@ -1113,18 +1129,22 @@
     "provisionalIds": [
       "draft:REG-OOP-002"
     ],
-    "supplemental": null,
+    "supplemental": "Expanded direct instruction in the Regulations Academy during stabilization. Teaching-presence classification only; independent approval pending.",
     "independentApproval": "pending"
   },
   {
     "code": "UA.I.E.K3d",
     "topic": "Category 4",
     "printedPage": 7,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "academy.js",
         "locator": "chapter 15"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Operations over people"
       }
     ],
     "mappedIds": [
@@ -1133,7 +1153,7 @@
     "provisionalIds": [
       "draft:REG-OOP-004"
     ],
-    "supplemental": null,
+    "supplemental": "Expanded direct instruction in the Regulations Academy during stabilization. Teaching-presence classification only; independent approval pending.",
     "independentApproval": "pending"
   },
   {
@@ -1473,11 +1493,15 @@
     "code": "UA.I.F.K6",
     "topic": "Broadcast message content",
     "printedPage": 8,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "academy.js",
         "locator": "chapter 16"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Remote ID"
       }
     ],
     "mappedIds": [
@@ -1489,7 +1513,7 @@
       "legacy:63",
       "draft:REG-RID-001"
     ],
-    "supplemental": null,
+    "supplemental": "Expanded direct instruction in the Regulations Academy during stabilization. Teaching-presence classification only; independent approval pending.",
     "independentApproval": "pending"
   },
   {
