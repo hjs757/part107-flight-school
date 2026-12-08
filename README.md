@@ -22,25 +22,30 @@ Rather than relying solely on memorization, the application combines aviation th
 
 ## What's new in v4.0
 
+**Release candidate:** this branch is under final validation. The public launch link may still serve v3.0 until the reviewed release is deployed.
+
 - Eight interactive academy pages, including regulations, chart interpretation, weather, aircraft performance, flight operations, calculations, and illustrated lessons.
 - Initial editorial audit of all 390 original questions, with 183 improved stems or explanations; all legacy IDs and correct-answer keys preserved.
 - 99 reconstructed source-linked draft questions with individual review records and scheduled recall practice.
 - 65-item timed standard practice exams, with 60 scored and five unscored items, answer revisiting, flagging and local recovery.
 - Experimental curated exam: 229 candidate entries grouped into 134 editorial concepts, with distinct concept groups per exam. Completed preview results do not change learning history.
-- Complete version 3 progress backups, a daily review target, and a consistent responsive academy theme.
+- Complete version 3 progress backups, a daily review target, and a consistent responsive academy theme with direct navigation between all eight academies.
+- Mission Control recommends the next study action based on existing local progress and review schedules.
+- Exam Center includes a timer warning, flagged-question markers, scored study-topic summaries and answer review filters.
+- Expanded emergency, physiology, maintenance and aviation hazard workshops; all 176 ACS knowledge-element labels have identified instructional material (122 explicit, 54 partial or pending review). Independent educational approval remains outstanding.
 
-See [release notes](docs/V4_RELEASE_NOTES.md) and the [ACS coverage audit](docs/ACS_RELEASE_COVERAGE.md) for limitations.
+See [release notes](docs/V4_RELEASE_NOTES.md) and the [ACS knowledge-element inventory](docs/ACS_KNOWLEDGE_COVERAGE_MATRIX.md) for limitations.
 
 ## Training system
 
 | Module | What it offers |
 | --- | --- |
-| Mission Control | Dashboard with question coverage, chapter completion, and training progress |
+| Mission Control | Dashboard with study recommendations, daily review targets, question coverage and chapter completion |
 | Ground School | 16 chapters with worked scenarios, illustrations, and official references |
 | Visual Lab | Airspace diagrams, chart interpretation, METAR and TAF decoding, altitude calculations, and weather exercises |
 | Practice | Randomized topic-based questions with immediate explanations |
 | Flashcards | Active recall with answers and explanations |
-| Exam Center | 65-item, 120-minute practice exam, navigation, flags, local recovery, experimental curated preview |
+| Exam Center | 65-item, 120-minute practice exam, navigation, flags, local recovery, scored subject summaries, answer filters and experimental curated preview |
 | Adaptive Review | Practice focused on questions not yet answered correctly |
 | Missed & Saved | Review incorrect answers and bookmarked questions |
 | Analytics | Subject-level performance and recent simulated exam results |
@@ -100,7 +105,7 @@ Open the [Flight School website](https://hjs757.github.io/part107-flight-school/
 
 The project includes a Progressive Web App (PWA) manifest and service worker. On supported browsers, use the install or Add to Home Screen option. On iPhone, open the site in Safari and use Share → Add to Home Screen.
 
-After successful initial caching, core training content can work offline. External FAA resources and charts still require internet access.
+After successful initial caching, core training content can work offline. Embedded training chart excerpts and weather graphics are cached; external FAA resources and full chart downloads still require internet access.
 
 ### Run locally
 
@@ -162,7 +167,7 @@ Progress is device- and browser-specific. Clearing site data can erase it. Versi
 
 ## Development direction
 
-Next priorities are independent educational review, comprehensive ACS knowledge-element coverage, more authentic chart exercises, precise ACS-area exam classification, accessibility and physical-device validation, and deeper professional surveying and photogrammetry training. The curated examination remains experimental.
+The v4.0 release candidate is feature-frozen. Verified browser QA checkpoint: [run 47966755416](https://github.com/hjs757/part107-flight-school/actions/runs/47966755416), 200 passed, four skipped, zero failures. Final keyboard and screenshot checks, physical-device testing, independent educational review and branch protection verification remain outstanding. More extensive curriculum and surveying enhancements are deferred; the curated examination remains experimental.
 
 Feedback and correction reports are welcome through [GitHub Issues](https://github.com/hjs757/part107-flight-school/issues). When reporting a training-content issue, include the question or lesson and an authoritative reference where possible.
 
