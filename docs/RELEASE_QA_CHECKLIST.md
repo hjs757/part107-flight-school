@@ -31,3 +31,6 @@ All four are intentional WebKit exclusions in automated suite, not observed test
 - [ ] Explicit release decision before merging development into main
 
 Main must remain unchanged until release decision. No claim of FAA approval or official examination equivalence.
+
+## Release integrity automated checks
+Added tests/release-integrity.spec.cjs: unique cache entries and file existence, all nine entry pages, manifest icon files, local HTML references and runtime same-origin HTTP failures and uncaught errors across academy navigation. These checks are pending CI; they do not verify remote URLs or physical PWA behavior.
