@@ -12,7 +12,7 @@ All eight academies now use shared responsive navigation and design refinements.
 Directly inspected PSI bulletin effective Sep 29 2025 p.4: 60 scored + 5 unscored, 120 minutes, 70% threshold, ACS-area weights 48/20/5/2/25. FAA November special advisory p.6 confirms additional embedded UAG images from Oct 26, 2026; supplement removal date unset. FAA ACS 10B current listing checked. 95 assigned codes exist, 55 distinct literal mappings; 16 of 17 tasks have reconstructed questions and waiver has supplemental lesson exercises. 21 draft study-topic assignments differ from corresponding editorial ACS areas. Both exam modes therefore use approximate study-topic quotas only; not validated official ACS-area weighting. See ACS_RELEASE_COVERAGE.md. No assertion of complete coverage, official exam questions or FAA approval.
 
 ## Validation
-Verified checkpoint: [run 47969443533](https://github.com/hjs757/part107-flight-school/actions/runs/47969443533), 206 passed, four skipped, zero failures (3.3 minutes). Review 21 covers mobile navigation and workshop updates; subsequent regulatory refinements, coverage reconciliation and Review 22 require fresh CI. No physical iOS/Android or full manual accessibility validation yet. Chart training includes original dated FAA chart excerpts and schematics; weather training includes original NOAA educational and historical graphics. All are training references, not current navigation or operational weather products. Independent educational approval outstanding. Recovery is browser-local and best effort; simultaneous tab writes are not atomic. No active exam backups.
+Verified checkpoint: [run 47970627620](https://github.com/hjs757/part107-flight-school/actions/runs/47970627620), 209 passed, four skipped, zero failures (2.9 minutes). Review 23 had 209 passed, three failures and four skipped: the emergency workshop test expected one source link but received two. Corrected in d6d98b06; Review 24 with correction awaits workflow 47971911404. No physical iOS/Android or full manual accessibility validation yet. Chart training includes original dated FAA chart excerpts and schematics; weather training includes original NOAA educational and historical graphics. All are training references, not current navigation or operational weather products. Independent educational approval outstanding. Recovery is browser-local and best effort; simultaneous tab writes are not atomic. No active exam backups.
 
 ## Deployment checklist
 1. Confirm final release candidate CI is green; inspect any failures and fix before merge. Verify main branch protection and require the successful browser-tests check only after confirming it runs on pull requests. Branch protection remains unverified.
@@ -39,3 +39,56 @@ Independent study resource, not operational flight authorization, certification,
 Six expanded regulatory teaching labels were promoted from partial to explicit instructional presence, leaving 48 partial labels. Independent approval and candidate dispositions are unchanged. The reviewed legacy question excerpts for Remote ID location and Category 3 assembly restrictions are consistent with the revised academy explanations; this was a targeted spot-check, not a full bank audit. Final source URL checks and remaining partial-label semantic review are open. No scoring eligibility changes. Review 22 cache and synchronized coverage assertions committed.
 
 Second reconciliation: ten workshop labels promoted following direct ACS comparison; current totals 138 explicit and 38 partial. Prior six-label reconciliation totals are historical. No runtime or scoring changes in this pass; new documentation and coverage assertions require fresh CI.
+
+## Current release hold — Review 24
+- Latest green checkpoint: 47970627620 (209 passed, four skipped). Review 23 failed the same source-count assertion in three browser projects; correction explicitly requires FAA and FCC links on the relevant lesson while preserving all functionality assertions. Do not release until the corrected head passes.
+- Performance Academy now includes fictional tabular endurance data, a reserve calculation and percentage change. Its ACS classification remains partial pending review. No new scored items.
+- Complete review of the exact remaining labels below; explicit teaching presence does not imply independent approval. For each label verify the ACS requirement, instruction locator, source scope, any exceptions and conflicts with existing questions. Record unresolved findings rather than promoting by default.
+
+### Area I (16)
+- [ ] UA.I.A.K1 — Part 107 scope
+- [ ] UA.I.A.K2 — Definitions
+- [ ] UA.I.B.K3 — Medical limitations
+- [ ] UA.I.B.K6 — Hazardous operation
+- [ ] UA.I.B.K6a — Recklessness
+- [ ] UA.I.B.K9 — Daylight
+- [ ] UA.I.B.K23 — Automation
+- [ ] UA.I.E.K1 — Duties over people
+- [ ] UA.I.E.K2 — People and night
+- [ ] UA.I.E.K4 — Site selection
+- [ ] UA.I.E.K7 — Aircraft changes
+- [ ] UA.I.E.K8 — Restricted-access site
+- [ ] UA.I.E.K9 — Category operating instructions
+- [ ] UA.I.E.K10 — Components and declarations
+- [ ] UA.I.E.K14 — Eligible aircraft maintenance
+- [ ] UA.I.E.K16 — Impact energy
+
+### Area II (11)
+- [ ] UA.II.A.K3 — Other airspace types
+- [ ] UA.II.A.K4 — ATC and national airspace
+- [ ] UA.II.B.K4 — Flight hazards
+- [ ] UA.II.B.K4a — Accident causes
+- [ ] UA.II.B.K4c — Airborne aircraft emergency inspection
+- [ ] UA.II.B.K4e — Laser hazard reporting
+- [ ] UA.II.B.K4g — Wires
+- [ ] UA.II.B.K5 — NOTAM retrieval
+- [ ] UA.II.B.K6 — Night operator equipment
+- [ ] UA.II.B.K7 — Structure lighting
+- [ ] UA.II.B.K9 — Crewed aircraft lights
+
+### Area IV (1)
+- [ ] UA.IV.A.K2 — Performance data calculations
+
+### Area V (10)
+- [ ] UA.V.C.K2 — Lithium battery hazards
+- [ ] UA.V.C.K2b — Battery charging
+- [ ] UA.V.C.K2d — Battery fire
+- [ ] UA.V.C.K4 — GPS loss
+- [ ] UA.V.C.K5 — Frequency limitations
+- [ ] UA.V.C.K6 — Emergency procedures over people
+- [ ] UA.V.C.K7 — Night emergency procedures
+- [ ] UA.V.F.K4 — Maintenance records
+- [ ] UA.V.F.K5 — Maintenance personnel
+- [ ] UA.V.F.K6 — Night inspection
+
+Release gate: inspect latest rendered screenshots, verify all skipped tests, test physical-device installation/offline recovery, verify branch protection and capture production rollback SHA. Independent educational review remains open. No production merge authorized.
