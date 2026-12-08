@@ -6,7 +6,7 @@ Prepared December 7, 2026. Release candidate branch: development/v4.0. Productio
 Eight academy workshops; 16 ground-school chapters; 390 legacy questions initially audited, 183 revised; 99 source-linked reconstructed draft questions; intelligent study, daily goal and v3 backup; 65-item timed standard simulator with flags and revisiting; local interrupted-exam recovery; experimental curated exam using 229 entries and 134 editorial groups. Existing legacy IDs and history formats preserved; no forced migration. Curated completed scores do not enter history. Source practice and curated questions remain drafts.
 
 ## Stabilization additions
-All eight academies now use shared responsive navigation and design refinements. Mission Control includes progress-based next-step recommendations and daily review targets. Advanced operations and aviation hazard workshops include 23 additional unscored draft checks beyond the airport/radio expansion. The ACS teaching inventory identifies material for all 176 labels: 141 explicit, 35 partial or pending review, zero unlocated. This is not comprehensive mastery or independent approval. Exam Center adds timer styling, flagged-question markers, selection cards, scored study-topic breakdowns and answer review filters; these exam interface changes passed the Review 18 browser QA checkpoint.
+All eight academies now use shared responsive navigation and design refinements. Mission Control includes progress-based next-step recommendations and daily review targets. Advanced operations and aviation hazard workshops include 23 additional unscored draft checks beyond the airport/radio expansion. The ACS teaching inventory identifies material for all 176 labels: 151 explicit, 25 partial or pending review, zero unlocated. This is not comprehensive mastery or independent approval. Exam Center adds timer styling, flagged-question markers, selection cards, scored study-topic breakdowns and answer review filters; these exam interface changes passed the Review 18 browser QA checkpoint.
 
 ## Current test specifications
 Directly inspected PSI bulletin effective Sep 29 2025 p.4: 60 scored + 5 unscored, 120 minutes, 70% threshold, ACS-area weights 48/20/5/2/25. FAA November special advisory p.6 confirms additional embedded UAG images from Oct 26, 2026; supplement removal date unset. FAA ACS 10B current listing checked. 95 assigned codes exist, 55 distinct literal mappings; 16 of 17 tasks have reconstructed questions and waiver has supplemental lesson exercises. 21 draft study-topic assignments differ from corresponding editorial ACS areas. Both exam modes therefore use approximate study-topic quotas only; not validated official ACS-area weighting. See ACS_RELEASE_COVERAGE.md. No assertion of complete coverage, official exam questions or FAA approval.
@@ -45,23 +45,23 @@ Second reconciliation: ten workshop labels promoted following direct ACS compari
 - Performance Academy now includes fictional tabular endurance data, a reserve calculation and percentage change. Its ACS classification remains partial pending review. No new scored items.
 - Complete review of the exact remaining labels below; explicit teaching presence does not imply independent approval. For each label verify the ACS requirement, instruction locator, source scope, any exceptions and conflicts with existing questions. Record unresolved findings rather than promoting by default.
 
-### Area I (16)
+### Area I (6 remaining)
 - [ ] UA.I.A.K1 — Part 107 scope
 - [ ] UA.I.A.K2 — Definitions
-- [ ] UA.I.B.K3 — Medical limitations
-- [ ] UA.I.B.K6 — Hazardous operation
-- [ ] UA.I.B.K6a — Recklessness
+- [x] UA.I.B.K3 — Medical limitations
+- [x] UA.I.B.K6 — Hazardous operation
+- [x] UA.I.B.K6a — Recklessness
 - [ ] UA.I.B.K9 — Daylight
-- [ ] UA.I.B.K23 — Automation
+- [x] UA.I.B.K23 — Automation
 - [ ] UA.I.E.K1 — Duties over people
-- [ ] UA.I.E.K2 — People and night
-- [ ] UA.I.E.K4 — Site selection
-- [ ] UA.I.E.K7 — Aircraft changes
-- [ ] UA.I.E.K8 — Restricted-access site
-- [ ] UA.I.E.K9 — Category operating instructions
+- [x] UA.I.E.K2 — People and night
+- [x] UA.I.E.K4 — Site selection
+- [x] UA.I.E.K7 — Aircraft changes
+- [x] UA.I.E.K8 — Restricted-access site
+- [x] UA.I.E.K9 — Category operating instructions
 - [ ] UA.I.E.K10 — Components and declarations
 - [ ] UA.I.E.K14 — Eligible aircraft maintenance
-- [ ] UA.I.E.K16 — Impact energy
+- [x] UA.I.E.K16 — Impact energy
 
 ### Area II (11)
 - [ ] UA.II.A.K3 — Other airspace types
@@ -94,3 +94,5 @@ Second reconciliation: ten workshop labels promoted following direct ACS compari
 Release gate: inspect latest rendered screenshots, verify all skipped tests, test physical-device installation/offline recovery, verify branch protection and capture production rollback SHA. Independent educational review remains open. No production merge authorized.
 
 Maintenance and battery safety review: three additional labels promoted; current coverage 141 explicit, 35 partial, no independent approvals. Review 24 runtime unchanged by this documentation/test update; latest head CI still required.
+
+Review 25: seven regulatory workshop lessons added, ten labels reconciled as direct instructional presence. Current totals 151 explicit, 25 partial; no independent approvals. Six Area I labels retained for additional statutory scope and exception review. Latest Review 25 CI pending. Review 24 workflow 47972379822 passed. Earlier coverage counts are historical.
