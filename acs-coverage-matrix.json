@@ -1999,18 +1999,22 @@
     "code": "UA.III.A.K1",
     "topic": "Online briefing resources",
     "printedPage": 11,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "weather-lab.html",
         "locator": "Forecasts and hazards"
+      },
+      {
+        "file": "weather-lab.html",
+        "locator": "A complete weather briefing"
       }
     ],
     "mappedIds": [
       "legacy:374"
     ],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Advanced weather self-check (unscored)",
     "independentApproval": "pending"
   },
   {
@@ -2080,27 +2084,36 @@
     "code": "UA.III.A.K4",
     "topic": "Weather maps",
     "printedPage": 11,
-    "status": "not-located",
-    "evidence": [],
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "weather-lab.html",
+        "locator": "Weather chart interpretation"
+      }
+    ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Advanced weather self-check (unscored)",
     "independentApproval": "pending"
   },
   {
     "code": "UA.III.A.K5",
     "topic": "ASOS and AWOS",
     "printedPage": 11,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "chart-training.html",
         "locator": "Millville: weather and airspace"
+      },
+      {
+        "file": "weather-lab.html",
+        "locator": "ASOS and AWOS"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Advanced weather self-check (unscored)",
     "independentApproval": "pending"
   },
   {
@@ -2176,7 +2189,7 @@
     "code": "UA.III.B.K1c",
     "topic": "Stability and atmospheric conditions",
     "printedPage": 12,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "academy.js",
@@ -2185,6 +2198,10 @@
       {
         "file": "weather-lab.html",
         "locator": "Temperature and dew point"
+      },
+      {
+        "file": "weather-lab.html",
+        "locator": "Stability, pressure and temperature"
       }
     ],
     "mappedIds": [
@@ -2193,23 +2210,27 @@
     "provisionalIds": [
       "legacy:48"
     ],
-    "supplemental": null,
+    "supplemental": "Advanced weather self-check (unscored)",
     "independentApproval": "pending"
   },
   {
     "code": "UA.III.B.K1d",
     "topic": "Fronts and air masses",
     "printedPage": 12,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "academy.js",
         "locator": "chapter 06"
+      },
+      {
+        "file": "weather-lab.html",
+        "locator": "Air masses and frontal boundaries"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Advanced weather self-check (unscored)",
     "independentApproval": "pending"
   },
   {
@@ -2238,38 +2259,52 @@
     "code": "UA.III.B.K1f",
     "topic": "Tornadoes",
     "printedPage": 12,
-    "status": "not-located",
-    "evidence": [],
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "weather-lab.html",
+        "locator": "Tornado watches and warnings"
+      }
+    ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Advanced weather self-check (unscored)",
     "independentApproval": "pending"
   },
   {
     "code": "UA.III.B.K1g",
     "topic": "Icing",
     "printedPage": 12,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "weather-lab.html",
         "locator": "Forecasts and hazards"
+      },
+      {
+        "file": "weather-lab.html",
+        "locator": "Icing and freezing precipitation"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Advanced weather self-check (unscored)",
     "independentApproval": "pending"
   },
   {
     "code": "UA.III.B.K1h",
     "topic": "Hail",
     "printedPage": 12,
-    "status": "not-located",
-    "evidence": [],
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "weather-lab.html",
+        "locator": "Hail and thunderstorm damage"
+      }
+    ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Advanced weather self-check (unscored)",
     "independentApproval": "pending"
   },
   {
@@ -2322,16 +2357,20 @@
     "code": "UA.III.B.K1k",
     "topic": "Lightning",
     "printedPage": 12,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "lessons.js",
         "locator": "chapter 06"
+      },
+      {
+        "file": "weather-lab.html",
+        "locator": "Lightning and crew safety"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Advanced weather self-check (unscored)",
     "independentApproval": "pending"
   },
   {

@@ -8,10 +8,10 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 |---|---:|---:|---:|---:|---:|---:|
 | I | 77 | 55 | 22 | 0 | 36 | 28 |
 | II | 26 | 12 | 8 | 6 | 8 | 6 |
-| III | 17 | 8 | 6 | 3 | 8 | 7 |
+| III | 17 | 17 | 0 | 0 | 8 | 7 |
 | IV | 4 | 3 | 1 | 0 | 4 | 3 |
 | V | 52 | 23 | 16 | 13 | 20 | 19 |
-| Total | 176 | 101 | 53 | 22 | 76 | 63 |
+| Total | 176 | 110 | 47 | 19 | 76 | 63 |
 
 ## Prioritized remediation
 
@@ -127,23 +127,23 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | UA.II.B.K8 | Unlit ground hazards | explicit-treatment | academy.js — chapter 14 | 0 | 0 |
 | UA.II.B.K9 | Crewed aircraft lights | not-located | Not located | 0 | 0 |
 | UA.II.B.K10 | Drone lighting | explicit-treatment | regulations-lab.html — Night operations; regulations-lab.html — Civil twilight | 0 | 0 |
-| UA.III.A.K1 | Online briefing resources | partial-treatment | weather-lab.html — Forecasts and hazards | 1 | 0 |
+| UA.III.A.K1 | Online briefing resources | explicit-treatment | weather-lab.html — Forecasts and hazards; weather-lab.html — A complete weather briefing | 1 | 0 |
 | UA.III.A.K2 | METAR | explicit-treatment | weather-lab.html — Decode a METAR | 14 | 6 |
 | UA.III.A.K3 | TAF | explicit-treatment | weather-lab.html — Forecast interpretation workshop | 5 | 2 |
-| UA.III.A.K4 | Weather maps | not-located | Not located | 0 | 0 |
-| UA.III.A.K5 | ASOS and AWOS | partial-treatment | chart-training.html — Millville: weather and airspace | 0 | 0 |
+| UA.III.A.K4 | Weather maps | explicit-treatment | weather-lab.html — Weather chart interpretation | 0 | 0 |
+| UA.III.A.K5 | ASOS and AWOS | explicit-treatment | chart-training.html — Millville: weather and airspace; weather-lab.html — ASOS and AWOS | 0 | 0 |
 | UA.III.B.K1 | Weather effects | explicit-treatment | weather-lab.html — Weather hazards and mission decisions | 0 | 0 |
 | UA.III.B.K1a | Density altitude | explicit-treatment | weather-lab.html — Density altitude; performance-lab.html — Density altitude | 6 | 1 |
 | UA.III.B.K1b | Wind and currents | explicit-treatment | performance-lab.html — Wind and return time | 3 | 3 |
-| UA.III.B.K1c | Stability and atmospheric conditions | partial-treatment | academy.js — chapter 06; weather-lab.html — Temperature and dew point | 1 | 1 |
-| UA.III.B.K1d | Fronts and air masses | partial-treatment | academy.js — chapter 06 | 0 | 0 |
+| UA.III.B.K1c | Stability and atmospheric conditions | explicit-treatment | academy.js — chapter 06; weather-lab.html — Temperature and dew point; weather-lab.html — Stability, pressure and temperature | 1 | 1 |
+| UA.III.B.K1d | Fronts and air masses | explicit-treatment | academy.js — chapter 06; weather-lab.html — Air masses and frontal boundaries | 0 | 0 |
 | UA.III.B.K1e | Convective storms and microbursts | explicit-treatment | weather-lab.html — Weather hazards and mission decisions | 2 | 2 |
-| UA.III.B.K1f | Tornadoes | not-located | Not located | 0 | 0 |
-| UA.III.B.K1g | Icing | partial-treatment | weather-lab.html — Forecasts and hazards | 0 | 0 |
-| UA.III.B.K1h | Hail | not-located | Not located | 0 | 0 |
+| UA.III.B.K1f | Tornadoes | explicit-treatment | weather-lab.html — Tornado watches and warnings | 0 | 0 |
+| UA.III.B.K1g | Icing | explicit-treatment | weather-lab.html — Forecasts and hazards; weather-lab.html — Icing and freezing precipitation | 0 | 0 |
+| UA.III.B.K1h | Hail | explicit-treatment | weather-lab.html — Hail and thunderstorm damage | 0 | 0 |
 | UA.III.B.K1i | Fog | explicit-treatment | lessons.js — chapter 06; weather-lab.html — Coastal fog | 2 | 2 |
 | UA.III.B.K1j | Ceiling and visibility | explicit-treatment | weather-lab.html — Explore cloud clearance; illustrated-lessons.html — Reported cloud ceilings | 0 | 0 |
-| UA.III.B.K1k | Lightning | partial-treatment | lessons.js — chapter 06 | 0 | 0 |
+| UA.III.B.K1k | Lightning | explicit-treatment | lessons.js — chapter 06; weather-lab.html — Lightning and crew safety | 0 | 0 |
 | UA.IV.A.K1 | Loading and performance | explicit-treatment | performance-lab.html — Weight and balance | 3 | 1 |
 | UA.IV.A.K1a | Loading changes | explicit-treatment | performance-lab.html — Survey payloads | 1 | 0 |
 | UA.IV.A.K1b | CG and stability | explicit-treatment | performance-lab.html — Weight and balance | 3 | 2 |
@@ -205,3 +205,6 @@ Machine-readable inventory: acs-coverage-matrix.json. Supplemental waiver self-c
 
 ## Advanced regulations update — December 7, 2026
 Fifteen supplemental source-linked lessons and checks cover all sixteen previously unlocated Area I codes. These are editorial teaching-presence upgrades, not mastery, exam-bank mapping or independent approval. See ADVANCED_REGULATIONS_REVIEW.md. Twenty-two partially treated Area I labels remain. Current regulation text rather than the historical §107.5 citation is used for falsification.
+
+## Advanced weather update — December 7, 2026
+Nine source-linked lessons and self-checks address all six partial and three unlocated Area III labels in the teaching-presence inventory. Weather now has 17 explicit-treatment labels, no partial or unlocated labels. The historical chart investigation links to the official WPC archive; actual chart-specific keyed assessment and offline historical figure are deferred until the figure is acquired and visually reviewed. Independent approval and exact question mappings unchanged.
