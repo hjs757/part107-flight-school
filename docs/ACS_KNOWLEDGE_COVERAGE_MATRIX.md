@@ -10,8 +10,8 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | II | 26 | 15 | 11 | 0 | 8 | 6 |
 | III | 17 | 17 | 0 | 0 | 8 | 7 |
 | IV | 4 | 3 | 1 | 0 | 4 | 3 |
-| V | 52 | 42 | 10 | 0 | 20 | 19 |
-| Total | 176 | 138 | 38 | 0 | 76 | 63 |
+| V | 52 | 45 | 7 | 0 | 20 | 19 |
+| Total | 176 | 141 | 35 | 0 | 76 | 63 |
 
 ## Prioritized remediation
 
@@ -169,9 +169,9 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | UA.V.C.K1 | Emergency planning | explicit-treatment | operations-lab.html — Emergency response principles; academy.js — chapter 10 | 4 | 4 |
 | UA.V.C.K2 | Lithium battery hazards | partial-treatment | performance-lab.html — Battery and payload planning; academy.js — chapter 13; operations-lab.html — Lithium battery hazards | 0 | 0 |
 | UA.V.C.K2a | Battery transport | explicit-treatment | operations-lab.html — Battery transportation | 0 | 0 |
-| UA.V.C.K2b | Battery charging | partial-treatment | performance-lab.html — Cold batteries; operations-lab.html — Battery charging | 0 | 0 |
+| UA.V.C.K2b | Battery charging | explicit-treatment | performance-lab.html — Cold batteries; operations-lab.html — Battery charging | 0 | 0 |
 | UA.V.C.K2c | Battery use | explicit-treatment | performance-lab.html — Battery and payload planning | 1 | 0 |
-| UA.V.C.K2d | Battery fire | partial-treatment | operations-lab.html — Battery fire | 0 | 0 |
+| UA.V.C.K2d | Battery fire | explicit-treatment | operations-lab.html — Battery fire | 0 | 0 |
 | UA.V.C.K3 | Lost link and flyaway | explicit-treatment | operations-lab.html — Lost control link | 2 | 2 |
 | UA.V.C.K4 | GPS loss | partial-treatment | academy.js — chapter 10; operations-lab.html — GPS loss | 0 | 0 |
 | UA.V.C.K5 | Frequency limitations | partial-treatment | operations-lab.html — Radio frequency limitations | 0 | 0 |
@@ -196,7 +196,7 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | UA.V.F.K1 | Maintenance | explicit-treatment | academy.js — chapter 13; operations-lab.html — Preflight defect investigation | 1 | 1 |
 | UA.V.F.K2 | Preflight inspection | explicit-treatment | academy.js — chapter 13; operations-lab.html — Preflight defect investigation | 2 | 2 |
 | UA.V.F.K3 | Failure mitigation | explicit-treatment | operations-lab.html — Preflight defect investigation; academy.js — chapter 13 | 1 | 1 |
-| UA.V.F.K4 | Maintenance records | partial-treatment | operations-lab.html — Preflight defect investigation; operations-lab.html — Maintenance records | 0 | 0 |
+| UA.V.F.K4 | Maintenance records | explicit-treatment | operations-lab.html — Preflight defect investigation; operations-lab.html — Maintenance records | 0 | 0 |
 | UA.V.F.K5 | Maintenance personnel | partial-treatment | operations-lab.html — Maintenance personnel and return to service | 0 | 0 |
 | UA.V.F.K6 | Night inspection | partial-treatment | academy.js — chapter 14; academy.js — chapter 13; operations-lab.html — Night inspection and lighting | 0 | 0 |
 | UA.V.F.K7 | Category 2 and 3 declaration | explicit-treatment | regulations-lab.html — Category declaration | 0 | 0 |
@@ -220,3 +220,6 @@ Six regulatory labels now have expanded direct instruction and are classified ex
 
 ## Workshop reconciliation — second pass
 Compared printed ACS pages 10, 16, 18 and 19 with existing workshop instruction. Ten labels promoted for direct teaching presence (balloons, precipitation static, plumes, battery transport, six physiology topics). Sources: https://www.faa.gov/air_traffic/publications/aim_html/chap7_section_6.html ; https://www.faa.gov/air_traffic/publications/aim_html/chap8_section_1.html ; https://www.faa.gov/hazmat/packsafe/lithium-batteries ; https://www.osha.gov/heat-exposure/heat-illness . Other workshop labels retained as partial pending deeper review, particularly RF spectrum limitations and emergency procedures. No scored approvals changed.
+
+## Maintenance and battery review
+Promoted UA.V.F.K4, UA.V.C.K2b and UA.V.C.K2d after comparing ACS printed pages 19 and 16 with existing workshop lessons. Reviewed AC 107-2A §7.3.5 (printed page 7-4), https://www.faa.gov/documentLibrary/media/Advisory_Circular/Editorial_Update_AC_107-2A.pdf#page=44 and https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/batteries/ . Other maintenance and emergency elements remain partial. No scored-question approvals changed.
