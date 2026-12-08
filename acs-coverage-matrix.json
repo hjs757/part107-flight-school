@@ -213,18 +213,22 @@
     "code": "UA.I.B.K3",
     "topic": "Medical limitations",
     "printedPage": 3,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "operations-lab.html",
         "locator": "Personal fitness and hazardous attitudes"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Medical fitness and hazardous operations"
       }
     ],
     "mappedIds": [
       "draft:OPS-FIT-001"
     ],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Direct instruction in regulatory consolidation workshop and applied scenario. Editorial teaching-presence assessment, not independent approval or scored-question eligibility.",
     "independentApproval": "pending"
   },
   {
@@ -296,32 +300,40 @@
     "code": "UA.I.B.K6",
     "topic": "Hazardous operation",
     "printedPage": 3,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "operations-lab.html",
         "locator": "Field mission risk decisions"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Medical fitness and hazardous operations"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Direct instruction in regulatory consolidation workshop and applied scenario. Editorial teaching-presence assessment, not independent approval or scored-question eligibility.",
     "independentApproval": "pending"
   },
   {
     "code": "UA.I.B.K6a",
     "topic": "Recklessness",
     "printedPage": 3,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "operations-lab.html",
         "locator": "Field mission risk decisions"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Medical fitness and hazardous operations"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Direct instruction in regulatory consolidation workshop and applied scenario. Editorial teaching-presence assessment, not independent approval or scored-question eligibility.",
     "independentApproval": "pending"
   },
   {
@@ -792,16 +804,20 @@
     "code": "UA.I.B.K23",
     "topic": "Automation",
     "printedPage": 3,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "academy.js",
         "locator": "chapter 10"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Daylight and automation"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Direct instruction in regulatory consolidation workshop and applied scenario. Editorial teaching-presence assessment, not independent approval or scored-question eligibility.",
     "independentApproval": "pending"
   },
   {
@@ -1026,7 +1042,7 @@
     "code": "UA.I.E.K2",
     "topic": "People and night",
     "printedPage": 7,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "academy.js",
@@ -1035,11 +1051,15 @@
       {
         "file": "academy.js",
         "locator": "chapter 15"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Site selection and overflight duties"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Direct instruction in regulatory consolidation workshop and applied scenario. Editorial teaching-presence assessment, not independent approval or scored-question eligibility.",
     "independentApproval": "pending"
   },
   {
@@ -1160,16 +1180,20 @@
     "code": "UA.I.E.K4",
     "topic": "Site selection",
     "printedPage": 7,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "operations-lab.html",
         "locator": "Unexpected people or vehicles"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Site selection and overflight duties"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Direct instruction in regulatory consolidation workshop and applied scenario. Editorial teaching-presence assessment, not independent approval or scored-question eligibility.",
     "independentApproval": "pending"
   },
   {
@@ -1212,23 +1236,27 @@
     "code": "UA.I.E.K7",
     "topic": "Aircraft changes",
     "printedPage": 7,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "regulations-lab.html",
         "locator": "Multiple category aircraft"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Aircraft changes and operating instructions"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Direct instruction in regulatory consolidation workshop and applied scenario. Editorial teaching-presence assessment, not independent approval or scored-question eligibility.",
     "independentApproval": "pending"
   },
   {
     "code": "UA.I.E.K8",
     "topic": "Restricted-access site",
     "printedPage": 7,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "academy.js",
@@ -1237,27 +1265,35 @@
       {
         "file": "regulations-lab.html",
         "locator": "Moving vehicles"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Site selection and overflight duties"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Direct instruction in regulatory consolidation workshop and applied scenario. Editorial teaching-presence assessment, not independent approval or scored-question eligibility.",
     "independentApproval": "pending"
   },
   {
     "code": "UA.I.E.K9",
     "topic": "Category operating instructions",
     "printedPage": 7,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "regulations-lab.html",
         "locator": "Multiple category aircraft"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Aircraft changes and operating instructions"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Direct instruction in regulatory consolidation workshop and applied scenario. Editorial teaching-presence assessment, not independent approval or scored-question eligibility.",
     "independentApproval": "pending"
   },
   {
@@ -1364,16 +1400,20 @@
     "code": "UA.I.E.K16",
     "topic": "Impact energy",
     "printedPage": 7,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "regulations-lab.html",
         "locator": "Category 2 eligibility"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Impact injury benchmarks"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Direct instruction in regulatory consolidation workshop and applied scenario. Editorial teaching-presence assessment, not independent approval or scored-question eligibility.",
     "independentApproval": "pending"
   },
   {
