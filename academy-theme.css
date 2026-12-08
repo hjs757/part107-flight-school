@@ -47,3 +47,15 @@ body.academy-page{margin:0 auto;max-width:none;padding:0;background:radial-gradi
 .academy-page :is(section,article)[id]{scroll-margin-top:16px}
 .academy-page [hidden]{display:none!important}
 @media(max-width:540px){.academy-page h3{font-size:18px}.academy-page :is(button,select,textarea){overflow-wrap:anywhere}}
+
+/* Shared academy switcher */
+.academy-page .academy-switcher{margin:0 0 20px}
+.academy-page .academy-switcher details{padding:0;margin:0;background:#12243a;overflow:hidden}
+.academy-page .academy-switcher summary{padding:12px 16px;min-height:44px;line-height:1.5}
+.academy-page .academy-current{float:right;color:var(--muted);font-size:.875rem;font-weight:500}
+.academy-page .academy-switcher ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;list-style:none;margin:0;padding:8px 12px 12px}
+.academy-page .academy-switcher a{display:flex;align-items:center;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;text-decoration:none;overflow-wrap:anywhere}
+.academy-page .academy-switcher a[aria-current="page"]{border-color:var(--accent);background:#254b60;font-weight:700}
+.academy-page .academy-switcher a:hover{background:#234b62}
+.academy-page .academy-switcher a:focus-visible,.academy-page .academy-switcher summary:focus-visible{outline-offset:-4px}
+@media(max-width:400px){.academy-page .academy-switcher ul{grid-template-columns:minmax(0,1fr)}}
