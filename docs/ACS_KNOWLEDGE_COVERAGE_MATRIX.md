@@ -6,12 +6,12 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 
 | Area | Labels | Explicit | Partial | Not located | Exact mapped | Provisional mapped |
 |---|---:|---:|---:|---:|---:|---:|
-| I | 77 | 55 | 22 | 0 | 36 | 28 |
+| I | 77 | 61 | 16 | 0 | 36 | 28 |
 | II | 26 | 12 | 14 | 0 | 8 | 6 |
 | III | 17 | 17 | 0 | 0 | 8 | 7 |
 | IV | 4 | 3 | 1 | 0 | 4 | 3 |
 | V | 52 | 35 | 17 | 0 | 20 | 19 |
-| Total | 176 | 122 | 54 | 0 | 76 | 63 |
+| Total | 176 | 128 | 48 | 0 | 76 | 63 |
 
 ## Prioritized remediation
 
@@ -44,7 +44,7 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | UA.I.B.K7 | Moving launch platform | explicit-treatment | regulations-lab.html — Moving launch platforms | 1 | 1 |
 | UA.I.B.K8 | Alcohol and drugs | explicit-treatment | regulations-lab.html — Alcohol and crew fitness | 0 | 0 |
 | UA.I.B.K9 | Daylight | partial-treatment | academy.js — chapter 14 | 0 | 0 |
-| UA.I.B.K10 | Visual line of sight | partial-treatment | academy.js — chapter 14; regulations-lab.html — Waiver versus authorization | 4 | 1 |
+| UA.I.B.K10 | Visual line of sight | explicit-treatment | academy.js — chapter 14; regulations-lab.html — Waiver versus authorization; regulations-lab.html — Visual line of sight | 4 | 1 |
 | UA.I.B.K11 | Visual observer | explicit-treatment | academy.js — chapter 12 | 4 | 2 |
 | UA.I.B.K12 | Simultaneous aircraft | explicit-treatment | regulations-lab.html — Concurrent aircraft | 2 | 1 |
 | UA.I.B.K13 | Hazardous materials | explicit-treatment | regulations-lab.html — Waiver versus authorization | 2 | 0 |
@@ -65,12 +65,12 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | UA.I.B.K23 | Automation | partial-treatment | academy.js — chapter 10 | 0 | 0 |
 | UA.I.B.K24 | Civil twilight | explicit-treatment | regulations-lab.html — Civil twilight | 0 | 0 |
 | UA.I.B.K25 | Night | explicit-treatment | academy.js — chapter 14; regulations-lab.html — Night operations | 4 | 3 |
-| UA.I.B.K26 | Property transport | partial-treatment | regulations-lab.html — Waiver policy knowledge check | 0 | 0 |
+| UA.I.B.K26 | Property transport | explicit-treatment | regulations-lab.html — Waiver policy knowledge check; regulations-lab.html — Property transportation | 0 | 0 |
 | UA.I.B.K27 | Transponder | explicit-treatment | regulations-lab.html — Transponder equipment | 0 | 0 |
 | UA.I.B.K28 | ADS-B Out | explicit-treatment | regulations-lab.html — ADS-B Out versus Remote ID | 1 | 0 |
 | UA.I.C.K1 | Alcohol or drug offenses | explicit-treatment | regulations-lab.html — Alcohol and drug offenses | 0 | 0 |
 | UA.I.C.K2 | Test refusal and results | explicit-treatment | regulations-lab.html — Refusing required alcohol tests | 0 | 0 |
-| UA.I.C.K3 | Certificate eligibility | partial-treatment | academy.js — chapter 01; regulations-lab.html — Certification and recency | 1 | 1 |
+| UA.I.C.K3 | Certificate eligibility | explicit-treatment | academy.js — chapter 01; regulations-lab.html — Certification and recency; regulations-lab.html — Certification and recency | 1 | 1 |
 | UA.I.C.K4 | Recency | explicit-treatment | regulations-lab.html — Certification and recency | 3 | 2 |
 | UA.I.D.K1 | Waiver policy | explicit-treatment | regulations-lab.html — Waiver policy knowledge check | 0 | 0 |
 | UA.I.E.K1 | Duties over people | partial-treatment | academy.js — chapter 15; operations-lab.html — Unexpected people or vehicles | 0 | 0 |
@@ -78,8 +78,8 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | UA.I.E.K3 | Operating categories | explicit-treatment | regulations-lab.html — Operations over people | 0 | 0 |
 | UA.I.E.K3a | Category 1 | explicit-treatment | regulations-lab.html — Operations over people | 4 | 3 |
 | UA.I.E.K3b | Category 2 | explicit-treatment | regulations-lab.html — Category 2 eligibility; regulations-lab.html — Category declaration | 0 | 0 |
-| UA.I.E.K3c | Category 3 | partial-treatment | academy.js — chapter 15; regulations-lab.html — Operations over people | 2 | 1 |
-| UA.I.E.K3d | Category 4 | partial-treatment | academy.js — chapter 15 | 1 | 1 |
+| UA.I.E.K3c | Category 3 | explicit-treatment | academy.js — chapter 15; regulations-lab.html — Operations over people; regulations-lab.html — Operations over people | 2 | 1 |
+| UA.I.E.K3d | Category 4 | explicit-treatment | academy.js — chapter 15; regulations-lab.html — Operations over people | 1 | 1 |
 | UA.I.E.K4 | Site selection | partial-treatment | operations-lab.html — Unexpected people or vehicles | 0 | 0 |
 | UA.I.E.K5 | Separation from people | explicit-treatment | regulations-lab.html — Safe stand-off distance | 0 | 0 |
 | UA.I.E.K6 | Moving vehicles | explicit-treatment | regulations-lab.html — Moving vehicles | 1 | 1 |
@@ -99,7 +99,7 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | UA.I.F.K3 | Research operations | explicit-treatment | regulations-lab.html — Research authorization | 0 | 0 |
 | UA.I.F.K4 | ADS-B Out | explicit-treatment | regulations-lab.html — ADS-B Out versus Remote ID | 0 | 0 |
 | UA.I.F.K5 | Identification confirmation | explicit-treatment | regulations-lab.html — Foreign registered aircraft | 0 | 0 |
-| UA.I.F.K6 | Broadcast message content | partial-treatment | academy.js — chapter 16 | 3 | 2 |
+| UA.I.F.K6 | Broadcast message content | explicit-treatment | academy.js — chapter 16; regulations-lab.html — Remote ID | 3 | 2 |
 | UA.I.F.K7 | Product labeling | explicit-treatment | regulations-lab.html — Remote ID equipment labeling | 0 | 0 |
 | UA.II.A.K1 | Airspace overview | explicit-treatment | airspace-lab.html — Airspace field guide | 0 | 0 |
 | UA.II.A.K1a | Class B | explicit-treatment | airspace-lab.html — Airspace field guide | 4 | 1 |
@@ -214,3 +214,6 @@ Twelve new source-linked lessons address the five incomplete V.A and seven incom
 
 ## Stabilization checkpoint
 All 176 labels now have identified instructional material: 122 explicit and 54 partial or awaiting review, zero unlocated. Twenty-three new draft workshop checks in operations and airspace provide additional evidence; their independent approval remains pending. No new exam mappings or scoring eligibility. The JSON matrix is the canonical inventory. This reconciliation does not certify source accuracy, comprehensiveness or mastery.
+
+## Stabilization reconciliation
+Six regulatory labels now have expanded direct instruction and are classified explicit-treatment. This classification describes instructional presence only. The remaining 48 partial labels include workshop material awaiting deeper review. Independent approval and scored-question eligibility are unchanged. Review does not establish that every exception or every question is correct.
