@@ -2858,22 +2858,31 @@
       {
         "file": "academy.js",
         "locator": "chapter 13"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Lithium battery hazards"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
     "independentApproval": "pending"
   },
   {
     "code": "UA.V.C.K2a",
     "topic": "Battery transport",
     "printedPage": 16,
-    "status": "not-located",
-    "evidence": [],
+    "status": "partial-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Battery transportation"
+      }
+    ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
     "independentApproval": "pending"
   },
   {
@@ -2885,11 +2894,15 @@
       {
         "file": "performance-lab.html",
         "locator": "Cold batteries"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Battery charging"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
     "independentApproval": "pending"
   },
   {
@@ -2914,11 +2927,16 @@
     "code": "UA.V.C.K2d",
     "topic": "Battery fire",
     "printedPage": 16,
-    "status": "not-located",
-    "evidence": [],
+    "status": "partial-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Battery fire"
+      }
+    ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
     "independentApproval": "pending"
   },
   {
@@ -2952,22 +2970,31 @@
       {
         "file": "academy.js",
         "locator": "chapter 10"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "GPS loss"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
     "independentApproval": "pending"
   },
   {
     "code": "UA.V.C.K5",
     "topic": "Frequency limitations",
     "printedPage": 16,
-    "status": "not-located",
-    "evidence": [],
+    "status": "partial-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Radio frequency limitations"
+      }
+    ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
     "independentApproval": "pending"
   },
   {
@@ -2979,11 +3006,15 @@
       {
         "file": "operations-lab.html",
         "locator": "Unexpected people or vehicles"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Emergencies over people"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
     "independentApproval": "pending"
   },
   {
@@ -2999,11 +3030,15 @@
       {
         "file": "academy.js",
         "locator": "chapter 10"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Night emergencies"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
     "independentApproval": "pending"
   },
   {
@@ -3189,11 +3224,16 @@
     "code": "UA.V.E.K1",
     "topic": "Heat illness and hydration",
     "printedPage": 18,
-    "status": "not-located",
-    "evidence": [],
+    "status": "partial-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Heat illness and hydration"
+      }
+    ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
     "independentApproval": "pending"
   },
   {
@@ -3221,22 +3261,31 @@
       {
         "file": "operations-lab.html",
         "locator": "Personal fitness and hazardous attitudes"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Medication and fitness"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
     "independentApproval": "pending"
   },
   {
     "code": "UA.V.E.K4",
     "topic": "Hyperventilation",
     "printedPage": 18,
-    "status": "not-located",
-    "evidence": [],
+    "status": "partial-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Hyperventilation"
+      }
+    ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
     "independentApproval": "pending"
   },
   {
@@ -3274,11 +3323,15 @@
       {
         "file": "academy.js",
         "locator": "chapter 14"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Effective visual scanning"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
     "independentApproval": "pending"
   },
   {
@@ -3310,11 +3363,15 @@
       {
         "file": "academy.js",
         "locator": "chapter 14"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Night vision and dark adaptation"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
     "independentApproval": "pending"
   },
   {
@@ -3326,11 +3383,15 @@
       {
         "file": "lessons.js",
         "locator": "chapter 14"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Night visual illusions"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
     "independentApproval": "pending"
   },
   {
@@ -3416,22 +3477,31 @@
       {
         "file": "operations-lab.html",
         "locator": "Preflight defect investigation"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Maintenance records"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
     "independentApproval": "pending"
   },
   {
     "code": "UA.V.F.K5",
     "topic": "Maintenance personnel",
     "printedPage": 19,
-    "status": "not-located",
-    "evidence": [],
+    "status": "partial-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Maintenance personnel and return to service"
+      }
+    ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
     "independentApproval": "pending"
   },
   {
@@ -3447,11 +3517,15 @@
       {
         "file": "academy.js",
         "locator": "chapter 13"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Night inspection and lighting"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
     "independentApproval": "pending"
   },
   {
