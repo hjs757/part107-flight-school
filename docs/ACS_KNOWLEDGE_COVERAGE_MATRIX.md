@@ -7,11 +7,11 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | Area | Labels | Explicit | Partial | Not located | Exact mapped | Provisional mapped |
 |---|---:|---:|---:|---:|---:|---:|
 | I | 77 | 71 | 6 | 0 | 36 | 28 |
-| II | 26 | 15 | 11 | 0 | 8 | 6 |
+| II | 26 | 23 | 3 | 0 | 8 | 6 |
 | III | 17 | 17 | 0 | 0 | 8 | 7 |
 | IV | 4 | 3 | 1 | 0 | 4 | 3 |
 | V | 52 | 45 | 7 | 0 | 20 | 19 |
-| Total | 176 | 151 | 25 | 0 | 76 | 63 |
+| Total | 176 | 159 | 17 | 0 | 76 | 63 |
 
 ## Prioritized remediation
 
@@ -109,23 +109,23 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | UA.II.A.K1e | Class G | explicit-treatment | airspace-lab.html — Airspace field guide | 0 | 0 |
 | UA.II.A.K2 | Special-use areas | explicit-treatment | chart-training.html — Special-use airspace field guide | 4 | 4 |
 | UA.II.A.K3 | Other airspace types | partial-treatment | chart-training.html — Temporary restriction decision exercise; chart-training.html — Special-use airspace field guide | 3 | 2 |
-| UA.II.A.K4 | ATC and national airspace | partial-treatment | airspace-lab.html — Remember these distinctions | 0 | 0 |
+| UA.II.A.K4 | ATC and national airspace | explicit-treatment | airspace-lab.html — Remember these distinctions; airspace-lab.html — ATC and the National Airspace System | 0 | 0 |
 | UA.II.B.K1 | Weather minima | explicit-treatment | weather-lab.html — Explore cloud clearance | 0 | 0 |
 | UA.II.B.K2 | ATC approval and limits | explicit-treatment | chart-training.html — Authorization decision workshop | 16 | 16 |
 | UA.II.B.K3 | Airport vicinity | explicit-treatment | academy.js — chapter 05; operations-lab.html — Listen, interpret, maintain awareness | 0 | 0 |
 | UA.II.B.K4 | Flight hazards | partial-treatment | academy.js — chapter 13; operations-lab.html — Field mission risk decisions | 0 | 0 |
-| UA.II.B.K4a | Accident causes | partial-treatment | operations-lab.html — Decision framework | 0 | 0 |
+| UA.II.B.K4a | Accident causes | explicit-treatment | operations-lab.html — Decision framework; airspace-lab.html — Flight hazards and accident prevention | 0 | 0 |
 | UA.II.B.K4b | Unmanned balloon hazards | explicit-treatment | airspace-lab.html — Unmanned balloon hazards | 0 | 0 |
-| UA.II.B.K4c | Airborne aircraft emergency inspection | partial-treatment | airspace-lab.html — Airborne aircraft emergency inspection | 0 | 0 |
+| UA.II.B.K4c | Airborne aircraft emergency inspection | explicit-treatment | airspace-lab.html — Airborne aircraft emergency inspection | 0 | 0 |
 | UA.II.B.K4d | Precipitation static | explicit-treatment | airspace-lab.html — Precipitation static | 0 | 0 |
 | UA.II.B.K4e | Laser hazard reporting | partial-treatment | airspace-lab.html — Laser hazard reporting | 0 | 0 |
 | UA.II.B.K4f | Thermal plumes | explicit-treatment | airspace-lab.html — Thermal plumes | 0 | 0 |
-| UA.II.B.K4g | Wires | partial-treatment | academy.js — chapter 14 | 0 | 0 |
-| UA.II.B.K5 | NOTAM retrieval | partial-treatment | lessons.js — chapter 03; chart-training.html — Temporary restriction decision exercise | 2 | 1 |
-| UA.II.B.K6 | Night operator equipment | partial-treatment | academy.js — chapter 14 | 0 | 0 |
-| UA.II.B.K7 | Structure lighting | partial-treatment | academy.js — chapter 14 | 0 | 0 |
+| UA.II.B.K4g | Wires | explicit-treatment | academy.js — chapter 14; airspace-lab.html — Wires and structure lighting | 0 | 0 |
+| UA.II.B.K5 | NOTAM retrieval | explicit-treatment | lessons.js — chapter 03; chart-training.html — Temporary restriction decision exercise; airspace-lab.html — NOTAM retrieval and interpretation | 2 | 1 |
+| UA.II.B.K6 | Night operator equipment | explicit-treatment | academy.js — chapter 14; airspace-lab.html — Night operator equipment | 0 | 0 |
+| UA.II.B.K7 | Structure lighting | explicit-treatment | academy.js — chapter 14; airspace-lab.html — Wires and structure lighting | 0 | 0 |
 | UA.II.B.K8 | Unlit ground hazards | explicit-treatment | academy.js — chapter 14 | 0 | 0 |
-| UA.II.B.K9 | Crewed aircraft lights | partial-treatment | airspace-lab.html — Crewed aircraft lighting | 0 | 0 |
+| UA.II.B.K9 | Crewed aircraft lights | explicit-treatment | airspace-lab.html — Crewed aircraft lighting | 0 | 0 |
 | UA.II.B.K10 | Drone lighting | explicit-treatment | regulations-lab.html — Night operations; regulations-lab.html — Civil twilight | 0 | 0 |
 | UA.III.A.K1 | Online briefing resources | explicit-treatment | weather-lab.html — Forecasts and hazards; weather-lab.html — A complete weather briefing | 1 | 0 |
 | UA.III.A.K2 | METAR | explicit-treatment | weather-lab.html — Decode a METAR | 14 | 6 |
@@ -226,3 +226,6 @@ Promoted UA.V.F.K4, UA.V.C.K2b and UA.V.C.K2d after comparing ACS printed pages 
 
 ## Regulatory consolidation workshop reconciliation
 Ten Area I labels now have direct workshop instruction and applied scenarios. Six remain partial: scope, definitions, daylight, duties over people, components and declarations, and eligible-aircraft maintenance. Retained for deeper statutory scope and exception review; no scored-question eligibility or independent approval changes. Source: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107 .
+
+## Airspace consolidation reconciliation
+Eight labels have direct instructional presence in the existing hazard checks and six new consolidation scenarios. Three Area II labels remain partial: other airspace types, the overarching flight-hazards element and laser hazard reporting. Do not infer comprehensive coverage from a lesson heading or source URL. Source scope, link validity and independent approval remain separate review gates. No question eligibility changes.
