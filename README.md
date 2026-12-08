@@ -32,7 +32,7 @@ Rather than relying solely on memorization, the application combines aviation th
 - Complete version 3 progress backups, a daily review target, and a consistent responsive academy theme with direct navigation between all eight academies.
 - Mission Control recommends the next study action based on existing local progress and review schedules.
 - Exam Center includes a timer warning, flagged-question markers, scored study-topic summaries and answer review filters.
-- Expanded emergency, physiology, maintenance and aviation hazard workshops; all 176 ACS knowledge-element labels have identified instructional material (122 explicit, 54 partial or pending review). Independent educational approval remains outstanding.
+- Expanded emergency, physiology, maintenance and aviation hazard workshops; all 176 ACS knowledge-element labels have identified instructional material (174 explicit, 2 partial or pending review). Independent educational approval remains outstanding.
 
 See [release notes](docs/V4_RELEASE_NOTES.md) and the [ACS knowledge-element inventory](docs/ACS_KNOWLEDGE_COVERAGE_MATRIX.md) for limitations.
 
