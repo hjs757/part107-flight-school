@@ -27,7 +27,7 @@
     "code": "UA.I.A.K2",
     "topic": "Definitions",
     "printedPage": 2,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "academy.js",
@@ -36,6 +36,10 @@
       {
         "file": "performance-lab.html",
         "locator": "Weight and balance"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Part 107 definitions"
       }
     ],
     "mappedIds": [
@@ -46,7 +50,7 @@
       "legacy:1",
       "draft:PER-MASS-001"
     ],
-    "supplemental": null,
+    "supplemental": "Review 29 direct teaching presence; independent approval pending.",
     "independentApproval": "pending"
   },
   {
@@ -1380,7 +1384,7 @@
     "code": "UA.I.E.K14",
     "topic": "Eligible aircraft maintenance",
     "printedPage": 7,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "academy.js",
@@ -1389,11 +1393,15 @@
       {
         "file": "academy.js",
         "locator": "chapter 15"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Maintenance for operations over people"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Review 29 direct teaching presence; independent approval pending.",
     "independentApproval": "pending"
   },
   {
