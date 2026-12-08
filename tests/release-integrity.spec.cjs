@@ -51,3 +51,35 @@ test('all academy navigation links have accessible names',async({page})=>{
   await expect(nav.locator('[aria-current="page"]')).toHaveCount(1);
  }
 });
+
+test('updated offline Regulations Academy replaces an old app cache without clearing study data',async({page,context,browserName})=>{
+ test.skip(browserName==='webkit','Installed iOS PWA offline updates require physical-device verification');
+ const worker=read('sw.js');
+ const version=worker.match(/const C='([^']+)'/)[1];
+ const oldVersion='flight107-v40-review29';
+ expect(version).not.toBe(oldVersion);
+ // Seed the prior cache before visiting the app and installing the new worker.
+ await page.goto('/manifest.json');
+ await page.evaluate(async old=>{
+  const cache=await caches.open(old);
+  await cache.put('/regulations-lab.html',new Response('Old Regulations Academy'));
+  localStorage.setItem('flight107-bookmarks','[0]');
+ },oldVersion);
+ await page.goto('/');
+ await page.evaluate(()=>navigator.serviceWorker.ready);
+ await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
+ const cacheState=await page.evaluate(async({version,oldVersion})=>{
+  const names=await caches.keys();
+  const saved=await caches.match('/regulations-lab.html',{cacheName:version});
+  return {priorCache:names.includes(oldVersion),html:await saved?.text()};
+ },{version,oldVersion});
+ expect(cacheState.priorCache).toBe(false);
+ expect(cacheState.html).toContain('/part-107/subpart-A/section-107.1');
+ await context.setOffline(true);
+ try{
+  await page.goto('/regulations-lab.html');
+  await expect(page.getByRole('heading',{name:'Know the rules. Apply them.'})).toBeVisible();
+  await expect(page.getByRole('link',{name:'§107.1',exact:true})).toHaveAttribute('href',/\/part-107\/subpart-A\/section-107\.1$/);
+  expect(await page.evaluate(()=>localStorage.getItem('flight107-bookmarks'))).toBe('[0]');
+ }finally{await context.setOffline(false);}
+});
