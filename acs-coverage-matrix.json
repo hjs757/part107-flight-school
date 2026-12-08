@@ -2558,11 +2558,15 @@
     "code": "UA.IV.A.K2",
     "topic": "Performance data calculations",
     "printedPage": 13,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "performance-lab.html",
         "locator": "Worked mapping mission"
+      },
+      {
+        "file": "performance-lab.html",
+        "locator": "Using aircraft performance data"
       }
     ],
     "mappedIds": [
@@ -2571,7 +2575,7 @@
     "provisionalIds": [
       "legacy:49"
     ],
-    "supplemental": null,
+    "supplemental": "Direct instruction and applied scenario in existing workshop. Editorial teaching-presence reconciliation; independent approval pending.",
     "independentApproval": "pending"
   },
   {
@@ -3083,7 +3087,7 @@
     "code": "UA.V.C.K4",
     "topic": "GPS loss",
     "printedPage": 16,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "academy.js",
@@ -3096,7 +3100,7 @@
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
+    "supplemental": "Direct instruction and applied scenario in existing workshop. Editorial teaching-presence reconciliation; independent approval pending.",
     "independentApproval": "pending"
   },
   {
@@ -3119,7 +3123,7 @@
     "code": "UA.V.C.K6",
     "topic": "Emergency procedures over people",
     "printedPage": 16,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "operations-lab.html",
@@ -3132,14 +3136,14 @@
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
+    "supplemental": "Direct instruction and applied scenario in existing workshop. Editorial teaching-presence reconciliation; independent approval pending.",
     "independentApproval": "pending"
   },
   {
     "code": "UA.V.C.K7",
     "topic": "Night emergency procedures",
     "printedPage": 16,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "academy.js",
@@ -3156,7 +3160,7 @@
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
+    "supplemental": "Direct instruction and applied scenario in existing workshop. Editorial teaching-presence reconciliation; independent approval pending.",
     "independentApproval": "pending"
   },
   {
@@ -3610,7 +3614,7 @@
     "code": "UA.V.F.K5",
     "topic": "Maintenance personnel",
     "printedPage": 19,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "operations-lab.html",
@@ -3619,14 +3623,14 @@
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
+    "supplemental": "Direct instruction and applied scenario in existing workshop. Editorial teaching-presence reconciliation; independent approval pending.",
     "independentApproval": "pending"
   },
   {
     "code": "UA.V.F.K6",
     "topic": "Night inspection",
     "printedPage": 19,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "academy.js",
@@ -3643,7 +3647,7 @@
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": "Draft workshop instruction and unscored scenario present; final source and semantic review pending.",
+    "supplemental": "Direct instruction and applied scenario in existing workshop. Editorial teaching-presence reconciliation; independent approval pending.",
     "independentApproval": "pending"
   },
   {
