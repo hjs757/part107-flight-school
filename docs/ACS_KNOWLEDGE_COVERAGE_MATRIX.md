@@ -10,8 +10,8 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | II | 26 | 12 | 8 | 6 | 8 | 6 |
 | III | 17 | 17 | 0 | 0 | 8 | 7 |
 | IV | 4 | 3 | 1 | 0 | 4 | 3 |
-| V | 52 | 23 | 16 | 13 | 20 | 19 |
-| Total | 176 | 110 | 47 | 19 | 76 | 63 |
+| V | 52 | 35 | 11 | 6 | 20 | 19 |
+| Total | 176 | 122 | 42 | 12 | 76 | 63 |
 
 ## Prioritized remediation
 
@@ -151,21 +151,21 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | UA.V.A.K1 | Tower operating status | explicit-treatment | operations-lab.html — Listen, interpret, maintain awareness; chart-training.html — Grand Canyon National Park (GCN) | 1 | 1 |
 | UA.V.A.K2 | CTAF monitoring | explicit-treatment | operations-lab.html — Listen, interpret, maintain awareness | 4 | 3 |
 | UA.V.A.K3 | Traffic self-announcements | explicit-treatment | operations-lab.html — Traffic call (simulated) | 0 | 0 |
-| UA.V.A.K4 | UNICOM | not-located | Not located | 0 | 0 |
-| UA.V.A.K5 | ATIS | partial-treatment | chart-training.html — Grand Canyon: distinguish airport frequencies | 0 | 0 |
-| UA.V.A.K6 | Aircraft identifiers | not-located | Not located | 0 | 0 |
-| UA.V.A.K7 | Phonetic alphabet | not-located | Not located | 0 | 0 |
-| UA.V.A.K8 | Radio numerical phraseology | not-located | Not located | 0 | 0 |
-| UA.V.B.K1 | Airport types | partial-treatment | academy.js — chapter 05; airspace-lab.html — Airspace field guide | 0 | 0 |
-| UA.V.B.K2 | Interpreting tower communications | partial-treatment | operations-lab.html — Listen, interpret, maintain awareness | 0 | 0 |
-| UA.V.B.K3 | Runway signs and markings | partial-treatment | academy.js — chapter 05 | 0 | 0 |
+| UA.V.A.K4 | UNICOM | explicit-treatment | operations-lab.html — UNICOM and advisory frequencies | 0 | 0 |
+| UA.V.A.K5 | ATIS | explicit-treatment | chart-training.html — Grand Canyon: distinguish airport frequencies; operations-lab.html — ATIS information codes | 0 | 0 |
+| UA.V.A.K6 | Aircraft identifiers | explicit-treatment | operations-lab.html — Aircraft call signs and registrations | 0 | 0 |
+| UA.V.A.K7 | Phonetic alphabet | explicit-treatment | operations-lab.html — ICAO phonetic alphabet | 0 | 0 |
+| UA.V.A.K8 | Radio numerical phraseology | explicit-treatment | operations-lab.html — Altitude, direction, speed and time | 0 | 0 |
+| UA.V.B.K1 | Airport types | explicit-treatment | academy.js — chapter 05; airspace-lab.html — Airspace field guide; operations-lab.html — Airport and landing facility types | 0 | 0 |
+| UA.V.B.K2 | Interpreting tower communications | explicit-treatment | operations-lab.html — Listen, interpret, maintain awareness; operations-lab.html — Interpret tower communications | 0 | 0 |
+| UA.V.B.K3 | Runway signs and markings | explicit-treatment | academy.js — chapter 05; operations-lab.html — Runway markings and signs | 0 | 0 |
 | UA.V.B.K4 | Traffic patterns | explicit-treatment | academy.js — chapter 05; operations-lab.html — Traffic call (simulated) | 2 | 2 |
-| UA.V.B.K5 | Airport security areas | not-located | Not located | 0 | 0 |
+| UA.V.B.K5 | Airport security areas | explicit-treatment | operations-lab.html — Airport security identification areas | 0 | 0 |
 | UA.V.B.K6 | Airport data sources | explicit-treatment | chart-training.html — Official chart workflow; chart-training.html — Airport information block | 0 | 0 |
 | UA.V.B.K6a | Aeronautical charts | explicit-treatment | chart-training.html — Norfolk sectional challenge | 9 | 1 |
-| UA.V.B.K6b | Chart Supplements | partial-treatment | chart-training.html — Airport information block | 1 | 1 |
-| UA.V.B.K7 | Wildlife and collision reporting | not-located | Not located | 0 | 0 |
-| UA.V.B.K8 | Airport and seaplane lighting | not-located | Not located | 0 | 0 |
+| UA.V.B.K6b | Chart Supplements | explicit-treatment | chart-training.html — Airport information block; operations-lab.html — Read a Chart Supplement | 1 | 1 |
+| UA.V.B.K7 | Wildlife and collision reporting | explicit-treatment | operations-lab.html — Wildlife hazards and strike reports | 0 | 0 |
+| UA.V.B.K8 | Airport and seaplane lighting | explicit-treatment | operations-lab.html — Airport and seaplane lighting | 0 | 0 |
 | UA.V.C.K1 | Emergency planning | explicit-treatment | operations-lab.html — Emergency response principles; academy.js — chapter 10 | 4 | 4 |
 | UA.V.C.K2 | Lithium battery hazards | partial-treatment | performance-lab.html — Battery and payload planning; academy.js — chapter 13 | 0 | 0 |
 | UA.V.C.K2a | Battery transport | not-located | Not located | 0 | 0 |
@@ -208,3 +208,6 @@ Fifteen supplemental source-linked lessons and checks cover all sixteen previous
 
 ## Advanced weather update — December 7, 2026
 Nine source-linked lessons and self-checks address all six partial and three unlocated Area III labels in the teaching-presence inventory. Weather now has 17 explicit-treatment labels, no partial or unlocated labels. The historical chart investigation links to the official WPC archive; actual chart-specific keyed assessment and offline historical figure are deferred until the figure is acquired and visually reviewed. Independent approval and exact question mappings unchanged.
+
+## Advanced airport operations and radio update
+Twelve new source-linked lessons address the five incomplete V.A and seven incomplete V.B labels. Both tasks have explicit instructional treatment for all 18 code labels. Original sign schematics and full phonetic alphabet reference added. No independent approval or new exam mapping.

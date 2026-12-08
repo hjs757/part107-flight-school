@@ -2525,67 +2525,91 @@
     "code": "UA.V.A.K4",
     "topic": "UNICOM",
     "printedPage": 14,
-    "status": "not-located",
-    "evidence": [],
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "UNICOM and advisory frequencies"
+      }
+    ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Advanced airport/radio self-check (unscored)",
     "independentApproval": "pending"
   },
   {
     "code": "UA.V.A.K5",
     "topic": "ATIS",
     "printedPage": 14,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "chart-training.html",
         "locator": "Grand Canyon: distinguish airport frequencies"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "ATIS information codes"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Advanced airport/radio self-check (unscored)",
     "independentApproval": "pending"
   },
   {
     "code": "UA.V.A.K6",
     "topic": "Aircraft identifiers",
     "printedPage": 14,
-    "status": "not-located",
-    "evidence": [],
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Aircraft call signs and registrations"
+      }
+    ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Advanced airport/radio self-check (unscored)",
     "independentApproval": "pending"
   },
   {
     "code": "UA.V.A.K7",
     "topic": "Phonetic alphabet",
     "printedPage": 14,
-    "status": "not-located",
-    "evidence": [],
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "ICAO phonetic alphabet"
+      }
+    ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Advanced airport/radio self-check (unscored)",
     "independentApproval": "pending"
   },
   {
     "code": "UA.V.A.K8",
     "topic": "Radio numerical phraseology",
     "printedPage": 14,
-    "status": "not-located",
-    "evidence": [],
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Altitude, direction, speed and time"
+      }
+    ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Advanced airport/radio self-check (unscored)",
     "independentApproval": "pending"
   },
   {
     "code": "UA.V.B.K1",
     "topic": "Airport types",
     "printedPage": 15,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "academy.js",
@@ -2594,43 +2618,55 @@
       {
         "file": "airspace-lab.html",
         "locator": "Airspace field guide"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Airport and landing facility types"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Advanced airport/radio self-check (unscored)",
     "independentApproval": "pending"
   },
   {
     "code": "UA.V.B.K2",
     "topic": "Interpreting tower communications",
     "printedPage": 15,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "operations-lab.html",
         "locator": "Listen, interpret, maintain awareness"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Interpret tower communications"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Advanced airport/radio self-check (unscored)",
     "independentApproval": "pending"
   },
   {
     "code": "UA.V.B.K3",
     "topic": "Runway signs and markings",
     "printedPage": 15,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "academy.js",
         "locator": "chapter 05"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Runway markings and signs"
       }
     ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Advanced airport/radio self-check (unscored)",
     "independentApproval": "pending"
   },
   {
@@ -2663,11 +2699,16 @@
     "code": "UA.V.B.K5",
     "topic": "Airport security areas",
     "printedPage": 15,
-    "status": "not-located",
-    "evidence": [],
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Airport security identification areas"
+      }
+    ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Advanced airport/radio self-check (unscored)",
     "independentApproval": "pending"
   },
   {
@@ -2722,11 +2763,15 @@
     "code": "UA.V.B.K6b",
     "topic": "Chart Supplements",
     "printedPage": 15,
-    "status": "partial-treatment",
+    "status": "explicit-treatment",
     "evidence": [
       {
         "file": "chart-training.html",
         "locator": "Airport information block"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Read a Chart Supplement"
       }
     ],
     "mappedIds": [
@@ -2735,29 +2780,39 @@
     "provisionalIds": [
       "draft:AIR-CS-001"
     ],
-    "supplemental": null,
+    "supplemental": "Advanced airport/radio self-check (unscored)",
     "independentApproval": "pending"
   },
   {
     "code": "UA.V.B.K7",
     "topic": "Wildlife and collision reporting",
     "printedPage": 15,
-    "status": "not-located",
-    "evidence": [],
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Wildlife hazards and strike reports"
+      }
+    ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Advanced airport/radio self-check (unscored)",
     "independentApproval": "pending"
   },
   {
     "code": "UA.V.B.K8",
     "topic": "Airport and seaplane lighting",
     "printedPage": 15,
-    "status": "not-located",
-    "evidence": [],
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Airport and seaplane lighting"
+      }
+    ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Advanced airport/radio self-check (unscored)",
     "independentApproval": "pending"
   },
   {
