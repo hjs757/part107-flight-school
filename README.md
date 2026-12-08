@@ -32,7 +32,7 @@ Rather than relying solely on memorization, the application combines aviation th
 - Complete version 3 progress backups, a daily review target, and a consistent responsive academy theme with direct navigation between all eight academies.
 - Mission Control recommends the next study action based on existing local progress and review schedules.
 - Exam Center includes a timer warning, flagged-question markers, scored study-topic summaries and answer review filters.
-- Expanded emergency, physiology, maintenance and aviation hazard workshops; all 176 ACS knowledge-element labels have identified instructional material (174 explicit, 2 partial or pending review). Independent educational approval remains outstanding.
+- Expanded emergency, physiology, maintenance and aviation hazard workshops; all 176 ACS knowledge-element labels have identified instructional material (176 explicit, zero partial or unlocated). Independent educational approval remains outstanding.
 
 See [release notes](docs/V4_RELEASE_NOTES.md) and the [ACS knowledge-element inventory](docs/ACS_KNOWLEDGE_COVERAGE_MATRIX.md) for limitations.
 
@@ -167,7 +167,7 @@ Progress is device- and browser-specific. Clearing site data can erase it. Versi
 
 ## Development direction
 
-The v4.0 release candidate is feature-frozen. Verified browser QA checkpoint: [run 47966755416](https://github.com/hjs757/part107-flight-school/actions/runs/47966755416), 200 passed, four skipped, zero failures. Final keyboard and screenshot checks, physical-device testing, independent educational review and branch protection verification remain outstanding. More extensive curriculum and surveying enhancements are deferred; the curated examination remains experimental.
+The v4.0 release candidate is feature-frozen. Verified browser QA checkpoint: [run 47973477680](https://github.com/hjs757/part107-flight-school/actions/runs/47966755416), 224 passed, four skipped, zero failures. Final keyboard and screenshot checks, physical-device testing, independent educational review and branch protection verification remain outstanding. More extensive curriculum and surveying enhancements are deferred; the curated examination remains experimental.
 
 Feedback and correction reports are welcome through [GitHub Issues](https://github.com/hjs757/part107-flight-school/issues). When reporting a training-content issue, include the question or lesson and an authoritative reference where possible.
 
