@@ -6,12 +6,12 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 
 | Area | Labels | Explicit | Partial | Not located | Exact mapped | Provisional mapped |
 |---|---:|---:|---:|---:|---:|---:|
-| I | 77 | 61 | 16 | 0 | 36 | 28 |
+| I | 77 | 71 | 6 | 0 | 36 | 28 |
 | II | 26 | 15 | 11 | 0 | 8 | 6 |
 | III | 17 | 17 | 0 | 0 | 8 | 7 |
 | IV | 4 | 3 | 1 | 0 | 4 | 3 |
 | V | 52 | 45 | 7 | 0 | 20 | 19 |
-| Total | 176 | 141 | 35 | 0 | 76 | 63 |
+| Total | 176 | 151 | 25 | 0 | 76 | 63 |
 
 ## Prioritized remediation
 
@@ -34,12 +34,12 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | UA.I.A.K8 | Previously produced aircraft | explicit-treatment | regulations-lab.html — Previously manufactured aircraft | 0 | 0 |
 | UA.I.B.K1 | Registration | explicit-treatment | regulations-lab.html — Registration | 3 | 2 |
 | UA.I.B.K2 | Safe aircraft condition | explicit-treatment | academy.js — chapter 13; operations-lab.html — Preflight defect investigation | 3 | 1 |
-| UA.I.B.K3 | Medical limitations | partial-treatment | operations-lab.html — Personal fitness and hazardous attitudes | 1 | 0 |
+| UA.I.B.K3 | Medical limitations | explicit-treatment | operations-lab.html — Personal fitness and hazardous attitudes; regulations-lab.html — Medical fitness and hazardous operations | 1 | 0 |
 | UA.I.B.K4 | RPIC authority | explicit-treatment | academy.js — chapter 01 | 2 | 0 |
 | UA.I.B.K4a | Supervised controls | explicit-treatment | academy.js — chapter 01 | 2 | 2 |
 | UA.I.B.K5 | Emergency deviation | explicit-treatment | regulations-lab.html — Emergency authority | 4 | 2 |
-| UA.I.B.K6 | Hazardous operation | partial-treatment | operations-lab.html — Field mission risk decisions | 0 | 0 |
-| UA.I.B.K6a | Recklessness | partial-treatment | operations-lab.html — Field mission risk decisions | 0 | 0 |
+| UA.I.B.K6 | Hazardous operation | explicit-treatment | operations-lab.html — Field mission risk decisions; regulations-lab.html — Medical fitness and hazardous operations | 0 | 0 |
+| UA.I.B.K6a | Recklessness | explicit-treatment | operations-lab.html — Field mission risk decisions; regulations-lab.html — Medical fitness and hazardous operations | 0 | 0 |
 | UA.I.B.K6b | Object dropping | explicit-treatment | regulations-lab.html — Dropping objects | 1 | 0 |
 | UA.I.B.K7 | Moving launch platform | explicit-treatment | regulations-lab.html — Moving launch platforms | 1 | 1 |
 | UA.I.B.K8 | Alcohol and drugs | explicit-treatment | regulations-lab.html — Alcohol and crew fitness | 0 | 0 |
@@ -62,7 +62,7 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | UA.I.B.K21c | Visibility | explicit-treatment | weather-lab.html — Explore cloud clearance | 2 | 2 |
 | UA.I.B.K21d | Cloud spacing | explicit-treatment | weather-lab.html — Explore cloud clearance | 4 | 4 |
 | UA.I.B.K22 | Certificate requirements | explicit-treatment | academy.js — chapter 01; regulations-lab.html — Certification and recency | 3 | 2 |
-| UA.I.B.K23 | Automation | partial-treatment | academy.js — chapter 10 | 0 | 0 |
+| UA.I.B.K23 | Automation | explicit-treatment | academy.js — chapter 10; regulations-lab.html — Daylight and automation | 0 | 0 |
 | UA.I.B.K24 | Civil twilight | explicit-treatment | regulations-lab.html — Civil twilight | 0 | 0 |
 | UA.I.B.K25 | Night | explicit-treatment | academy.js — chapter 14; regulations-lab.html — Night operations | 4 | 3 |
 | UA.I.B.K26 | Property transport | explicit-treatment | regulations-lab.html — Waiver policy knowledge check; regulations-lab.html — Property transportation | 0 | 0 |
@@ -74,25 +74,25 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | UA.I.C.K4 | Recency | explicit-treatment | regulations-lab.html — Certification and recency | 3 | 2 |
 | UA.I.D.K1 | Waiver policy | explicit-treatment | regulations-lab.html — Waiver policy knowledge check | 0 | 0 |
 | UA.I.E.K1 | Duties over people | partial-treatment | academy.js — chapter 15; operations-lab.html — Unexpected people or vehicles | 0 | 0 |
-| UA.I.E.K2 | People and night | partial-treatment | academy.js — chapter 14; academy.js — chapter 15 | 0 | 0 |
+| UA.I.E.K2 | People and night | explicit-treatment | academy.js — chapter 14; academy.js — chapter 15; regulations-lab.html — Site selection and overflight duties | 0 | 0 |
 | UA.I.E.K3 | Operating categories | explicit-treatment | regulations-lab.html — Operations over people | 0 | 0 |
 | UA.I.E.K3a | Category 1 | explicit-treatment | regulations-lab.html — Operations over people | 4 | 3 |
 | UA.I.E.K3b | Category 2 | explicit-treatment | regulations-lab.html — Category 2 eligibility; regulations-lab.html — Category declaration | 0 | 0 |
 | UA.I.E.K3c | Category 3 | explicit-treatment | academy.js — chapter 15; regulations-lab.html — Operations over people; regulations-lab.html — Operations over people | 2 | 1 |
 | UA.I.E.K3d | Category 4 | explicit-treatment | academy.js — chapter 15; regulations-lab.html — Operations over people | 1 | 1 |
-| UA.I.E.K4 | Site selection | partial-treatment | operations-lab.html — Unexpected people or vehicles | 0 | 0 |
+| UA.I.E.K4 | Site selection | explicit-treatment | operations-lab.html — Unexpected people or vehicles; regulations-lab.html — Site selection and overflight duties | 0 | 0 |
 | UA.I.E.K5 | Separation from people | explicit-treatment | regulations-lab.html — Safe stand-off distance | 0 | 0 |
 | UA.I.E.K6 | Moving vehicles | explicit-treatment | regulations-lab.html — Moving vehicles | 1 | 1 |
-| UA.I.E.K7 | Aircraft changes | partial-treatment | regulations-lab.html — Multiple category aircraft | 0 | 0 |
-| UA.I.E.K8 | Restricted-access site | partial-treatment | academy.js — chapter 15; regulations-lab.html — Moving vehicles | 0 | 0 |
-| UA.I.E.K9 | Category operating instructions | partial-treatment | regulations-lab.html — Multiple category aircraft | 0 | 0 |
+| UA.I.E.K7 | Aircraft changes | explicit-treatment | regulations-lab.html — Multiple category aircraft; regulations-lab.html — Aircraft changes and operating instructions | 0 | 0 |
+| UA.I.E.K8 | Restricted-access site | explicit-treatment | academy.js — chapter 15; regulations-lab.html — Moving vehicles; regulations-lab.html — Site selection and overflight duties | 0 | 0 |
+| UA.I.E.K9 | Category operating instructions | explicit-treatment | regulations-lab.html — Multiple category aircraft; regulations-lab.html — Aircraft changes and operating instructions | 0 | 0 |
 | UA.I.E.K10 | Components and declarations | partial-treatment | regulations-lab.html — Category declaration | 0 | 0 |
 | UA.I.E.K11 | Optional components | explicit-treatment | regulations-lab.html — Optional components | 0 | 0 |
 | UA.I.E.K12 | Applicant-built or modified aircraft | explicit-treatment | regulations-lab.html — Applicant-built or modified aircraft | 0 | 0 |
 | UA.I.E.K13 | Compliance declaration | explicit-treatment | regulations-lab.html — Category declaration | 0 | 0 |
 | UA.I.E.K14 | Eligible aircraft maintenance | partial-treatment | academy.js — chapter 13; academy.js — chapter 15 | 0 | 0 |
 | UA.I.E.K15 | Means of compliance | explicit-treatment | regulations-lab.html — Means versus declaration of compliance | 0 | 0 |
-| UA.I.E.K16 | Impact energy | partial-treatment | regulations-lab.html — Category 2 eligibility | 0 | 0 |
+| UA.I.E.K16 | Impact energy | explicit-treatment | regulations-lab.html — Category 2 eligibility; regulations-lab.html — Impact injury benchmarks | 0 | 0 |
 | UA.I.E.K17 | Exposed rotating parts | explicit-treatment | regulations-lab.html — Operations over people; regulations-lab.html — Category 2 eligibility | 0 | 0 |
 | UA.I.F.K1 | Standard RID | explicit-treatment | regulations-lab.html — Loss of Standard Remote ID; academy.js — chapter 16 | 0 | 0 |
 | UA.I.F.K2 | Alternative RID | explicit-treatment | regulations-lab.html — Remote ID; academy.js — chapter 16 | 2 | 1 |
@@ -223,3 +223,6 @@ Compared printed ACS pages 10, 16, 18 and 19 with existing workshop instruction.
 
 ## Maintenance and battery review
 Promoted UA.V.F.K4, UA.V.C.K2b and UA.V.C.K2d after comparing ACS printed pages 19 and 16 with existing workshop lessons. Reviewed AC 107-2A §7.3.5 (printed page 7-4), https://www.faa.gov/documentLibrary/media/Advisory_Circular/Editorial_Update_AC_107-2A.pdf#page=44 and https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/batteries/ . Other maintenance and emergency elements remain partial. No scored-question approvals changed.
+
+## Regulatory consolidation workshop reconciliation
+Ten Area I labels now have direct workshop instruction and applied scenarios. Six remain partial: scope, definitions, daylight, duties over people, components and declarations, and eligible-aircraft maintenance. Retained for deeper statutory scope and exception review; no scored-question eligibility or independent approval changes. Source: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107 .
