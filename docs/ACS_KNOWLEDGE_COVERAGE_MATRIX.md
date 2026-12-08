@@ -7,11 +7,11 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | Area | Labels | Explicit | Partial | Not located | Exact mapped | Provisional mapped |
 |---|---:|---:|---:|---:|---:|---:|
 | I | 77 | 55 | 22 | 0 | 36 | 28 |
-| II | 26 | 12 | 8 | 6 | 8 | 6 |
+| II | 26 | 12 | 14 | 0 | 8 | 6 |
 | III | 17 | 17 | 0 | 0 | 8 | 7 |
 | IV | 4 | 3 | 1 | 0 | 4 | 3 |
-| V | 52 | 35 | 11 | 6 | 20 | 19 |
-| Total | 176 | 122 | 42 | 12 | 76 | 63 |
+| V | 52 | 35 | 17 | 0 | 20 | 19 |
+| Total | 176 | 122 | 54 | 0 | 76 | 63 |
 
 ## Prioritized remediation
 
@@ -115,17 +115,17 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | UA.II.B.K3 | Airport vicinity | explicit-treatment | academy.js — chapter 05; operations-lab.html — Listen, interpret, maintain awareness | 0 | 0 |
 | UA.II.B.K4 | Flight hazards | partial-treatment | academy.js — chapter 13; operations-lab.html — Field mission risk decisions | 0 | 0 |
 | UA.II.B.K4a | Accident causes | partial-treatment | operations-lab.html — Decision framework | 0 | 0 |
-| UA.II.B.K4b | Unmanned balloon hazards | not-located | Not located | 0 | 0 |
-| UA.II.B.K4c | Airborne aircraft emergency inspection | not-located | Not located | 0 | 0 |
-| UA.II.B.K4d | Precipitation static | not-located | Not located | 0 | 0 |
-| UA.II.B.K4e | Laser hazard reporting | not-located | Not located | 0 | 0 |
-| UA.II.B.K4f | Thermal plumes | not-located | Not located | 0 | 0 |
+| UA.II.B.K4b | Unmanned balloon hazards | partial-treatment | airspace-lab.html — Unmanned balloon hazards | 0 | 0 |
+| UA.II.B.K4c | Airborne aircraft emergency inspection | partial-treatment | airspace-lab.html — Airborne aircraft emergency inspection | 0 | 0 |
+| UA.II.B.K4d | Precipitation static | partial-treatment | airspace-lab.html — Precipitation static | 0 | 0 |
+| UA.II.B.K4e | Laser hazard reporting | partial-treatment | airspace-lab.html — Laser hazard reporting | 0 | 0 |
+| UA.II.B.K4f | Thermal plumes | partial-treatment | airspace-lab.html — Thermal plumes | 0 | 0 |
 | UA.II.B.K4g | Wires | partial-treatment | academy.js — chapter 14 | 0 | 0 |
 | UA.II.B.K5 | NOTAM retrieval | partial-treatment | lessons.js — chapter 03; chart-training.html — Temporary restriction decision exercise | 2 | 1 |
 | UA.II.B.K6 | Night operator equipment | partial-treatment | academy.js — chapter 14 | 0 | 0 |
 | UA.II.B.K7 | Structure lighting | partial-treatment | academy.js — chapter 14 | 0 | 0 |
 | UA.II.B.K8 | Unlit ground hazards | explicit-treatment | academy.js — chapter 14 | 0 | 0 |
-| UA.II.B.K9 | Crewed aircraft lights | not-located | Not located | 0 | 0 |
+| UA.II.B.K9 | Crewed aircraft lights | partial-treatment | airspace-lab.html — Crewed aircraft lighting | 0 | 0 |
 | UA.II.B.K10 | Drone lighting | explicit-treatment | regulations-lab.html — Night operations; regulations-lab.html — Civil twilight | 0 | 0 |
 | UA.III.A.K1 | Online briefing resources | explicit-treatment | weather-lab.html — Forecasts and hazards; weather-lab.html — A complete weather briefing | 1 | 0 |
 | UA.III.A.K2 | METAR | explicit-treatment | weather-lab.html — Decode a METAR | 14 | 6 |
@@ -167,16 +167,16 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | UA.V.B.K7 | Wildlife and collision reporting | explicit-treatment | operations-lab.html — Wildlife hazards and strike reports | 0 | 0 |
 | UA.V.B.K8 | Airport and seaplane lighting | explicit-treatment | operations-lab.html — Airport and seaplane lighting | 0 | 0 |
 | UA.V.C.K1 | Emergency planning | explicit-treatment | operations-lab.html — Emergency response principles; academy.js — chapter 10 | 4 | 4 |
-| UA.V.C.K2 | Lithium battery hazards | partial-treatment | performance-lab.html — Battery and payload planning; academy.js — chapter 13 | 0 | 0 |
-| UA.V.C.K2a | Battery transport | not-located | Not located | 0 | 0 |
-| UA.V.C.K2b | Battery charging | partial-treatment | performance-lab.html — Cold batteries | 0 | 0 |
+| UA.V.C.K2 | Lithium battery hazards | partial-treatment | performance-lab.html — Battery and payload planning; academy.js — chapter 13; operations-lab.html — Lithium battery hazards | 0 | 0 |
+| UA.V.C.K2a | Battery transport | partial-treatment | operations-lab.html — Battery transportation | 0 | 0 |
+| UA.V.C.K2b | Battery charging | partial-treatment | performance-lab.html — Cold batteries; operations-lab.html — Battery charging | 0 | 0 |
 | UA.V.C.K2c | Battery use | explicit-treatment | performance-lab.html — Battery and payload planning | 1 | 0 |
-| UA.V.C.K2d | Battery fire | not-located | Not located | 0 | 0 |
+| UA.V.C.K2d | Battery fire | partial-treatment | operations-lab.html — Battery fire | 0 | 0 |
 | UA.V.C.K3 | Lost link and flyaway | explicit-treatment | operations-lab.html — Lost control link | 2 | 2 |
-| UA.V.C.K4 | GPS loss | partial-treatment | academy.js — chapter 10 | 0 | 0 |
-| UA.V.C.K5 | Frequency limitations | not-located | Not located | 0 | 0 |
-| UA.V.C.K6 | Emergency procedures over people | partial-treatment | operations-lab.html — Unexpected people or vehicles | 0 | 0 |
-| UA.V.C.K7 | Night emergency procedures | partial-treatment | academy.js — chapter 14; academy.js — chapter 10 | 0 | 0 |
+| UA.V.C.K4 | GPS loss | partial-treatment | academy.js — chapter 10; operations-lab.html — GPS loss | 0 | 0 |
+| UA.V.C.K5 | Frequency limitations | partial-treatment | operations-lab.html — Radio frequency limitations | 0 | 0 |
+| UA.V.C.K6 | Emergency procedures over people | partial-treatment | operations-lab.html — Unexpected people or vehicles; operations-lab.html — Emergencies over people | 0 | 0 |
+| UA.V.C.K7 | Night emergency procedures | partial-treatment | academy.js — chapter 14; academy.js — chapter 10; operations-lab.html — Night emergencies | 0 | 0 |
 | UA.V.D.K1 | Decision-making | explicit-treatment | operations-lab.html — Decision framework | 1 | 1 |
 | UA.V.D.K1a | Crew communication | explicit-treatment | academy.js — chapter 12 | 2 | 2 |
 | UA.V.D.K1b | Task management | explicit-treatment | operations-lab.html — Survey quality versus flight safety | 1 | 1 |
@@ -184,21 +184,21 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | UA.V.D.K3 | Situational awareness | explicit-treatment | operations-lab.html — Listen, interpret, maintain awareness | 1 | 1 |
 | UA.V.D.K4 | Hazardous attitudes | explicit-treatment | operations-lab.html — Recognize hazardous attitudes | 9 | 9 |
 | UA.V.D.K5 | Risk assessment | explicit-treatment | illustrated-lessons.html — Aeronautical decision-making; operations-lab.html — Field mission risk decisions | 7 | 6 |
-| UA.V.E.K1 | Heat illness and hydration | not-located | Not located | 0 | 0 |
+| UA.V.E.K1 | Heat illness and hydration | partial-treatment | operations-lab.html — Heat illness and hydration | 0 | 0 |
 | UA.V.E.K2 | Drugs and alcohol | explicit-treatment | regulations-lab.html — Alcohol and crew fitness | 0 | 0 |
-| UA.V.E.K3 | Medication | partial-treatment | operations-lab.html — Personal fitness and hazardous attitudes | 0 | 0 |
-| UA.V.E.K4 | Hyperventilation | not-located | Not located | 0 | 0 |
+| UA.V.E.K3 | Medication | partial-treatment | operations-lab.html — Personal fitness and hazardous attitudes; operations-lab.html — Medication and fitness | 0 | 0 |
+| UA.V.E.K4 | Hyperventilation | partial-treatment | operations-lab.html — Hyperventilation | 0 | 0 |
 | UA.V.E.K5 | Stress and fatigue | explicit-treatment | academy.js — chapter 11; lessons.js — chapter 11 | 2 | 2 |
-| UA.V.E.K6 | Vision factors | partial-treatment | academy.js — chapter 14 | 0 | 0 |
+| UA.V.E.K6 | Vision factors | partial-treatment | academy.js — chapter 14; operations-lab.html — Effective visual scanning | 0 | 0 |
 | UA.V.E.K7 | Flight fitness | explicit-treatment | operations-lab.html — Personal fitness and hazardous attitudes | 1 | 1 |
-| UA.V.E.K8 | Night physiology | partial-treatment | academy.js — chapter 14 | 0 | 0 |
-| UA.V.E.K9 | Night illusions | partial-treatment | lessons.js — chapter 14 | 0 | 0 |
+| UA.V.E.K8 | Night physiology | partial-treatment | academy.js — chapter 14; operations-lab.html — Night vision and dark adaptation | 0 | 0 |
+| UA.V.E.K9 | Night illusions | partial-treatment | lessons.js — chapter 14; operations-lab.html — Night visual illusions | 0 | 0 |
 | UA.V.F.K1 | Maintenance | explicit-treatment | academy.js — chapter 13; operations-lab.html — Preflight defect investigation | 1 | 1 |
 | UA.V.F.K2 | Preflight inspection | explicit-treatment | academy.js — chapter 13; operations-lab.html — Preflight defect investigation | 2 | 2 |
 | UA.V.F.K3 | Failure mitigation | explicit-treatment | operations-lab.html — Preflight defect investigation; academy.js — chapter 13 | 1 | 1 |
-| UA.V.F.K4 | Maintenance records | partial-treatment | operations-lab.html — Preflight defect investigation | 0 | 0 |
-| UA.V.F.K5 | Maintenance personnel | not-located | Not located | 0 | 0 |
-| UA.V.F.K6 | Night inspection | partial-treatment | academy.js — chapter 14; academy.js — chapter 13 | 0 | 0 |
+| UA.V.F.K4 | Maintenance records | partial-treatment | operations-lab.html — Preflight defect investigation; operations-lab.html — Maintenance records | 0 | 0 |
+| UA.V.F.K5 | Maintenance personnel | partial-treatment | operations-lab.html — Maintenance personnel and return to service | 0 | 0 |
+| UA.V.F.K6 | Night inspection | partial-treatment | academy.js — chapter 14; academy.js — chapter 13; operations-lab.html — Night inspection and lighting | 0 | 0 |
 | UA.V.F.K7 | Category 2 and 3 declaration | explicit-treatment | regulations-lab.html — Category declaration | 0 | 0 |
 
 Machine-readable inventory: acs-coverage-matrix.json. Supplemental waiver self-checks explicitly recorded; other unmapped exercises are not enumerated as candidate mappings. No runtime, bank, selector or progress changes. Follow-up requires a fresh source-verified lesson review, assessment breadth review, and qualified independent approval.
@@ -211,3 +211,6 @@ Nine source-linked lessons and self-checks address all six partial and three unl
 
 ## Advanced airport operations and radio update
 Twelve new source-linked lessons address the five incomplete V.A and seven incomplete V.B labels. Both tasks have explicit instructional treatment for all 18 code labels. Original sign schematics and full phonetic alphabet reference added. No independent approval or new exam mapping.
+
+## Stabilization checkpoint
+All 176 labels now have identified instructional material: 122 explicit and 54 partial or awaiting review, zero unlocated. Twenty-three new draft workshop checks in operations and airspace provide additional evidence; their independent approval remains pending. No new exam mappings or scoring eligibility. The JSON matrix is the canonical inventory. This reconciliation does not certify source accuracy, comprehensiveness or mastery.
