@@ -6,12 +6,12 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 
 | Area | Labels | Explicit | Partial | Not located | Exact mapped | Provisional mapped |
 |---|---:|---:|---:|---:|---:|---:|
-| I | 77 | 39 | 22 | 16 | 36 | 28 |
+| I | 77 | 55 | 22 | 0 | 36 | 28 |
 | II | 26 | 12 | 8 | 6 | 8 | 6 |
 | III | 17 | 8 | 6 | 3 | 8 | 7 |
 | IV | 4 | 3 | 1 | 0 | 4 | 3 |
 | V | 52 | 23 | 16 | 13 | 20 | 19 |
-| Total | 176 | 85 | 53 | 38 | 76 | 63 |
+| Total | 176 | 101 | 53 | 22 | 76 | 63 |
 
 ## Prioritized remediation
 
@@ -26,12 +26,12 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 |---|---|---|---|---:|---:|
 | UA.I.A.K1 | Part 107 scope | partial-treatment | academy.js — chapter 08; lessons.js — chapter 16 | 0 | 0 |
 | UA.I.A.K2 | Definitions | partial-treatment | academy.js — chapter 08; performance-lab.html — Weight and balance | 2 | 2 |
-| UA.I.A.K3 | Falsification | not-located | Not located | 0 | 0 |
+| UA.I.A.K3 | Falsification | explicit-treatment | regulations-lab.html — Falsification and material omissions | 0 | 0 |
 | UA.I.A.K4 | Incident reporting | explicit-treatment | regulations-lab.html — Accident reporting | 7 | 4 |
-| UA.I.A.K5 | FAA compliance checks | not-located | Not located | 2 | 2 |
+| UA.I.A.K5 | FAA compliance checks | explicit-treatment | regulations-lab.html — Inspection and compliance | 2 | 2 |
 | UA.I.A.K6 | Multiple categories | explicit-treatment | regulations-lab.html — Multiple category aircraft | 0 | 0 |
-| UA.I.A.K7 | Record retention | not-located | Not located | 0 | 0 |
-| UA.I.A.K8 | Previously produced aircraft | not-located | Not located | 0 | 0 |
+| UA.I.A.K7 | Record retention | explicit-treatment | regulations-lab.html — Category compliance records | 0 | 0 |
+| UA.I.A.K8 | Previously produced aircraft | explicit-treatment | regulations-lab.html — Previously manufactured aircraft | 0 | 0 |
 | UA.I.B.K1 | Registration | explicit-treatment | regulations-lab.html — Registration | 3 | 2 |
 | UA.I.B.K2 | Safe aircraft condition | explicit-treatment | academy.js — chapter 13; operations-lab.html — Preflight defect investigation | 3 | 1 |
 | UA.I.B.K3 | Medical limitations | partial-treatment | operations-lab.html — Personal fitness and hazardous attitudes | 1 | 0 |
@@ -40,13 +40,13 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | UA.I.B.K5 | Emergency deviation | explicit-treatment | regulations-lab.html — Emergency authority | 4 | 2 |
 | UA.I.B.K6 | Hazardous operation | partial-treatment | operations-lab.html — Field mission risk decisions | 0 | 0 |
 | UA.I.B.K6a | Recklessness | partial-treatment | operations-lab.html — Field mission risk decisions | 0 | 0 |
-| UA.I.B.K6b | Object dropping | not-located | Not located | 1 | 0 |
-| UA.I.B.K7 | Moving launch platform | not-located | Not located | 1 | 1 |
+| UA.I.B.K6b | Object dropping | explicit-treatment | regulations-lab.html — Dropping objects | 1 | 0 |
+| UA.I.B.K7 | Moving launch platform | explicit-treatment | regulations-lab.html — Moving launch platforms | 1 | 1 |
 | UA.I.B.K8 | Alcohol and drugs | explicit-treatment | regulations-lab.html — Alcohol and crew fitness | 0 | 0 |
 | UA.I.B.K9 | Daylight | partial-treatment | academy.js — chapter 14 | 0 | 0 |
 | UA.I.B.K10 | Visual line of sight | partial-treatment | academy.js — chapter 14; regulations-lab.html — Waiver versus authorization | 4 | 1 |
 | UA.I.B.K11 | Visual observer | explicit-treatment | academy.js — chapter 12 | 4 | 2 |
-| UA.I.B.K12 | Simultaneous aircraft | not-located | Not located | 2 | 1 |
+| UA.I.B.K12 | Simultaneous aircraft | explicit-treatment | regulations-lab.html — Concurrent aircraft | 2 | 1 |
 | UA.I.B.K13 | Hazardous materials | explicit-treatment | regulations-lab.html — Waiver versus authorization | 2 | 0 |
 | UA.I.B.K14 | Right of way | explicit-treatment | academy.js — chapter 05; operations-lab.html — Unexpected crewed aircraft | 3 | 1 |
 | UA.I.B.K14a | See and avoid | explicit-treatment | operations-lab.html — Unexpected crewed aircraft | 0 | 0 |
@@ -67,9 +67,9 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | UA.I.B.K25 | Night | explicit-treatment | academy.js — chapter 14; regulations-lab.html — Night operations | 4 | 3 |
 | UA.I.B.K26 | Property transport | partial-treatment | regulations-lab.html — Waiver policy knowledge check | 0 | 0 |
 | UA.I.B.K27 | Transponder | explicit-treatment | regulations-lab.html — Transponder equipment | 0 | 0 |
-| UA.I.B.K28 | ADS-B Out | not-located | Not located | 1 | 0 |
-| UA.I.C.K1 | Alcohol or drug offenses | not-located | Not located | 0 | 0 |
-| UA.I.C.K2 | Test refusal and results | not-located | Not located | 0 | 0 |
+| UA.I.B.K28 | ADS-B Out | explicit-treatment | regulations-lab.html — ADS-B Out versus Remote ID | 1 | 0 |
+| UA.I.C.K1 | Alcohol or drug offenses | explicit-treatment | regulations-lab.html — Alcohol and drug offenses | 0 | 0 |
+| UA.I.C.K2 | Test refusal and results | explicit-treatment | regulations-lab.html — Refusing required alcohol tests | 0 | 0 |
 | UA.I.C.K3 | Certificate eligibility | partial-treatment | academy.js — chapter 01; regulations-lab.html — Certification and recency | 1 | 1 |
 | UA.I.C.K4 | Recency | explicit-treatment | regulations-lab.html — Certification and recency | 3 | 2 |
 | UA.I.D.K1 | Waiver policy | explicit-treatment | regulations-lab.html — Waiver policy knowledge check | 0 | 0 |
@@ -81,23 +81,23 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | UA.I.E.K3c | Category 3 | partial-treatment | academy.js — chapter 15; regulations-lab.html — Operations over people | 2 | 1 |
 | UA.I.E.K3d | Category 4 | partial-treatment | academy.js — chapter 15 | 1 | 1 |
 | UA.I.E.K4 | Site selection | partial-treatment | operations-lab.html — Unexpected people or vehicles | 0 | 0 |
-| UA.I.E.K5 | Separation from people | not-located | Not located | 0 | 0 |
+| UA.I.E.K5 | Separation from people | explicit-treatment | regulations-lab.html — Safe stand-off distance | 0 | 0 |
 | UA.I.E.K6 | Moving vehicles | explicit-treatment | regulations-lab.html — Moving vehicles | 1 | 1 |
 | UA.I.E.K7 | Aircraft changes | partial-treatment | regulations-lab.html — Multiple category aircraft | 0 | 0 |
 | UA.I.E.K8 | Restricted-access site | partial-treatment | academy.js — chapter 15; regulations-lab.html — Moving vehicles | 0 | 0 |
 | UA.I.E.K9 | Category operating instructions | partial-treatment | regulations-lab.html — Multiple category aircraft | 0 | 0 |
 | UA.I.E.K10 | Components and declarations | partial-treatment | regulations-lab.html — Category declaration | 0 | 0 |
-| UA.I.E.K11 | Optional components | not-located | Not located | 0 | 0 |
-| UA.I.E.K12 | Applicant-built or modified aircraft | not-located | Not located | 0 | 0 |
+| UA.I.E.K11 | Optional components | explicit-treatment | regulations-lab.html — Optional components | 0 | 0 |
+| UA.I.E.K12 | Applicant-built or modified aircraft | explicit-treatment | regulations-lab.html — Applicant-built or modified aircraft | 0 | 0 |
 | UA.I.E.K13 | Compliance declaration | explicit-treatment | regulations-lab.html — Category declaration | 0 | 0 |
 | UA.I.E.K14 | Eligible aircraft maintenance | partial-treatment | academy.js — chapter 13; academy.js — chapter 15 | 0 | 0 |
-| UA.I.E.K15 | Means of compliance | not-located | Not located | 0 | 0 |
+| UA.I.E.K15 | Means of compliance | explicit-treatment | regulations-lab.html — Means versus declaration of compliance | 0 | 0 |
 | UA.I.E.K16 | Impact energy | partial-treatment | regulations-lab.html — Category 2 eligibility | 0 | 0 |
 | UA.I.E.K17 | Exposed rotating parts | explicit-treatment | regulations-lab.html — Operations over people; regulations-lab.html — Category 2 eligibility | 0 | 0 |
 | UA.I.F.K1 | Standard RID | explicit-treatment | regulations-lab.html — Loss of Standard Remote ID; academy.js — chapter 16 | 0 | 0 |
 | UA.I.F.K2 | Alternative RID | explicit-treatment | regulations-lab.html — Remote ID; academy.js — chapter 16 | 2 | 1 |
-| UA.I.F.K3 | Research operations | not-located | Not located | 0 | 0 |
-| UA.I.F.K4 | ADS-B Out | not-located | Not located | 0 | 0 |
+| UA.I.F.K3 | Research operations | explicit-treatment | regulations-lab.html — Research authorization | 0 | 0 |
+| UA.I.F.K4 | ADS-B Out | explicit-treatment | regulations-lab.html — ADS-B Out versus Remote ID | 0 | 0 |
 | UA.I.F.K5 | Identification confirmation | explicit-treatment | regulations-lab.html — Foreign registered aircraft | 0 | 0 |
 | UA.I.F.K6 | Broadcast message content | partial-treatment | academy.js — chapter 16 | 3 | 2 |
 | UA.I.F.K7 | Product labeling | explicit-treatment | regulations-lab.html — Remote ID equipment labeling | 0 | 0 |
@@ -202,3 +202,6 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | UA.V.F.K7 | Category 2 and 3 declaration | explicit-treatment | regulations-lab.html — Category declaration | 0 | 0 |
 
 Machine-readable inventory: acs-coverage-matrix.json. Supplemental waiver self-checks explicitly recorded; other unmapped exercises are not enumerated as candidate mappings. No runtime, bank, selector or progress changes. Follow-up requires a fresh source-verified lesson review, assessment breadth review, and qualified independent approval.
+
+## Advanced regulations update — December 7, 2026
+Fifteen supplemental source-linked lessons and checks cover all sixteen previously unlocated Area I codes. These are editorial teaching-presence upgrades, not mastery, exam-bank mapping or independent approval. See ADVANCED_REGULATIONS_REVIEW.md. Twenty-two partially treated Area I labels remain. Current regulation text rather than the historical §107.5 citation is used for falsification.

@@ -49,11 +49,16 @@
     "code": "UA.I.A.K3",
     "topic": "Falsification",
     "printedPage": 2,
-    "status": "not-located",
-    "evidence": [],
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Falsification and material omissions"
+      }
+    ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Advanced regulations self-check (unscored)",
     "independentApproval": "pending"
   },
   {
@@ -89,8 +94,13 @@
     "code": "UA.I.A.K5",
     "topic": "FAA compliance checks",
     "printedPage": 2,
-    "status": "not-located",
-    "evidence": [],
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Inspection and compliance"
+      }
+    ],
     "mappedIds": [
       "legacy:358",
       "draft:REG-CERT-002"
@@ -99,7 +109,7 @@
       "legacy:358",
       "draft:REG-CERT-002"
     ],
-    "supplemental": null,
+    "supplemental": "Advanced regulations self-check (unscored)",
     "independentApproval": "pending"
   },
   {
@@ -122,22 +132,32 @@
     "code": "UA.I.A.K7",
     "topic": "Record retention",
     "printedPage": 2,
-    "status": "not-located",
-    "evidence": [],
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Category compliance records"
+      }
+    ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Advanced regulations self-check (unscored)",
     "independentApproval": "pending"
   },
   {
     "code": "UA.I.A.K8",
     "topic": "Previously produced aircraft",
     "printedPage": 2,
-    "status": "not-located",
-    "evidence": [],
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Previously manufactured aircraft"
+      }
+    ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Advanced regulations self-check (unscored)",
     "independentApproval": "pending"
   },
   {
@@ -308,28 +328,38 @@
     "code": "UA.I.B.K6b",
     "topic": "Object dropping",
     "printedPage": 3,
-    "status": "not-located",
-    "evidence": [],
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Dropping objects"
+      }
+    ],
     "mappedIds": [
       "draft:REG-DROP-001"
     ],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Advanced regulations self-check (unscored)",
     "independentApproval": "pending"
   },
   {
     "code": "UA.I.B.K7",
     "topic": "Moving launch platform",
     "printedPage": 3,
-    "status": "not-located",
-    "evidence": [],
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Moving launch platforms"
+      }
+    ],
     "mappedIds": [
       "draft:REG-MOVE-001"
     ],
     "provisionalIds": [
       "draft:REG-MOVE-001"
     ],
-    "supplemental": null,
+    "supplemental": "Advanced regulations self-check (unscored)",
     "independentApproval": "pending"
   },
   {
@@ -419,8 +449,13 @@
     "code": "UA.I.B.K12",
     "topic": "Simultaneous aircraft",
     "printedPage": 3,
-    "status": "not-located",
-    "evidence": [],
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Concurrent aircraft"
+      }
+    ],
     "mappedIds": [
       "legacy:15",
       "draft:REG-MULTI-001"
@@ -428,7 +463,7 @@
     "provisionalIds": [
       "legacy:15"
     ],
-    "supplemental": null,
+    "supplemental": "Advanced regulations self-check (unscored)",
     "independentApproval": "pending"
   },
   {
@@ -846,35 +881,50 @@
     "code": "UA.I.B.K28",
     "topic": "ADS-B Out",
     "printedPage": 4,
-    "status": "not-located",
-    "evidence": [],
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "ADS-B Out versus Remote ID"
+      }
+    ],
     "mappedIds": [
       "draft:REG-ADS-001"
     ],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Advanced regulations self-check (unscored)",
     "independentApproval": "pending"
   },
   {
     "code": "UA.I.C.K1",
     "topic": "Alcohol or drug offenses",
     "printedPage": 5,
-    "status": "not-located",
-    "evidence": [],
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Alcohol and drug offenses"
+      }
+    ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Advanced regulations self-check (unscored)",
     "independentApproval": "pending"
   },
   {
     "code": "UA.I.C.K2",
     "topic": "Test refusal and results",
     "printedPage": 5,
-    "status": "not-located",
-    "evidence": [],
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Refusing required alcohol tests"
+      }
+    ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Advanced regulations self-check (unscored)",
     "independentApproval": "pending"
   },
   {
@@ -1106,11 +1156,16 @@
     "code": "UA.I.E.K5",
     "topic": "Separation from people",
     "printedPage": 7,
-    "status": "not-located",
-    "evidence": [],
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Safe stand-off distance"
+      }
+    ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Advanced regulations self-check (unscored)",
     "independentApproval": "pending"
   },
   {
@@ -1205,22 +1260,32 @@
     "code": "UA.I.E.K11",
     "topic": "Optional components",
     "printedPage": 7,
-    "status": "not-located",
-    "evidence": [],
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Optional components"
+      }
+    ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Advanced regulations self-check (unscored)",
     "independentApproval": "pending"
   },
   {
     "code": "UA.I.E.K12",
     "topic": "Applicant-built or modified aircraft",
     "printedPage": 7,
-    "status": "not-located",
-    "evidence": [],
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Applicant-built or modified aircraft"
+      }
+    ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Advanced regulations self-check (unscored)",
     "independentApproval": "pending"
   },
   {
@@ -1263,11 +1328,16 @@
     "code": "UA.I.E.K15",
     "topic": "Means of compliance",
     "printedPage": 7,
-    "status": "not-located",
-    "evidence": [],
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Means versus declaration of compliance"
+      }
+    ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Advanced regulations self-check (unscored)",
     "independentApproval": "pending"
   },
   {
@@ -1355,22 +1425,32 @@
     "code": "UA.I.F.K3",
     "topic": "Research operations",
     "printedPage": 8,
-    "status": "not-located",
-    "evidence": [],
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Research authorization"
+      }
+    ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Advanced regulations self-check (unscored)",
     "independentApproval": "pending"
   },
   {
     "code": "UA.I.F.K4",
     "topic": "ADS-B Out",
     "printedPage": 8,
-    "status": "not-located",
-    "evidence": [],
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "ADS-B Out versus Remote ID"
+      }
+    ],
     "mappedIds": [],
     "provisionalIds": [],
-    "supplemental": null,
+    "supplemental": "Advanced regulations self-check (unscored)",
     "independentApproval": "pending"
   },
   {
