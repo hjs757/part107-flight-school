@@ -1,0 +1,83 @@
+name: Acquire original NOAA weather teaching figures
+on:
+  workflow_dispatch:
+  push:
+    branches: ['development/v4.0']
+    paths: ['.github/workflows/weather-source-acquisition.yml']
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==11.3.0
+      - name: Obtain original NWS teaching examples and dated WPC graphic
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+          from urllib.parse import urljoin, urlparse
+          from html.parser import HTMLParser
+          import hashlib, json, io
+          from PIL import Image
+          out=Path("weather-source-review")
+          out.mkdir()
+          nws="https://www.weather.gov/lmk/basic-fronts"
+          mpd="https://www.wpc.ncep.noaa.gov/metwatch/metwatch_mpd_multi.php?md=0832&yr=2025"
+          def fetch(url,limit):
+              with urlopen(Request(url,headers={"User-Agent":"FlightSchool-WeatherTraining/1.0"}),timeout=60) as r:
+                  if urlparse(r.geturl()).hostname not in ("www.weather.gov","www.wpc.ncep.noaa.gov","wpc.ncep.noaa.gov"):
+                      raise ValueError("Unexpected source domain")
+                  data=r.read(limit+1)
+              if len(data)>limit: raise ValueError("Response exceeds bound")
+              return data
+          class Images(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.items=[]
+              def handle_starttag(self,tag,attrs):
+                  if tag=="img":
+                      a=dict(attrs)
+                      self.items.append((a.get("src",""),a.get("alt","")))
+          manifest={"review_status":"pending-visual-review","figures":[],"errors":[]}
+          def acquire(name,url,page):
+              data=fetch(url,12_000_000)
+              with Image.open(io.BytesIO(data)) as img:
+                  img.verify()
+              with Image.open(io.BytesIO(data)) as img:
+                  if min(img.size)<150 or img.format not in ("GIF","PNG","JPEG"): raise ValueError("Unexpected figure dimensions or type")
+                  ext={"GIF":"gif","PNG":"png","JPEG":"jpg"}[img.format]
+                  filename=name+"."+ext
+                  (out/filename).write_bytes(data)
+                  img.convert("RGB").save(out/(name+"-review.png"))
+                  manifest["figures"].append({"id":name,"source_page":page,"source_url":url,"file":filename,"width":img.width,"height":img.height,"sha256":hashlib.sha256(data).hexdigest(),"status":"pending-visual-review"})
+          for name,url in [
+              ("nws-cyclone-example","https://www.weather.gov/images/lmk/soo/wx_cyclone1.gif"),
+              ("nws-cold-front-example","https://www.weather.gov/images/lmk/soo/wx_cdfnt2.gif")]:
+              try: acquire(name,url,nws)
+              except Exception as exc: manifest["errors"].append({"id":name,"error":str(exc)})
+          try:
+              data=fetch(mpd,4_000_000)
+              parser=Images()
+              parser.feed(data.decode("utf-8",errors="replace"))
+              candidates=[urljoin(mpd,src) for src,alt in parser.items if src and ("graphic for mpd #0832" in alt.lower() or "graphic for mpd #832" in alt.lower() or "mcd0832" in src.lower() or "mpd0832" in src.lower())]
+              candidates=list(dict.fromkeys(candidates))
+              if len(candidates)!=1: raise ValueError("No unique graphic matched dated WPC product")
+              acquire("wpc-mpd-0832-2025",candidates[0],mpd)
+          except Exception as exc: manifest["errors"].append({"id":"wpc-mpd-0832-2025","error":str(exc)})
+          (out/"manifest.json").write_text(json.dumps(manifest,indent=2)+"\n")
+          print(json.dumps(manifest,indent=2))
+          if manifest["errors"]: raise SystemExit(1)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: noaa-weather-source-review
+          path: weather-source-review/
+          retention-days: 14
+          if-no-files-found: warn

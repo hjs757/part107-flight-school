@@ -1,0 +1,35 @@
+name: Import reviewed NOAA weather figures
+on:
+  push:
+    branches: ['development/v4.0']
+    paths: ['.github/workflows/import-reviewed-weather.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  import:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: development/v4.0
+      - uses: actions/download-artifact@v4
+        with:
+          name: noaa-weather-source-review
+          run-id: '47958120238'
+          github-token: ${{ github.token }}
+          path: reviewed-weather-input
+      - name: Verify and import only reviewed original bytes
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd reviewed-weather-input
+          printf '%s\n' '1dcc3a44206baa5c4da0af045a5c45f6053c5a7aa56eaaf669f7426006a48611  nws-cyclone-example.gif' '03914d0aaa82bee5deb00cac24a1056621c222e6ad92758bf49f1c21ca3aabd5  nws-cold-front-example.gif' '22dcac11d405b3a0907b401e9b0fa6b2eaa73bc7c494f9d167fa1333e50edb8f  wpc-mpd-0832-2025.gif' | sha256sum -c -
+          cd ..
+          mkdir -p assets/weather
+          cp reviewed-weather-input/{nws-cyclone-example,nws-cold-front-example,wpc-mpd-0832-2025}.gif assets/weather/
+          git add -- assets/weather/nws-cyclone-example.gif assets/weather/nws-cold-front-example.gif assets/weather/wpc-mpd-0832-2025.gif
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'assets: import three reviewed original NOAA weather graphics'
+          git push origin HEAD:refs/heads/development/v4.0

@@ -1,0 +1,3701 @@
+[
+  {
+    "code": "UA.I.A.K1",
+    "topic": "Part 107 scope",
+    "printedPage": 2,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 08"
+      },
+      {
+        "file": "lessons.js",
+        "locator": "chapter 16"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Part 107 applicability"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Review 28 editorial teaching presence, compared with FAA-S-ACS-10B printed page 2. Independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.A.K2",
+    "topic": "Definitions",
+    "printedPage": 2,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 08"
+      },
+      {
+        "file": "performance-lab.html",
+        "locator": "Weight and balance"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Part 107 definitions"
+      }
+    ],
+    "mappedIds": [
+      "legacy:1",
+      "draft:PER-MASS-001"
+    ],
+    "provisionalIds": [
+      "legacy:1",
+      "draft:PER-MASS-001"
+    ],
+    "supplemental": "Review 29 direct teaching presence; independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.A.K3",
+    "topic": "Falsification",
+    "printedPage": 2,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Falsification and material omissions"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Advanced regulations self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.A.K4",
+    "topic": "Incident reporting",
+    "printedPage": 2,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Accident reporting"
+      }
+    ],
+    "mappedIds": [
+      "legacy:10",
+      "legacy:11",
+      "legacy:100",
+      "legacy:355",
+      "draft:REG-REPORT-001",
+      "draft:REG-REPORT-002",
+      "draft:REG-REPORT-003"
+    ],
+    "provisionalIds": [
+      "legacy:10",
+      "legacy:11",
+      "draft:REG-REPORT-001",
+      "draft:REG-REPORT-003"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.A.K5",
+    "topic": "FAA compliance checks",
+    "printedPage": 2,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Inspection and compliance"
+      }
+    ],
+    "mappedIds": [
+      "legacy:358",
+      "draft:REG-CERT-002"
+    ],
+    "provisionalIds": [
+      "legacy:358",
+      "draft:REG-CERT-002"
+    ],
+    "supplemental": "Advanced regulations self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.A.K6",
+    "topic": "Multiple categories",
+    "printedPage": 2,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Multiple category aircraft"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.A.K7",
+    "topic": "Record retention",
+    "printedPage": 2,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Category compliance records"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Advanced regulations self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.A.K8",
+    "topic": "Previously produced aircraft",
+    "printedPage": 2,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Previously manufactured aircraft"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Advanced regulations self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K1",
+    "topic": "Registration",
+    "printedPage": 3,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Registration"
+      }
+    ],
+    "mappedIds": [
+      "legacy:331",
+      "draft:REG-REG-001",
+      "draft:REG-REG-002"
+    ],
+    "provisionalIds": [
+      "draft:REG-REG-001",
+      "draft:REG-REG-002"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K2",
+    "topic": "Safe aircraft condition",
+    "printedPage": 3,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 13"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Preflight defect investigation"
+      }
+    ],
+    "mappedIds": [
+      "legacy:62",
+      "legacy:389",
+      "draft:OPS-MAINT-001"
+    ],
+    "provisionalIds": [
+      "legacy:62"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K3",
+    "topic": "Medical limitations",
+    "printedPage": 3,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Personal fitness and hazardous attitudes"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Medical fitness and hazardous operations"
+      }
+    ],
+    "mappedIds": [
+      "draft:OPS-FIT-001"
+    ],
+    "provisionalIds": [],
+    "supplemental": "Direct instruction in regulatory consolidation workshop and applied scenario. Editorial teaching-presence assessment, not independent approval or scored-question eligibility.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K4",
+    "topic": "RPIC authority",
+    "printedPage": 3,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 01"
+      }
+    ],
+    "mappedIds": [
+      "legacy:8",
+      "draft:OPS-PIC-001"
+    ],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K4a",
+    "topic": "Supervised controls",
+    "printedPage": 3,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 01"
+      }
+    ],
+    "mappedIds": [
+      "legacy:9",
+      "draft:REG-SUP-001"
+    ],
+    "provisionalIds": [
+      "legacy:9",
+      "draft:REG-SUP-001"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K5",
+    "topic": "Emergency deviation",
+    "printedPage": 3,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Emergency authority"
+      }
+    ],
+    "mappedIds": [
+      "legacy:332",
+      "legacy:71",
+      "draft:OPS-EMERG-001",
+      "draft:REG-EMERG-001"
+    ],
+    "provisionalIds": [
+      "draft:OPS-EMERG-001",
+      "draft:REG-EMERG-001"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K6",
+    "topic": "Hazardous operation",
+    "printedPage": 3,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Field mission risk decisions"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Medical fitness and hazardous operations"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Direct instruction in regulatory consolidation workshop and applied scenario. Editorial teaching-presence assessment, not independent approval or scored-question eligibility.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K6a",
+    "topic": "Recklessness",
+    "printedPage": 3,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Field mission risk decisions"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Medical fitness and hazardous operations"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Direct instruction in regulatory consolidation workshop and applied scenario. Editorial teaching-presence assessment, not independent approval or scored-question eligibility.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K6b",
+    "topic": "Object dropping",
+    "printedPage": 3,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Dropping objects"
+      }
+    ],
+    "mappedIds": [
+      "draft:REG-DROP-001"
+    ],
+    "provisionalIds": [],
+    "supplemental": "Advanced regulations self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K7",
+    "topic": "Moving launch platform",
+    "printedPage": 3,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Moving launch platforms"
+      }
+    ],
+    "mappedIds": [
+      "draft:REG-MOVE-001"
+    ],
+    "provisionalIds": [
+      "draft:REG-MOVE-001"
+    ],
+    "supplemental": "Advanced regulations self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K8",
+    "topic": "Alcohol and drugs",
+    "printedPage": 3,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Alcohol and crew fitness"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K9",
+    "topic": "Daylight",
+    "printedPage": 3,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 14"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Daylight and automation"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Review 28 editorial teaching presence, compared with FAA-S-ACS-10B printed page 3. Independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K10",
+    "topic": "Visual line of sight",
+    "printedPage": 3,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 14"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Waiver versus authorization"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Visual line of sight"
+      }
+    ],
+    "mappedIds": [
+      "legacy:53",
+      "legacy:54",
+      "legacy:319",
+      "draft:OPS-VLOS-001"
+    ],
+    "provisionalIds": [
+      "legacy:319"
+    ],
+    "supplemental": "Expanded direct instruction in the Regulations Academy during stabilization. Teaching-presence classification only; independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K11",
+    "topic": "Visual observer",
+    "printedPage": 3,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 12"
+      }
+    ],
+    "mappedIds": [
+      "legacy:55",
+      "legacy:380",
+      "draft:OPS-VO-001",
+      "draft:OPS-VO-002"
+    ],
+    "provisionalIds": [
+      "legacy:55",
+      "draft:OPS-VO-001"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K12",
+    "topic": "Simultaneous aircraft",
+    "printedPage": 3,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Concurrent aircraft"
+      }
+    ],
+    "mappedIds": [
+      "legacy:15",
+      "draft:REG-MULTI-001"
+    ],
+    "provisionalIds": [
+      "legacy:15"
+    ],
+    "supplemental": "Advanced regulations self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K13",
+    "topic": "Hazardous materials",
+    "printedPage": 3,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Waiver versus authorization"
+      }
+    ],
+    "mappedIds": [
+      "legacy:12",
+      "draft:REG-HAZ-001"
+    ],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K14",
+    "topic": "Right of way",
+    "printedPage": 3,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 05"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Unexpected crewed aircraft"
+      }
+    ],
+    "mappedIds": [
+      "legacy:13",
+      "legacy:60",
+      "draft:OPS-YIELD-001"
+    ],
+    "provisionalIds": [
+      "legacy:13"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K14a",
+    "topic": "See and avoid",
+    "printedPage": 3,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Unexpected crewed aircraft"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K15",
+    "topic": "People below aircraft",
+    "printedPage": 3,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Operations over people"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K16",
+    "topic": "Airspace authorization",
+    "printedPage": 3,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "airspace-lab.html",
+        "locator": "Remember these distinctions"
+      }
+    ],
+    "mappedIds": [
+      "legacy:16"
+    ],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K17",
+    "topic": "Airport vicinity",
+    "printedPage": 3,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 05"
+      }
+    ],
+    "mappedIds": [
+      "draft:OPS-AIRPORT-001"
+    ],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K18",
+    "topic": "Prohibited and restricted areas",
+    "printedPage": 3,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "chart-training.html",
+        "locator": "Special-use airspace field guide"
+      }
+    ],
+    "mappedIds": [
+      "legacy:365",
+      "draft:AIR-SUA-002"
+    ],
+    "provisionalIds": [
+      "legacy:365",
+      "draft:AIR-SUA-002"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K19",
+    "topic": "Flight restrictions",
+    "printedPage": 3,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "chart-training.html",
+        "locator": "Temporary restriction decision exercise"
+      }
+    ],
+    "mappedIds": [
+      "legacy:363",
+      "draft:AIR-TFR-003"
+    ],
+    "provisionalIds": [
+      "draft:AIR-TFR-003"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K20",
+    "topic": "Preflight duties",
+    "printedPage": 3,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 13"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Commercial survey mission planning"
+      }
+    ],
+    "mappedIds": [
+      "legacy:52",
+      "legacy:51",
+      "draft:OPS-POWER-001",
+      "draft:OPS-PAYLOAD-001"
+    ],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K21",
+    "topic": "Flight limits",
+    "printedPage": 3,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Operating limitations"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K21a",
+    "topic": "Speed",
+    "printedPage": 3,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Operating limitations"
+      }
+    ],
+    "mappedIds": [
+      "legacy:2",
+      "draft:REG-SPEED-001"
+    ],
+    "provisionalIds": [
+      "legacy:2",
+      "draft:REG-SPEED-001"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K21b",
+    "topic": "Height",
+    "printedPage": 3,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Interactive operating limits"
+      }
+    ],
+    "mappedIds": [
+      "legacy:3",
+      "legacy:356",
+      "draft:REG-ALT-001"
+    ],
+    "provisionalIds": [
+      "legacy:3",
+      "legacy:356",
+      "draft:REG-ALT-001"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K21c",
+    "topic": "Visibility",
+    "printedPage": 3,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "weather-lab.html",
+        "locator": "Explore cloud clearance"
+      }
+    ],
+    "mappedIds": [
+      "legacy:4",
+      "draft:REG-VIS-001"
+    ],
+    "provisionalIds": [
+      "legacy:4",
+      "draft:REG-VIS-001"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K21d",
+    "topic": "Cloud spacing",
+    "printedPage": 3,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "weather-lab.html",
+        "locator": "Explore cloud clearance"
+      }
+    ],
+    "mappedIds": [
+      "legacy:5",
+      "legacy:6",
+      "draft:WX-CLOUD-001",
+      "draft:WX-HORIZ-001"
+    ],
+    "provisionalIds": [
+      "legacy:5",
+      "legacy:6",
+      "draft:WX-CLOUD-001",
+      "draft:WX-HORIZ-001"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K22",
+    "topic": "Certificate requirements",
+    "printedPage": 3,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 01"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Certification and recency"
+      }
+    ],
+    "mappedIds": [
+      "legacy:351",
+      "draft:REG-CERT-001",
+      "draft:REG-TEMP-001"
+    ],
+    "provisionalIds": [
+      "draft:REG-CERT-001",
+      "draft:REG-TEMP-001"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K23",
+    "topic": "Automation",
+    "printedPage": 3,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 10"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Daylight and automation"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Direct instruction in regulatory consolidation workshop and applied scenario. Editorial teaching-presence assessment, not independent approval or scored-question eligibility.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K24",
+    "topic": "Civil twilight",
+    "printedPage": 4,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Civil twilight"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K25",
+    "topic": "Night",
+    "printedPage": 4,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 14"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Night operations"
+      }
+    ],
+    "mappedIds": [
+      "legacy:14",
+      "legacy:388",
+      "draft:REG-NIGHT-001",
+      "draft:REG-NIGHT-003"
+    ],
+    "provisionalIds": [
+      "legacy:14",
+      "draft:REG-NIGHT-001",
+      "draft:REG-NIGHT-003"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K26",
+    "topic": "Property transport",
+    "printedPage": 4,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Waiver policy knowledge check"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Property transportation"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Expanded direct instruction in the Regulations Academy during stabilization. Teaching-presence classification only; independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K27",
+    "topic": "Transponder",
+    "printedPage": 4,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Transponder equipment"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.B.K28",
+    "topic": "ADS-B Out",
+    "printedPage": 4,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "ADS-B Out versus Remote ID"
+      }
+    ],
+    "mappedIds": [
+      "draft:REG-ADS-001"
+    ],
+    "provisionalIds": [],
+    "supplemental": "Advanced regulations self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.C.K1",
+    "topic": "Alcohol or drug offenses",
+    "printedPage": 5,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Alcohol and drug offenses"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Advanced regulations self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.C.K2",
+    "topic": "Test refusal and results",
+    "printedPage": 5,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Refusing required alcohol tests"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Advanced regulations self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.C.K3",
+    "topic": "Certificate eligibility",
+    "printedPage": 5,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 01"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Certification and recency"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Certification and recency"
+      }
+    ],
+    "mappedIds": [
+      "legacy:0"
+    ],
+    "provisionalIds": [
+      "legacy:0"
+    ],
+    "supplemental": "Expanded direct instruction in the Regulations Academy during stabilization. Teaching-presence classification only; independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.C.K4",
+    "topic": "Recency",
+    "printedPage": 5,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Certification and recency"
+      }
+    ],
+    "mappedIds": [
+      "legacy:7",
+      "legacy:354",
+      "draft:REG-REC-001"
+    ],
+    "provisionalIds": [
+      "legacy:7",
+      "draft:REG-REC-001"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.D.K1",
+    "topic": "Waiver policy",
+    "printedPage": 6,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Waiver policy knowledge check"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Three waiver self-checks",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.E.K1",
+    "topic": "Duties over people",
+    "printedPage": 7,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 15"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Unexpected people or vehicles"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Site selection and overflight duties"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Review 28 editorial teaching presence, compared with FAA-S-ACS-10B printed page 7. Independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.E.K2",
+    "topic": "People and night",
+    "printedPage": 7,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 14"
+      },
+      {
+        "file": "academy.js",
+        "locator": "chapter 15"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Site selection and overflight duties"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Direct instruction in regulatory consolidation workshop and applied scenario. Editorial teaching-presence assessment, not independent approval or scored-question eligibility.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.E.K3",
+    "topic": "Operating categories",
+    "printedPage": 7,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Operations over people"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.E.K3a",
+    "topic": "Category 1",
+    "printedPage": 7,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Operations over people"
+      }
+    ],
+    "mappedIds": [
+      "legacy:66",
+      "legacy:67",
+      "draft:REG-OOP-001",
+      "draft:REG-OOP-003"
+    ],
+    "provisionalIds": [
+      "legacy:66",
+      "draft:REG-OOP-001",
+      "draft:REG-OOP-003"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.E.K3b",
+    "topic": "Category 2",
+    "printedPage": 7,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Category 2 eligibility"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Category declaration"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.E.K3c",
+    "topic": "Category 3",
+    "printedPage": 7,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 15"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Operations over people"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Operations over people"
+      }
+    ],
+    "mappedIds": [
+      "legacy:387",
+      "draft:REG-OOP-002"
+    ],
+    "provisionalIds": [
+      "draft:REG-OOP-002"
+    ],
+    "supplemental": "Expanded direct instruction in the Regulations Academy during stabilization. Teaching-presence classification only; independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.E.K3d",
+    "topic": "Category 4",
+    "printedPage": 7,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 15"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Operations over people"
+      }
+    ],
+    "mappedIds": [
+      "draft:REG-OOP-004"
+    ],
+    "provisionalIds": [
+      "draft:REG-OOP-004"
+    ],
+    "supplemental": "Expanded direct instruction in the Regulations Academy during stabilization. Teaching-presence classification only; independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.E.K4",
+    "topic": "Site selection",
+    "printedPage": 7,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Unexpected people or vehicles"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Site selection and overflight duties"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Direct instruction in regulatory consolidation workshop and applied scenario. Editorial teaching-presence assessment, not independent approval or scored-question eligibility.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.E.K5",
+    "topic": "Separation from people",
+    "printedPage": 7,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Safe stand-off distance"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Advanced regulations self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.E.K6",
+    "topic": "Moving vehicles",
+    "printedPage": 7,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Moving vehicles"
+      }
+    ],
+    "mappedIds": [
+      "draft:REG-VEH-001"
+    ],
+    "provisionalIds": [
+      "draft:REG-VEH-001"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.E.K7",
+    "topic": "Aircraft changes",
+    "printedPage": 7,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Multiple category aircraft"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Aircraft changes and operating instructions"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Direct instruction in regulatory consolidation workshop and applied scenario. Editorial teaching-presence assessment, not independent approval or scored-question eligibility.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.E.K8",
+    "topic": "Restricted-access site",
+    "printedPage": 7,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 15"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Moving vehicles"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Site selection and overflight duties"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Direct instruction in regulatory consolidation workshop and applied scenario. Editorial teaching-presence assessment, not independent approval or scored-question eligibility.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.E.K9",
+    "topic": "Category operating instructions",
+    "printedPage": 7,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Multiple category aircraft"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Aircraft changes and operating instructions"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Direct instruction in regulatory consolidation workshop and applied scenario. Editorial teaching-presence assessment, not independent approval or scored-question eligibility.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.E.K10",
+    "topic": "Components and declarations",
+    "printedPage": 7,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Category declaration"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Aircraft changes and operating instructions"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Review 28 editorial teaching presence, compared with FAA-S-ACS-10B printed page 7. Independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.E.K11",
+    "topic": "Optional components",
+    "printedPage": 7,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Optional components"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Advanced regulations self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.E.K12",
+    "topic": "Applicant-built or modified aircraft",
+    "printedPage": 7,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Applicant-built or modified aircraft"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Advanced regulations self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.E.K13",
+    "topic": "Compliance declaration",
+    "printedPage": 7,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Category declaration"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.E.K14",
+    "topic": "Eligible aircraft maintenance",
+    "printedPage": 7,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 13"
+      },
+      {
+        "file": "academy.js",
+        "locator": "chapter 15"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Maintenance for operations over people"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Review 29 direct teaching presence; independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.E.K15",
+    "topic": "Means of compliance",
+    "printedPage": 7,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Means versus declaration of compliance"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Advanced regulations self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.E.K16",
+    "topic": "Impact energy",
+    "printedPage": 7,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Category 2 eligibility"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Impact injury benchmarks"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Direct instruction in regulatory consolidation workshop and applied scenario. Editorial teaching-presence assessment, not independent approval or scored-question eligibility.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.E.K17",
+    "topic": "Exposed rotating parts",
+    "printedPage": 7,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Operations over people"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Category 2 eligibility"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.F.K1",
+    "topic": "Standard RID",
+    "printedPage": 8,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Loss of Standard Remote ID"
+      },
+      {
+        "file": "academy.js",
+        "locator": "chapter 16"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.F.K2",
+    "topic": "Alternative RID",
+    "printedPage": 8,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Remote ID"
+      },
+      {
+        "file": "academy.js",
+        "locator": "chapter 16"
+      }
+    ],
+    "mappedIds": [
+      "legacy:65",
+      "draft:REG-RID-002"
+    ],
+    "provisionalIds": [
+      "draft:REG-RID-002"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.F.K3",
+    "topic": "Research operations",
+    "printedPage": 8,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Research authorization"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Advanced regulations self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.F.K4",
+    "topic": "ADS-B Out",
+    "printedPage": 8,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "ADS-B Out versus Remote ID"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Advanced regulations self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.F.K5",
+    "topic": "Identification confirmation",
+    "printedPage": 8,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Foreign registered aircraft"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.F.K6",
+    "topic": "Broadcast message content",
+    "printedPage": 8,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 16"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Remote ID"
+      }
+    ],
+    "mappedIds": [
+      "legacy:63",
+      "legacy:385",
+      "draft:REG-RID-001"
+    ],
+    "provisionalIds": [
+      "legacy:63",
+      "draft:REG-RID-001"
+    ],
+    "supplemental": "Expanded direct instruction in the Regulations Academy during stabilization. Teaching-presence classification only; independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.I.F.K7",
+    "topic": "Product labeling",
+    "printedPage": 8,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Remote ID equipment labeling"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.II.A.K1",
+    "topic": "Airspace overview",
+    "printedPage": 9,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "airspace-lab.html",
+        "locator": "Airspace field guide"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.II.A.K1a",
+    "topic": "Class B",
+    "printedPage": 9,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "airspace-lab.html",
+        "locator": "Airspace field guide"
+      }
+    ],
+    "mappedIds": [
+      "legacy:17",
+      "legacy:324",
+      "legacy:359",
+      "draft:AIR-SHELF-001"
+    ],
+    "provisionalIds": [
+      "legacy:17"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.II.A.K1b",
+    "topic": "Class C",
+    "printedPage": 9,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "chart-training.html",
+        "locator": "Norfolk sectional challenge"
+      }
+    ],
+    "mappedIds": [
+      "legacy:18",
+      "draft:AIR-SYM-001",
+      "draft:AIR-SHELF-002"
+    ],
+    "provisionalIds": [
+      "legacy:18",
+      "draft:AIR-SHELF-002"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.II.A.K1c",
+    "topic": "Class D",
+    "printedPage": 9,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "chart-training.html",
+        "locator": "Norfolk sectional challenge"
+      }
+    ],
+    "mappedIds": [
+      "legacy:19",
+      "draft:AIR-SYM-002"
+    ],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.II.A.K1d",
+    "topic": "Class E",
+    "printedPage": 9,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "chart-training.html",
+        "locator": "Millville Municipal (MIV)"
+      },
+      {
+        "file": "academy.js",
+        "locator": "chapter 04"
+      }
+    ],
+    "mappedIds": [
+      "legacy:20",
+      "legacy:21",
+      "draft:AIR-SYM-003"
+    ],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.II.A.K1e",
+    "topic": "Class G",
+    "printedPage": 9,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "airspace-lab.html",
+        "locator": "Airspace field guide"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.II.A.K2",
+    "topic": "Special-use areas",
+    "printedPage": 9,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "chart-training.html",
+        "locator": "Special-use airspace field guide"
+      }
+    ],
+    "mappedIds": [
+      "legacy:28",
+      "legacy:364",
+      "draft:AIR-SUA-001",
+      "draft:AIR-SUA-003"
+    ],
+    "provisionalIds": [
+      "legacy:28",
+      "legacy:364",
+      "draft:AIR-SUA-001",
+      "draft:AIR-SUA-003"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.II.A.K3",
+    "topic": "Other airspace types",
+    "printedPage": 9,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "chart-training.html",
+        "locator": "Temporary restriction decision exercise"
+      },
+      {
+        "file": "chart-training.html",
+        "locator": "Special-use airspace field guide"
+      },
+      {
+        "file": "airspace-lab.html",
+        "locator": "Other airspace areas"
+      }
+    ],
+    "mappedIds": [
+      "legacy:26",
+      "draft:AIR-TFR-001",
+      "draft:AIR-TFR-002"
+    ],
+    "provisionalIds": [
+      "draft:AIR-TFR-001",
+      "draft:AIR-TFR-002"
+    ],
+    "supplemental": "Review 28 editorial teaching presence, compared with FAA-S-ACS-10B printed page 9. Independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.II.A.K4",
+    "topic": "ATC and national airspace",
+    "printedPage": 9,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "airspace-lab.html",
+        "locator": "Remember these distinctions"
+      },
+      {
+        "file": "airspace-lab.html",
+        "locator": "ATC and the National Airspace System"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Direct instructional coverage and applied example located in Airspace Academy; editorial teaching-presence assessment only. Independent review and scored eligibility unchanged.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.II.B.K1",
+    "topic": "Weather minima",
+    "printedPage": 10,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "weather-lab.html",
+        "locator": "Explore cloud clearance"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.II.B.K2",
+    "topic": "ATC approval and limits",
+    "printedPage": 10,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "chart-training.html",
+        "locator": "Authorization decision workshop"
+      }
+    ],
+    "mappedIds": [
+      "legacy:330",
+      "legacy:352",
+      "legacy:24",
+      "legacy:25",
+      "legacy:29",
+      "draft:AIR-AUTH-001",
+      "draft:AIR-CLASS-001",
+      "draft:REG-NIGHT-002",
+      "draft:AIR-E-001",
+      "draft:AIR-E-002",
+      "draft:AIR-GRID-001",
+      "draft:AIR-GRID-002",
+      "draft:AIR-AUTH-002",
+      "draft:AIR-AUTH-003",
+      "draft:AIR-AUTH-004",
+      "draft:AIR-AUTH-005"
+    ],
+    "provisionalIds": [
+      "legacy:330",
+      "legacy:352",
+      "legacy:24",
+      "legacy:25",
+      "legacy:29",
+      "draft:AIR-AUTH-001",
+      "draft:AIR-CLASS-001",
+      "draft:REG-NIGHT-002",
+      "draft:AIR-E-001",
+      "draft:AIR-E-002",
+      "draft:AIR-GRID-001",
+      "draft:AIR-GRID-002",
+      "draft:AIR-AUTH-002",
+      "draft:AIR-AUTH-003",
+      "draft:AIR-AUTH-004",
+      "draft:AIR-AUTH-005"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.II.B.K3",
+    "topic": "Airport vicinity",
+    "printedPage": 10,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 05"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Listen, interpret, maintain awareness"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.II.B.K4",
+    "topic": "Flight hazards",
+    "printedPage": 10,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 13"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Field mission risk decisions"
+      },
+      {
+        "file": "airspace-lab.html",
+        "locator": "Flight hazards and accident prevention"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Review 28 editorial teaching presence, compared with FAA-S-ACS-10B printed page 10. Independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.II.B.K4a",
+    "topic": "Accident causes",
+    "printedPage": 10,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Decision framework"
+      },
+      {
+        "file": "airspace-lab.html",
+        "locator": "Flight hazards and accident prevention"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Direct instructional coverage and applied example located in Airspace Academy; editorial teaching-presence assessment only. Independent review and scored eligibility unchanged.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.II.B.K4b",
+    "topic": "Unmanned balloon hazards",
+    "printedPage": 10,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "airspace-lab.html",
+        "locator": "Unmanned balloon hazards"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Direct instruction and unscored practice compared with FAA-S-ACS-10B printed pages 10, 16 and 18 and relevant FAA AIM, PackSafe or OSHA guidance on December 7, 2026. Teaching presence only; independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.II.B.K4c",
+    "topic": "Airborne aircraft emergency inspection",
+    "printedPage": 10,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "airspace-lab.html",
+        "locator": "Airborne aircraft emergency inspection"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Direct instructional coverage and applied example located in Airspace Academy; editorial teaching-presence assessment only. Independent review and scored eligibility unchanged.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.II.B.K4d",
+    "topic": "Precipitation static",
+    "printedPage": 10,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "airspace-lab.html",
+        "locator": "Precipitation static"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Direct instruction and unscored practice compared with FAA-S-ACS-10B printed pages 10, 16 and 18 and relevant FAA AIM, PackSafe or OSHA guidance on December 7, 2026. Teaching presence only; independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.II.B.K4e",
+    "topic": "Laser hazard reporting",
+    "printedPage": 10,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "airspace-lab.html",
+        "locator": "Laser hazard reporting"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Review 28 editorial teaching presence, compared with FAA-S-ACS-10B printed page 10. Independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.II.B.K4f",
+    "topic": "Thermal plumes",
+    "printedPage": 10,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "airspace-lab.html",
+        "locator": "Thermal plumes"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Direct instruction and unscored practice compared with FAA-S-ACS-10B printed pages 10, 16 and 18 and relevant FAA AIM, PackSafe or OSHA guidance on December 7, 2026. Teaching presence only; independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.II.B.K4g",
+    "topic": "Wires",
+    "printedPage": 10,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 14"
+      },
+      {
+        "file": "airspace-lab.html",
+        "locator": "Wires and structure lighting"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Direct instructional coverage and applied example located in Airspace Academy; editorial teaching-presence assessment only. Independent review and scored eligibility unchanged.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.II.B.K5",
+    "topic": "NOTAM retrieval",
+    "printedPage": 10,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "lessons.js",
+        "locator": "chapter 03"
+      },
+      {
+        "file": "chart-training.html",
+        "locator": "Temporary restriction decision exercise"
+      },
+      {
+        "file": "airspace-lab.html",
+        "locator": "NOTAM retrieval and interpretation"
+      }
+    ],
+    "mappedIds": [
+      "legacy:27",
+      "draft:AIR-SUA-004"
+    ],
+    "provisionalIds": [
+      "draft:AIR-SUA-004"
+    ],
+    "supplemental": "Direct instructional coverage and applied example located in Airspace Academy; editorial teaching-presence assessment only. Independent review and scored eligibility unchanged.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.II.B.K6",
+    "topic": "Night operator equipment",
+    "printedPage": 10,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 14"
+      },
+      {
+        "file": "airspace-lab.html",
+        "locator": "Night operator equipment"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Direct instructional coverage and applied example located in Airspace Academy; editorial teaching-presence assessment only. Independent review and scored eligibility unchanged.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.II.B.K7",
+    "topic": "Structure lighting",
+    "printedPage": 10,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 14"
+      },
+      {
+        "file": "airspace-lab.html",
+        "locator": "Wires and structure lighting"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Direct instructional coverage and applied example located in Airspace Academy; editorial teaching-presence assessment only. Independent review and scored eligibility unchanged.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.II.B.K8",
+    "topic": "Unlit ground hazards",
+    "printedPage": 10,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 14"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.II.B.K9",
+    "topic": "Crewed aircraft lights",
+    "printedPage": 10,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "airspace-lab.html",
+        "locator": "Crewed aircraft lighting"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Direct instructional coverage and applied example located in Airspace Academy; editorial teaching-presence assessment only. Independent review and scored eligibility unchanged.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.II.B.K10",
+    "topic": "Drone lighting",
+    "printedPage": 10,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Night operations"
+      },
+      {
+        "file": "regulations-lab.html",
+        "locator": "Civil twilight"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.III.A.K1",
+    "topic": "Online briefing resources",
+    "printedPage": 11,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "weather-lab.html",
+        "locator": "Forecasts and hazards"
+      },
+      {
+        "file": "weather-lab.html",
+        "locator": "A complete weather briefing"
+      }
+    ],
+    "mappedIds": [
+      "legacy:374"
+    ],
+    "provisionalIds": [],
+    "supplemental": "Advanced weather self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.III.A.K2",
+    "topic": "METAR",
+    "printedPage": 11,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "weather-lab.html",
+        "locator": "Decode a METAR"
+      }
+    ],
+    "mappedIds": [
+      "legacy:30",
+      "legacy:31",
+      "legacy:32",
+      "legacy:33",
+      "legacy:34",
+      "legacy:35",
+      "legacy:38",
+      "legacy:41",
+      "legacy:42",
+      "legacy:109",
+      "legacy:325",
+      "legacy:370",
+      "draft:WX-WIND-001",
+      "draft:WX-CEIL-001"
+    ],
+    "provisionalIds": [
+      "legacy:30",
+      "legacy:31",
+      "legacy:32",
+      "legacy:38",
+      "legacy:109",
+      "legacy:325"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.III.A.K3",
+    "topic": "TAF",
+    "printedPage": 11,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "weather-lab.html",
+        "locator": "Forecast interpretation workshop"
+      }
+    ],
+    "mappedIds": [
+      "legacy:37",
+      "legacy:108",
+      "legacy:367",
+      "legacy:368",
+      "draft:WX-TAF-001"
+    ],
+    "provisionalIds": [
+      "legacy:108",
+      "legacy:367"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.III.A.K4",
+    "topic": "Weather maps",
+    "printedPage": 11,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "weather-lab.html",
+        "locator": "Weather chart interpretation"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Advanced weather self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.III.A.K5",
+    "topic": "ASOS and AWOS",
+    "printedPage": 11,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "chart-training.html",
+        "locator": "Millville: weather and airspace"
+      },
+      {
+        "file": "weather-lab.html",
+        "locator": "ASOS and AWOS"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Advanced weather self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.III.B.K1",
+    "topic": "Weather effects",
+    "printedPage": 12,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "weather-lab.html",
+        "locator": "Weather hazards and mission decisions"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.III.B.K1a",
+    "topic": "Density altitude",
+    "printedPage": 12,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "weather-lab.html",
+        "locator": "Density altitude"
+      },
+      {
+        "file": "performance-lab.html",
+        "locator": "Density altitude"
+      }
+    ],
+    "mappedIds": [
+      "legacy:40",
+      "legacy:110",
+      "legacy:328",
+      "legacy:376",
+      "draft:WX-DA-001",
+      "draft:PER-DA-001"
+    ],
+    "provisionalIds": [
+      "legacy:40"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.III.B.K1b",
+    "topic": "Wind and currents",
+    "printedPage": 12,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "performance-lab.html",
+        "locator": "Wind and return time"
+      }
+    ],
+    "mappedIds": [
+      "legacy:50",
+      "legacy:377",
+      "draft:PER-WIND-001"
+    ],
+    "provisionalIds": [
+      "legacy:50",
+      "legacy:377",
+      "draft:PER-WIND-001"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.III.B.K1c",
+    "topic": "Stability and atmospheric conditions",
+    "printedPage": 12,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 06"
+      },
+      {
+        "file": "weather-lab.html",
+        "locator": "Temperature and dew point"
+      },
+      {
+        "file": "weather-lab.html",
+        "locator": "Stability, pressure and temperature"
+      }
+    ],
+    "mappedIds": [
+      "legacy:48"
+    ],
+    "provisionalIds": [
+      "legacy:48"
+    ],
+    "supplemental": "Advanced weather self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.III.B.K1d",
+    "topic": "Fronts and air masses",
+    "printedPage": 12,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 06"
+      },
+      {
+        "file": "weather-lab.html",
+        "locator": "Air masses and frontal boundaries"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Advanced weather self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.III.B.K1e",
+    "topic": "Convective storms and microbursts",
+    "printedPage": 12,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "weather-lab.html",
+        "locator": "Weather hazards and mission decisions"
+      }
+    ],
+    "mappedIds": [
+      "legacy:39",
+      "legacy:372"
+    ],
+    "provisionalIds": [
+      "legacy:39",
+      "legacy:372"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.III.B.K1f",
+    "topic": "Tornadoes",
+    "printedPage": 12,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "weather-lab.html",
+        "locator": "Tornado watches and warnings"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Advanced weather self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.III.B.K1g",
+    "topic": "Icing",
+    "printedPage": 12,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "weather-lab.html",
+        "locator": "Forecasts and hazards"
+      },
+      {
+        "file": "weather-lab.html",
+        "locator": "Icing and freezing precipitation"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Advanced weather self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.III.B.K1h",
+    "topic": "Hail",
+    "printedPage": 12,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "weather-lab.html",
+        "locator": "Hail and thunderstorm damage"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Advanced weather self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.III.B.K1i",
+    "topic": "Fog",
+    "printedPage": 12,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "lessons.js",
+        "locator": "chapter 06"
+      },
+      {
+        "file": "weather-lab.html",
+        "locator": "Coastal fog"
+      }
+    ],
+    "mappedIds": [
+      "legacy:36",
+      "legacy:371"
+    ],
+    "provisionalIds": [
+      "legacy:36",
+      "legacy:371"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.III.B.K1j",
+    "topic": "Ceiling and visibility",
+    "printedPage": 12,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "weather-lab.html",
+        "locator": "Explore cloud clearance"
+      },
+      {
+        "file": "illustrated-lessons.html",
+        "locator": "Reported cloud ceilings"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.III.B.K1k",
+    "topic": "Lightning",
+    "printedPage": 12,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "lessons.js",
+        "locator": "chapter 06"
+      },
+      {
+        "file": "weather-lab.html",
+        "locator": "Lightning and crew safety"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Advanced weather self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.IV.A.K1",
+    "topic": "Loading and performance",
+    "printedPage": 13,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "performance-lab.html",
+        "locator": "Weight and balance"
+      }
+    ],
+    "mappedIds": [
+      "legacy:46",
+      "legacy:47",
+      "legacy:379"
+    ],
+    "provisionalIds": [
+      "legacy:46"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.IV.A.K1a",
+    "topic": "Loading changes",
+    "printedPage": 13,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "performance-lab.html",
+        "locator": "Survey payloads"
+      }
+    ],
+    "mappedIds": [
+      "legacy:44"
+    ],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.IV.A.K1b",
+    "topic": "CG and stability",
+    "printedPage": 13,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "performance-lab.html",
+        "locator": "Weight and balance"
+      }
+    ],
+    "mappedIds": [
+      "legacy:45",
+      "legacy:375",
+      "draft:PER-CG-001"
+    ],
+    "provisionalIds": [
+      "legacy:45",
+      "legacy:375"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.IV.A.K2",
+    "topic": "Performance data calculations",
+    "printedPage": 13,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "performance-lab.html",
+        "locator": "Worked mapping mission"
+      },
+      {
+        "file": "performance-lab.html",
+        "locator": "Using aircraft performance data"
+      }
+    ],
+    "mappedIds": [
+      "legacy:49"
+    ],
+    "provisionalIds": [
+      "legacy:49"
+    ],
+    "supplemental": "Direct instruction and applied scenario in existing workshop. Editorial teaching-presence reconciliation; independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.A.K1",
+    "topic": "Tower operating status",
+    "printedPage": 14,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Listen, interpret, maintain awareness"
+      },
+      {
+        "file": "chart-training.html",
+        "locator": "Grand Canyon National Park (GCN)"
+      }
+    ],
+    "mappedIds": [
+      "draft:OPS-TOWER-001"
+    ],
+    "provisionalIds": [
+      "draft:OPS-TOWER-001"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.A.K2",
+    "topic": "CTAF monitoring",
+    "printedPage": 14,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Listen, interpret, maintain awareness"
+      }
+    ],
+    "mappedIds": [
+      "legacy:342",
+      "draft:OPS-CTAF-001",
+      "draft:OPS-RADIO-001",
+      "draft:OPS-RADIO-002"
+    ],
+    "provisionalIds": [
+      "draft:OPS-CTAF-001",
+      "draft:OPS-RADIO-001",
+      "draft:OPS-RADIO-002"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.A.K3",
+    "topic": "Traffic self-announcements",
+    "printedPage": 14,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Traffic call (simulated)"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.A.K4",
+    "topic": "UNICOM",
+    "printedPage": 14,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "UNICOM and advisory frequencies"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Advanced airport/radio self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.A.K5",
+    "topic": "ATIS",
+    "printedPage": 14,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "chart-training.html",
+        "locator": "Grand Canyon: distinguish airport frequencies"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "ATIS information codes"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Advanced airport/radio self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.A.K6",
+    "topic": "Aircraft identifiers",
+    "printedPage": 14,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Aircraft call signs and registrations"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Advanced airport/radio self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.A.K7",
+    "topic": "Phonetic alphabet",
+    "printedPage": 14,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "ICAO phonetic alphabet"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Advanced airport/radio self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.A.K8",
+    "topic": "Radio numerical phraseology",
+    "printedPage": 14,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Altitude, direction, speed and time"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Advanced airport/radio self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.B.K1",
+    "topic": "Airport types",
+    "printedPage": 15,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 05"
+      },
+      {
+        "file": "airspace-lab.html",
+        "locator": "Airspace field guide"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Airport and landing facility types"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Advanced airport/radio self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.B.K2",
+    "topic": "Interpreting tower communications",
+    "printedPage": 15,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Listen, interpret, maintain awareness"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Interpret tower communications"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Advanced airport/radio self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.B.K3",
+    "topic": "Runway signs and markings",
+    "printedPage": 15,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 05"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Runway markings and signs"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Advanced airport/radio self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.B.K4",
+    "topic": "Traffic patterns",
+    "printedPage": 15,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 05"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Traffic call (simulated)"
+      }
+    ],
+    "mappedIds": [
+      "draft:OPS-PATTERN-001",
+      "draft:OPS-PATTERN-002"
+    ],
+    "provisionalIds": [
+      "draft:OPS-PATTERN-001",
+      "draft:OPS-PATTERN-002"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.B.K5",
+    "topic": "Airport security areas",
+    "printedPage": 15,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Airport security identification areas"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Advanced airport/radio self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.B.K6",
+    "topic": "Airport data sources",
+    "printedPage": 15,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "chart-training.html",
+        "locator": "Official chart workflow"
+      },
+      {
+        "file": "chart-training.html",
+        "locator": "Airport information block"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.B.K6a",
+    "topic": "Aeronautical charts",
+    "printedPage": 15,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "chart-training.html",
+        "locator": "Norfolk sectional challenge"
+      }
+    ],
+    "mappedIds": [
+      "legacy:360",
+      "legacy:361",
+      "legacy:362",
+      "draft:AIR-MEF-001",
+      "draft:AIR-MEF-002",
+      "draft:AIR-MEF-003",
+      "draft:AIR-OBS-001",
+      "draft:AIR-OBS-002",
+      "draft:AIR-CT-001"
+    ],
+    "provisionalIds": [
+      "draft:AIR-OBS-002"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.B.K6b",
+    "topic": "Chart Supplements",
+    "printedPage": 15,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "chart-training.html",
+        "locator": "Airport information block"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Read a Chart Supplement"
+      }
+    ],
+    "mappedIds": [
+      "draft:AIR-CS-001"
+    ],
+    "provisionalIds": [
+      "draft:AIR-CS-001"
+    ],
+    "supplemental": "Advanced airport/radio self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.B.K7",
+    "topic": "Wildlife and collision reporting",
+    "printedPage": 15,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Wildlife hazards and strike reports"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Advanced airport/radio self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.B.K8",
+    "topic": "Airport and seaplane lighting",
+    "printedPage": 15,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Airport and seaplane lighting"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Advanced airport/radio self-check (unscored)",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.C.K1",
+    "topic": "Emergency planning",
+    "printedPage": 16,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Emergency response principles"
+      },
+      {
+        "file": "academy.js",
+        "locator": "chapter 10"
+      }
+    ],
+    "mappedIds": [
+      "legacy:68",
+      "legacy:96",
+      "legacy:345",
+      "draft:OPS-ABORT-001"
+    ],
+    "provisionalIds": [
+      "legacy:68",
+      "legacy:96",
+      "legacy:345",
+      "draft:OPS-ABORT-001"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.C.K2",
+    "topic": "Lithium battery hazards",
+    "printedPage": 16,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "performance-lab.html",
+        "locator": "Battery and payload planning"
+      },
+      {
+        "file": "academy.js",
+        "locator": "chapter 13"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Lithium battery hazards"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Review 28 editorial teaching presence, compared with FAA-S-ACS-10B printed page 16. Independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.C.K2a",
+    "topic": "Battery transport",
+    "printedPage": 16,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Battery transportation"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Direct instruction and unscored practice compared with FAA-S-ACS-10B printed pages 10, 16 and 18 and relevant FAA AIM, PackSafe or OSHA guidance on December 7, 2026. Teaching presence only; independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.C.K2b",
+    "topic": "Battery charging",
+    "printedPage": 16,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "performance-lab.html",
+        "locator": "Cold batteries"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Battery charging"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Compared ACS printed p.16 and USFA battery fire safety guidance with existing charging/fire scenarios. Direct instructional presence; independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.C.K2c",
+    "topic": "Battery use",
+    "printedPage": 16,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "performance-lab.html",
+        "locator": "Battery and payload planning"
+      }
+    ],
+    "mappedIds": [
+      "legacy:95"
+    ],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.C.K2d",
+    "topic": "Battery fire",
+    "printedPage": 16,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Battery fire"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Compared ACS printed p.16 and USFA battery fire safety guidance with existing charging/fire scenarios. Direct instructional presence; independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.C.K3",
+    "topic": "Lost link and flyaway",
+    "printedPage": 16,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Lost control link"
+      }
+    ],
+    "mappedIds": [
+      "legacy:61",
+      "draft:OPS-LOST-001"
+    ],
+    "provisionalIds": [
+      "legacy:61",
+      "draft:OPS-LOST-001"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.C.K4",
+    "topic": "GPS loss",
+    "printedPage": 16,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 10"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "GPS loss"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Direct instruction and applied scenario in existing workshop. Editorial teaching-presence reconciliation; independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.C.K5",
+    "topic": "Frequency limitations",
+    "printedPage": 16,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Radio frequency limitations"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Review 28 editorial teaching presence, compared with FAA-S-ACS-10B printed page 16. Independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.C.K6",
+    "topic": "Emergency procedures over people",
+    "printedPage": 16,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Unexpected people or vehicles"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Emergencies over people"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Direct instruction and applied scenario in existing workshop. Editorial teaching-presence reconciliation; independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.C.K7",
+    "topic": "Night emergency procedures",
+    "printedPage": 16,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 14"
+      },
+      {
+        "file": "academy.js",
+        "locator": "chapter 10"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Night emergencies"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Direct instruction and applied scenario in existing workshop. Editorial teaching-presence reconciliation; independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.D.K1",
+    "topic": "Decision-making",
+    "printedPage": 17,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Decision framework"
+      }
+    ],
+    "mappedIds": [
+      "legacy:94"
+    ],
+    "provisionalIds": [
+      "legacy:94"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.D.K1a",
+    "topic": "Crew communication",
+    "printedPage": 17,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 12"
+      }
+    ],
+    "mappedIds": [
+      "legacy:97",
+      "legacy:334"
+    ],
+    "provisionalIds": [
+      "legacy:97",
+      "legacy:334"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.D.K1b",
+    "topic": "Task management",
+    "printedPage": 17,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Survey quality versus flight safety"
+      }
+    ],
+    "mappedIds": [
+      "legacy:69"
+    ],
+    "provisionalIds": [
+      "legacy:69"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.D.K2",
+    "topic": "Crew resource management",
+    "printedPage": 17,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Decision framework"
+      },
+      {
+        "file": "academy.js",
+        "locator": "chapter 12"
+      }
+    ],
+    "mappedIds": [
+      "legacy:56",
+      "draft:OPS-CRM-001"
+    ],
+    "provisionalIds": [
+      "legacy:56",
+      "draft:OPS-CRM-001"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.D.K3",
+    "topic": "Situational awareness",
+    "printedPage": 17,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Listen, interpret, maintain awareness"
+      }
+    ],
+    "mappedIds": [
+      "legacy:350"
+    ],
+    "provisionalIds": [
+      "legacy:350"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.D.K4",
+    "topic": "Hazardous attitudes",
+    "printedPage": 17,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Recognize hazardous attitudes"
+      }
+    ],
+    "mappedIds": [
+      "legacy:57",
+      "legacy:58",
+      "legacy:59",
+      "legacy:337",
+      "legacy:339",
+      "legacy:383",
+      "draft:OPS-ATT-001",
+      "draft:OPS-ATT-002",
+      "draft:OPS-ATT-003"
+    ],
+    "provisionalIds": [
+      "legacy:57",
+      "legacy:58",
+      "legacy:59",
+      "legacy:337",
+      "legacy:339",
+      "legacy:383",
+      "draft:OPS-ATT-001",
+      "draft:OPS-ATT-002",
+      "draft:OPS-ATT-003"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.D.K5",
+    "topic": "Risk assessment",
+    "printedPage": 17,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "illustrated-lessons.html",
+        "locator": "Aeronautical decision-making"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Field mission risk decisions"
+      }
+    ],
+    "mappedIds": [
+      "legacy:320",
+      "legacy:347",
+      "legacy:348",
+      "legacy:382",
+      "legacy:378",
+      "draft:PER-RESERVE-001",
+      "draft:OPS-PAVE-001"
+    ],
+    "provisionalIds": [
+      "legacy:320",
+      "legacy:348",
+      "legacy:382",
+      "legacy:378",
+      "draft:PER-RESERVE-001",
+      "draft:OPS-PAVE-001"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.E.K1",
+    "topic": "Heat illness and hydration",
+    "printedPage": 18,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Heat illness and hydration"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Direct instruction and unscored practice compared with FAA-S-ACS-10B printed pages 10, 16 and 18 and relevant FAA AIM, PackSafe or OSHA guidance on December 7, 2026. Teaching presence only; independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.E.K2",
+    "topic": "Drugs and alcohol",
+    "printedPage": 18,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Alcohol and crew fitness"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.E.K3",
+    "topic": "Medication",
+    "printedPage": 18,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Personal fitness and hazardous attitudes"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Medication and fitness"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Direct instruction and unscored practice compared with FAA-S-ACS-10B printed pages 10, 16 and 18 and relevant FAA AIM, PackSafe or OSHA guidance on December 7, 2026. Teaching presence only; independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.E.K4",
+    "topic": "Hyperventilation",
+    "printedPage": 18,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Hyperventilation"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Direct instruction and unscored practice compared with FAA-S-ACS-10B printed pages 10, 16 and 18 and relevant FAA AIM, PackSafe or OSHA guidance on December 7, 2026. Teaching presence only; independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.E.K5",
+    "topic": "Stress and fatigue",
+    "printedPage": 18,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 11"
+      },
+      {
+        "file": "lessons.js",
+        "locator": "chapter 11"
+      }
+    ],
+    "mappedIds": [
+      "legacy:70",
+      "draft:OPS-FATIGUE-001"
+    ],
+    "provisionalIds": [
+      "legacy:70",
+      "draft:OPS-FATIGUE-001"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.E.K6",
+    "topic": "Vision factors",
+    "printedPage": 18,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 14"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Effective visual scanning"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Direct instruction and unscored practice compared with FAA-S-ACS-10B printed pages 10, 16 and 18 and relevant FAA AIM, PackSafe or OSHA guidance on December 7, 2026. Teaching presence only; independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.E.K7",
+    "topic": "Flight fitness",
+    "printedPage": 18,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Personal fitness and hazardous attitudes"
+      }
+    ],
+    "mappedIds": [
+      "draft:OPS-IMSAFE-001"
+    ],
+    "provisionalIds": [
+      "draft:OPS-IMSAFE-001"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.E.K8",
+    "topic": "Night physiology",
+    "printedPage": 18,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 14"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Night vision and dark adaptation"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Direct instruction and unscored practice compared with FAA-S-ACS-10B printed pages 10, 16 and 18 and relevant FAA AIM, PackSafe or OSHA guidance on December 7, 2026. Teaching presence only; independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.E.K9",
+    "topic": "Night illusions",
+    "printedPage": 18,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "lessons.js",
+        "locator": "chapter 14"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Night visual illusions"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Direct instruction and unscored practice compared with FAA-S-ACS-10B printed pages 10, 16 and 18 and relevant FAA AIM, PackSafe or OSHA guidance on December 7, 2026. Teaching presence only; independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.F.K1",
+    "topic": "Maintenance",
+    "printedPage": 19,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 13"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Preflight defect investigation"
+      }
+    ],
+    "mappedIds": [
+      "legacy:381"
+    ],
+    "provisionalIds": [
+      "legacy:381"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.F.K2",
+    "topic": "Preflight inspection",
+    "printedPage": 19,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 13"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Preflight defect investigation"
+      }
+    ],
+    "mappedIds": [
+      "draft:OPS-INSPECT-001",
+      "draft:OPS-PREFLIGHT-001"
+    ],
+    "provisionalIds": [
+      "draft:OPS-INSPECT-001",
+      "draft:OPS-PREFLIGHT-001"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.F.K3",
+    "topic": "Failure mitigation",
+    "printedPage": 19,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Preflight defect investigation"
+      },
+      {
+        "file": "academy.js",
+        "locator": "chapter 13"
+      }
+    ],
+    "mappedIds": [
+      "legacy:344"
+    ],
+    "provisionalIds": [
+      "legacy:344"
+    ],
+    "supplemental": null,
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.F.K4",
+    "topic": "Maintenance records",
+    "printedPage": 19,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Preflight defect investigation"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Maintenance records"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Compared ACS printed p.19 and AC 107-2A §7.3.5 (printed 7-4) with Maintenance records lesson. Direct recordkeeping instruction; independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.F.K5",
+    "topic": "Maintenance personnel",
+    "printedPage": 19,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "operations-lab.html",
+        "locator": "Maintenance personnel and return to service"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Direct instruction and applied scenario in existing workshop. Editorial teaching-presence reconciliation; independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.F.K6",
+    "topic": "Night inspection",
+    "printedPage": 19,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "academy.js",
+        "locator": "chapter 14"
+      },
+      {
+        "file": "academy.js",
+        "locator": "chapter 13"
+      },
+      {
+        "file": "operations-lab.html",
+        "locator": "Night inspection and lighting"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": "Direct instruction and applied scenario in existing workshop. Editorial teaching-presence reconciliation; independent approval pending.",
+    "independentApproval": "pending"
+  },
+  {
+    "code": "UA.V.F.K7",
+    "topic": "Category 2 and 3 declaration",
+    "printedPage": 19,
+    "status": "explicit-treatment",
+    "evidence": [
+      {
+        "file": "regulations-lab.html",
+        "locator": "Category declaration"
+      }
+    ],
+    "mappedIds": [],
+    "provisionalIds": [],
+    "supplemental": null,
+    "independentApproval": "pending"
+  }
+]

@@ -5,7 +5,7 @@
   <p><strong>Learn aviation. Build confidence. Prepare for takeoff.</strong></p>
   <p>An independent, interactive ground school for aspiring FAA-certified remote pilots.</p>
 
-  <img src="https://img.shields.io/badge/version-3.0-0891b2" alt="Version 3.0">
+  <img src="https://img.shields.io/badge/version-4.0-0891b2" alt="Version 4.0">
   <img src="https://img.shields.io/badge/platform-Web%20%7C%20PWA-334155" alt="Web and PWA">
   <img src="https://img.shields.io/badge/training-FAA%20Part%20107-334155" alt="FAA Part 107 training">
 
@@ -20,22 +20,40 @@ Part 107 Flight School is a browser-based learning platform designed to make pre
 
 Rather than relying solely on memorization, the application combines aviation theory, worked examples, interactive diagrams, practice questions, and performance tracking. A separate professional surveying academy introduces the connection between unmanned aircraft operations and geospatial data collection.
 
+## What's new in v4.0
+
+**Release candidate:** this branch is under final validation. The public launch link may still serve v3.0 until the reviewed release is deployed.
+
+- Eight interactive academy pages, including regulations, chart interpretation, weather, aircraft performance, flight operations, calculations, and illustrated lessons.
+- Initial editorial audit of all 390 original questions, with 183 improved stems or explanations; all legacy IDs and correct-answer keys preserved.
+- 99 reconstructed source-linked draft questions with individual review records and scheduled recall practice.
+- 65-item timed standard practice exams, with 60 scored and five unscored items, answer revisiting, flagging and local recovery.
+- Experimental curated exam: 229 candidate entries grouped into 134 editorial concepts, with distinct concept groups per exam. Completed preview results do not change learning history.
+- Complete version 3 progress backups, a daily review target, and a consistent responsive academy theme with direct navigation between all eight academies.
+- Mission Control recommends the next study action based on existing local progress and review schedules.
+- Exam Center includes a timer warning, flagged-question markers, scored study-topic summaries and answer review filters.
+- Expanded emergency, physiology, maintenance and aviation hazard workshops; all 176 ACS knowledge-element labels have identified instructional material (176 explicit, zero partial or unlocated). Independent educational approval remains outstanding.
+
+See [release notes](docs/V4_RELEASE_NOTES.md) and the [ACS knowledge-element inventory](docs/ACS_KNOWLEDGE_COVERAGE_MATRIX.md) for limitations.
+
 ## Training system
 
 | Module | What it offers |
 | --- | --- |
-| Mission Control | Dashboard with question coverage, chapter completion, and training progress |
+| Mission Control | Dashboard with study recommendations, daily review targets, question coverage and chapter completion |
 | Ground School | 16 chapters with worked scenarios, illustrations, and official references |
 | Visual Lab | Airspace diagrams, chart interpretation, METAR and TAF decoding, altitude calculations, and weather exercises |
 | Practice | Randomized topic-based questions with immediate explanations |
 | Flashcards | Active recall with answers and explanations |
-| Exam Center | 60-question, 120-minute simulated exam; shorter practice sessions |
+| Exam Center | 65-item, 120-minute practice exam, navigation, flags, local recovery, scored subject summaries, answer filters and experimental curated preview |
 | Adaptive Review | Practice focused on questions not yet answered correctly |
 | Missed & Saved | Review incorrect answers and bookmarked questions |
 | Analytics | Subject-level performance and recent simulated exam results |
 | Study Plan | Seven-day structured training checklist |
 | Survey Academy | Introductory professional drone mapping and surveying workflows |
-| Backup | Export and restore question-level progress as JSON |
+| Intelligent Study | Source-linked spaced review, daily targets and recall history |
+| Interactive Academies | Eight interactive workshops and illustrated lessons |
+| Backup | Export and restore completed study progress, bookmarks, history, and review as JSON |
 
 ## Exam preparation
 
@@ -47,9 +65,9 @@ The question bank covers five core subject areas:
 - **Performance:** aircraft loading, flight principles, and environmental effects.
 - **Operations:** airport procedures, emergencies, risk management, and safe flight practices.
 
-Full simulated exams use approximate topic weighting, randomized questions and answer choices, deferred feedback, and a detailed answer review. A 70% score is used as the simulator's passing threshold; the application recommends aiming for 85–90% on fresh practice exams.
+The [PSI UAG bulletin](https://media.psiexams.com/faa/UAG_Information_Bulletin.pdf) effective September 29, 2025 lists 60 scored questions plus five unscored validation questions, 120 minutes, and a 70% passing score. Its ACS-area weights are regulations 48%, airspace 20%, weather 5%, loading/performance 2%, and operations 25%. Flight School uses rounded study-topic quotas of 29/12/3/1/15, randomized question and answer orders, deferred feedback, and detailed answer review. Our study-topic labels are not fully cross-mapped to those official ACS areas, so neither exam is an official-equivalent simulation. The experimental curated preview uses source-reviewed draft content, and does not save completed results. The application recommends aiming for 85–90% on fresh practice exams as a study target.
 
-Practice scores and last-answer mastery are learning indicators, not guarantees of FAA exam performance.
+Practice scores and last-answer accuracy are learning indicators, not guarantees of FAA exam performance. Use the official PSI sample test alongside Flight School. The FAA November 2026 advisory confirms additional embedded UAG images began October 26, 2026; a date for removing printed testing supplements has not been set.
 
 ## Visual learning lab
 
@@ -87,7 +105,7 @@ Open the [Flight School website](https://hjs757.github.io/part107-flight-school/
 
 The project includes a Progressive Web App (PWA) manifest and service worker. On supported browsers, use the install or Add to Home Screen option. On iPhone, open the site in Safari and use Share → Add to Home Screen.
 
-After successful initial caching, core training content can work offline. External FAA resources and charts still require internet access.
+After successful initial caching, core training content can work offline. Embedded training chart excerpts and weather graphics are cached; external FAA resources and full chart downloads still require internet access.
 
 ### Run locally
 
@@ -109,6 +127,15 @@ part107-flight-school/
 ├── bank.js          # Practice question bank and explanations
 ├── lessons.js       # Ground school lesson content
 ├── academy.js       # Expanded chapters and surveying material
+├── curriculum-v4.js # Source-linked draft practice
+├── study-review.js # Scheduled review policy
+├── legacy-audit.js  # Editorial legacy classifications
+├── curated-concepts.js # Cross-bank concept groups
+├── curated-exam.js # Experimental selection engine
+├── exam-recovery.js # Local session validation
+├── *-lab.html      # Interactive academy pages
+├── docs/           # Source reviews and release documentation
+├── tests/          # Playwright browser regression suite
 ├── manifest.json    # PWA configuration
 ├── sw.js            # Offline asset caching
 ├── icon.svg         # Vector application icon
@@ -122,7 +149,7 @@ part107-flight-school/
 
 Training progress, bookmarks, chapter completion, study-plan checkmarks, and exam history are stored locally in the browser. The application does not require an account or a server-side progress database.
 
-Progress is device- and browser-specific. Clearing site data can erase it. The current backup tool exports and restores question-level progress only; it does not include bookmarks, chapter completion, study-plan checkmarks, or exam history.
+Progress is device- and browser-specific. Clearing site data can erase it. Version 3 backups include legacy question progress, bookmarks, chapter completion, study-plan checkmarks, exam history, scheduled review and daily target. Earlier backup formats are supported. An active exam can be recovered in the same browser if storage is available; its timer continues while away. Active exams are not included in portable backups, and storage writes across simultaneous tabs are not fully transactional.
 
 ## Official resources
 
@@ -140,7 +167,7 @@ Progress is device- and browser-specific. Clearing site data can erase it. The c
 
 ## Development direction
 
-Potential future improvements include expanded scenario-based questions, more chart-reading exercises, enhanced performance analytics, more comprehensive progress backups, and deeper surveying and photogrammetry lessons.
+The v4.0 release candidate is feature-frozen. Verified browser QA checkpoint: [run 47974647702](https://github.com/hjs757/part107-flight-school/actions/runs/47966755416), 236 passed, four skipped, zero failures. Final keyboard and screenshot checks, physical-device testing, independent educational review and branch protection verification remain outstanding. More extensive curriculum and surveying enhancements are deferred; the curated examination remains experimental.
 
 Feedback and correction reports are welcome through [GitHub Issues](https://github.com/hjs757/part107-flight-school/issues). When reporting a training-content issue, include the question or lesson and an authoritative reference where possible.
 
@@ -151,7 +178,9 @@ Part 107 Flight School is an independent educational project. It is not affiliat
 ---
 
 <div align="center">
-  <strong>Part 107 Flight School · v3.0</strong><br>
+  <strong>Part 107 Flight School · v4.0</strong><br>
   Independent ground school · Remote pilot education · Geospatial applications<br>
   Developed by <a href="https://github.com/hjs757">hjs757</a>
 </div>
+
+Release verification details: [release QA checklist](docs/RELEASE_QA_CHECKLIST.md). Final Review 29 validation remains outstanding.

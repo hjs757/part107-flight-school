@@ -1,0 +1,37 @@
+name: Flight School browser QA
+on:
+  push:
+    branches: ['development/v4.0']
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser-tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium webkit
+      - run: npm test
+      - name: Check out the last known-good v3 release
+        uses: actions/checkout@v4
+        with:
+          ref: '1a80183346a1a6e036d24f434711e20e5f2bb089'
+          path: release-v3-baseline
+          persist-credentials: false
+      - name: Rehearse v3 upgrade and rollback
+        run: node scripts/rehearse-v3-upgrade.cjs release-v3-baseline
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: browser-qa-report
+          path: |
+            playwright-report/
+            test-results/
+          retention-days: 14

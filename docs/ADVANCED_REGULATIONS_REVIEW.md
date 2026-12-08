@@ -1,0 +1,23 @@
+# Advanced regulations expansion — December 7, 2026
+
+15 new instructional modules and original self-checks, covering 16 formerly unlocated ACS labels (ADS-B Out shared across two labels). No bank, selector or stored history changes. All independent approvals pending. ACS 10B printed pp.2–5, 7–8 visually inspected. eCFR Title 14 Parts 3, 107 and 89 displayed current December 3–4, 2026; AC 107-2A (2021) visually inspected PDF pages 46, 55, 74 and 78 for guidance on stand-off, modifications, old aircraft and optional components. Current rules control over older guidance. The 2025 consolidation moved falsification requirements from §107.5 (now reserved) to §§3.401–3.403. Searched active bank, curriculum, regulatory ledger, lessons, academy and regulations workshop for stale §107.5 references; none found before this addition. The old reference appears in the new lesson only as a clearly marked historical citation.
+
+| ACS label(s) | Lesson | Source(s) |
+|---|---|---|
+| UA.I.A.K3 | Falsification and material omissions | [§§3.401, 3.403](https://www.ecfr.gov/current/title-14/chapter-I/subchapter-A/part-3/subpart-D); [§107.5 (reserved)](https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107#107.5) |
+| UA.I.A.K5 | Inspection and compliance | [§107.7](https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107#107.7) |
+| UA.I.A.K7 | Category compliance records | [§107.165](https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107#107.165) |
+| UA.I.A.K8 | Previously manufactured aircraft | [§§107.115, 107.125](https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107#107.115); [§107.135](https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107#107.135); [AC 107-2A §8.11.2.3](https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_107-2A.pdf#page=74) |
+| UA.I.B.K6b | Dropping objects | [§107.23(b)](https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107#107.23) |
+| UA.I.B.K7 | Moving launch platforms | [§107.25](https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107#107.25); [§107.205(a)](https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107#107.205) |
+| UA.I.B.K12 | Concurrent aircraft | [§107.35](https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107#107.35); [§107.205(e)](https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107#107.205) |
+| UA.I.B.K28, UA.I.F.K4 | ADS-B Out versus Remote ID | [§107.53](https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107#107.53); [§89.125](https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-89#89.125) |
+| UA.I.C.K1 | Alcohol and drug offenses | [§107.57](https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107#107.57) |
+| UA.I.C.K2 | Refusing required alcohol tests | [§107.59](https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107#107.59) |
+| UA.I.E.K5 | Safe stand-off distance | [AC 107-2A §8.3.1](https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_107-2A.pdf#page=46); [§107.39](https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107#107.39) |
+| UA.I.E.K11 | Optional components | [§§107.120(b)(2), 107.130(b)(2)](https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107#107.120); [AC 107-2A sample operating instructions](https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_107-2A.pdf#page=78) |
+| UA.I.E.K12 | Applicant-built or modified aircraft | [§107.130](https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107#107.130); [§107.160](https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107#107.160); [AC 107-2A §8.4](https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_107-2A.pdf#page=55) |
+| UA.I.E.K15 | Means versus declaration of compliance | [§107.155](https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107#107.155); [§107.160](https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107#107.160); [§107.115](https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107#107.115) |
+| UA.I.F.K3 | Research authorization | [§89.120](https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-89#89.120) |
+
+Coverage matrix now records 101 explicit, 53 partial, 22 not located across 176 labels; Area I 55 explicit and 22 partial, none unlocated in the inspected scope. This is teaching presence, not completeness or mastery. Independent review and full assessment mapping remain outstanding. Cache review11; added browser tests for all 15 checks, feedback, retry, progress isolation and narrow viewport. Fresh CI pending. Production untouched.
