@@ -167,7 +167,7 @@ Progress is device- and browser-specific. Clearing site data can erase it. Versi
 
 ## Development direction
 
-The v4.0 release candidate is feature-frozen. Verified browser QA checkpoint: [run 47973477680](https://github.com/hjs757/part107-flight-school/actions/runs/47966755416), 224 passed, four skipped, zero failures. Final keyboard and screenshot checks, physical-device testing, independent educational review and branch protection verification remain outstanding. More extensive curriculum and surveying enhancements are deferred; the curated examination remains experimental.
+The v4.0 release candidate is feature-frozen. Verified browser QA checkpoint: [run 47974647702](https://github.com/hjs757/part107-flight-school/actions/runs/47966755416), 236 passed, four skipped, zero failures. Final keyboard and screenshot checks, physical-device testing, independent educational review and branch protection verification remain outstanding. More extensive curriculum and surveying enhancements are deferred; the curated examination remains experimental.
 
 Feedback and correction reports are welcome through [GitHub Issues](https://github.com/hjs757/part107-flight-school/issues). When reporting a training-content issue, include the question or lesson and an authoritative reference where possible.
 
@@ -182,3 +182,5 @@ Part 107 Flight School is an independent educational project. It is not affiliat
   Independent ground school · Remote pilot education · Geospatial applications<br>
   Developed by <a href="https://github.com/hjs757">hjs757</a>
 </div>
+
+Release verification details: [release QA checklist](docs/RELEASE_QA_CHECKLIST.md). Final Review 29 validation remains outstanding.
