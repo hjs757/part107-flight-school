@@ -6,12 +6,12 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 
 | Area | Labels | Explicit | Partial | Not located | Exact mapped | Provisional mapped |
 |---|---:|---:|---:|---:|---:|---:|
-| I | 77 | 71 | 6 | 0 | 36 | 28 |
-| II | 26 | 23 | 3 | 0 | 8 | 6 |
+| I | 77 | 75 | 2 | 0 | 36 | 28 |
+| II | 26 | 26 | 0 | 0 | 8 | 6 |
 | III | 17 | 17 | 0 | 0 | 8 | 7 |
 | IV | 4 | 4 | 0 | 0 | 4 | 3 |
-| V | 52 | 50 | 2 | 0 | 20 | 19 |
-| Total | 176 | 165 | 11 | 0 | 76 | 63 |
+| V | 52 | 52 | 0 | 0 | 20 | 19 |
+| Total | 176 | 174 | 2 | 0 | 76 | 63 |
 
 ## Prioritized remediation
 
@@ -24,7 +24,7 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 
 | Code | Topic | Teaching presence | Instruction locator | Exact mapped | Provisional |
 |---|---|---|---|---:|---:|
-| UA.I.A.K1 | Part 107 scope | partial-treatment | academy.js — chapter 08; lessons.js — chapter 16 | 0 | 0 |
+| UA.I.A.K1 | Part 107 scope | explicit-treatment | academy.js — chapter 08; lessons.js — chapter 16; regulations-lab.html — Part 107 applicability | 0 | 0 |
 | UA.I.A.K2 | Definitions | partial-treatment | academy.js — chapter 08; performance-lab.html — Weight and balance | 2 | 2 |
 | UA.I.A.K3 | Falsification | explicit-treatment | regulations-lab.html — Falsification and material omissions | 0 | 0 |
 | UA.I.A.K4 | Incident reporting | explicit-treatment | regulations-lab.html — Accident reporting | 7 | 4 |
@@ -43,7 +43,7 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | UA.I.B.K6b | Object dropping | explicit-treatment | regulations-lab.html — Dropping objects | 1 | 0 |
 | UA.I.B.K7 | Moving launch platform | explicit-treatment | regulations-lab.html — Moving launch platforms | 1 | 1 |
 | UA.I.B.K8 | Alcohol and drugs | explicit-treatment | regulations-lab.html — Alcohol and crew fitness | 0 | 0 |
-| UA.I.B.K9 | Daylight | partial-treatment | academy.js — chapter 14 | 0 | 0 |
+| UA.I.B.K9 | Daylight | explicit-treatment | academy.js — chapter 14; regulations-lab.html — Daylight and automation | 0 | 0 |
 | UA.I.B.K10 | Visual line of sight | explicit-treatment | academy.js — chapter 14; regulations-lab.html — Waiver versus authorization; regulations-lab.html — Visual line of sight | 4 | 1 |
 | UA.I.B.K11 | Visual observer | explicit-treatment | academy.js — chapter 12 | 4 | 2 |
 | UA.I.B.K12 | Simultaneous aircraft | explicit-treatment | regulations-lab.html — Concurrent aircraft | 2 | 1 |
@@ -73,7 +73,7 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | UA.I.C.K3 | Certificate eligibility | explicit-treatment | academy.js — chapter 01; regulations-lab.html — Certification and recency; regulations-lab.html — Certification and recency | 1 | 1 |
 | UA.I.C.K4 | Recency | explicit-treatment | regulations-lab.html — Certification and recency | 3 | 2 |
 | UA.I.D.K1 | Waiver policy | explicit-treatment | regulations-lab.html — Waiver policy knowledge check | 0 | 0 |
-| UA.I.E.K1 | Duties over people | partial-treatment | academy.js — chapter 15; operations-lab.html — Unexpected people or vehicles | 0 | 0 |
+| UA.I.E.K1 | Duties over people | explicit-treatment | academy.js — chapter 15; operations-lab.html — Unexpected people or vehicles; regulations-lab.html — Site selection and overflight duties | 0 | 0 |
 | UA.I.E.K2 | People and night | explicit-treatment | academy.js — chapter 14; academy.js — chapter 15; regulations-lab.html — Site selection and overflight duties | 0 | 0 |
 | UA.I.E.K3 | Operating categories | explicit-treatment | regulations-lab.html — Operations over people | 0 | 0 |
 | UA.I.E.K3a | Category 1 | explicit-treatment | regulations-lab.html — Operations over people | 4 | 3 |
@@ -86,7 +86,7 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | UA.I.E.K7 | Aircraft changes | explicit-treatment | regulations-lab.html — Multiple category aircraft; regulations-lab.html — Aircraft changes and operating instructions | 0 | 0 |
 | UA.I.E.K8 | Restricted-access site | explicit-treatment | academy.js — chapter 15; regulations-lab.html — Moving vehicles; regulations-lab.html — Site selection and overflight duties | 0 | 0 |
 | UA.I.E.K9 | Category operating instructions | explicit-treatment | regulations-lab.html — Multiple category aircraft; regulations-lab.html — Aircraft changes and operating instructions | 0 | 0 |
-| UA.I.E.K10 | Components and declarations | partial-treatment | regulations-lab.html — Category declaration | 0 | 0 |
+| UA.I.E.K10 | Components and declarations | explicit-treatment | regulations-lab.html — Category declaration; regulations-lab.html — Aircraft changes and operating instructions | 0 | 0 |
 | UA.I.E.K11 | Optional components | explicit-treatment | regulations-lab.html — Optional components | 0 | 0 |
 | UA.I.E.K12 | Applicant-built or modified aircraft | explicit-treatment | regulations-lab.html — Applicant-built or modified aircraft | 0 | 0 |
 | UA.I.E.K13 | Compliance declaration | explicit-treatment | regulations-lab.html — Category declaration | 0 | 0 |
@@ -108,17 +108,17 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | UA.II.A.K1d | Class E | explicit-treatment | chart-training.html — Millville Municipal (MIV); academy.js — chapter 04 | 3 | 0 |
 | UA.II.A.K1e | Class G | explicit-treatment | airspace-lab.html — Airspace field guide | 0 | 0 |
 | UA.II.A.K2 | Special-use areas | explicit-treatment | chart-training.html — Special-use airspace field guide | 4 | 4 |
-| UA.II.A.K3 | Other airspace types | partial-treatment | chart-training.html — Temporary restriction decision exercise; chart-training.html — Special-use airspace field guide | 3 | 2 |
+| UA.II.A.K3 | Other airspace types | explicit-treatment | chart-training.html — Temporary restriction decision exercise; chart-training.html — Special-use airspace field guide; airspace-lab.html — Other airspace areas | 3 | 2 |
 | UA.II.A.K4 | ATC and national airspace | explicit-treatment | airspace-lab.html — Remember these distinctions; airspace-lab.html — ATC and the National Airspace System | 0 | 0 |
 | UA.II.B.K1 | Weather minima | explicit-treatment | weather-lab.html — Explore cloud clearance | 0 | 0 |
 | UA.II.B.K2 | ATC approval and limits | explicit-treatment | chart-training.html — Authorization decision workshop | 16 | 16 |
 | UA.II.B.K3 | Airport vicinity | explicit-treatment | academy.js — chapter 05; operations-lab.html — Listen, interpret, maintain awareness | 0 | 0 |
-| UA.II.B.K4 | Flight hazards | partial-treatment | academy.js — chapter 13; operations-lab.html — Field mission risk decisions | 0 | 0 |
+| UA.II.B.K4 | Flight hazards | explicit-treatment | academy.js — chapter 13; operations-lab.html — Field mission risk decisions; airspace-lab.html — Flight hazards and accident prevention | 0 | 0 |
 | UA.II.B.K4a | Accident causes | explicit-treatment | operations-lab.html — Decision framework; airspace-lab.html — Flight hazards and accident prevention | 0 | 0 |
 | UA.II.B.K4b | Unmanned balloon hazards | explicit-treatment | airspace-lab.html — Unmanned balloon hazards | 0 | 0 |
 | UA.II.B.K4c | Airborne aircraft emergency inspection | explicit-treatment | airspace-lab.html — Airborne aircraft emergency inspection | 0 | 0 |
 | UA.II.B.K4d | Precipitation static | explicit-treatment | airspace-lab.html — Precipitation static | 0 | 0 |
-| UA.II.B.K4e | Laser hazard reporting | partial-treatment | airspace-lab.html — Laser hazard reporting | 0 | 0 |
+| UA.II.B.K4e | Laser hazard reporting | explicit-treatment | airspace-lab.html — Laser hazard reporting | 0 | 0 |
 | UA.II.B.K4f | Thermal plumes | explicit-treatment | airspace-lab.html — Thermal plumes | 0 | 0 |
 | UA.II.B.K4g | Wires | explicit-treatment | academy.js — chapter 14; airspace-lab.html — Wires and structure lighting | 0 | 0 |
 | UA.II.B.K5 | NOTAM retrieval | explicit-treatment | lessons.js — chapter 03; chart-training.html — Temporary restriction decision exercise; airspace-lab.html — NOTAM retrieval and interpretation | 2 | 1 |
@@ -167,14 +167,14 @@ Source: [FAA-S-ACS-10B](https://www.faa.gov/training_testing/testing/acs/uas_acs
 | UA.V.B.K7 | Wildlife and collision reporting | explicit-treatment | operations-lab.html — Wildlife hazards and strike reports | 0 | 0 |
 | UA.V.B.K8 | Airport and seaplane lighting | explicit-treatment | operations-lab.html — Airport and seaplane lighting | 0 | 0 |
 | UA.V.C.K1 | Emergency planning | explicit-treatment | operations-lab.html — Emergency response principles; academy.js — chapter 10 | 4 | 4 |
-| UA.V.C.K2 | Lithium battery hazards | partial-treatment | performance-lab.html — Battery and payload planning; academy.js — chapter 13; operations-lab.html — Lithium battery hazards | 0 | 0 |
+| UA.V.C.K2 | Lithium battery hazards | explicit-treatment | performance-lab.html — Battery and payload planning; academy.js — chapter 13; operations-lab.html — Lithium battery hazards | 0 | 0 |
 | UA.V.C.K2a | Battery transport | explicit-treatment | operations-lab.html — Battery transportation | 0 | 0 |
 | UA.V.C.K2b | Battery charging | explicit-treatment | performance-lab.html — Cold batteries; operations-lab.html — Battery charging | 0 | 0 |
 | UA.V.C.K2c | Battery use | explicit-treatment | performance-lab.html — Battery and payload planning | 1 | 0 |
 | UA.V.C.K2d | Battery fire | explicit-treatment | operations-lab.html — Battery fire | 0 | 0 |
 | UA.V.C.K3 | Lost link and flyaway | explicit-treatment | operations-lab.html — Lost control link | 2 | 2 |
 | UA.V.C.K4 | GPS loss | explicit-treatment | academy.js — chapter 10; operations-lab.html — GPS loss | 0 | 0 |
-| UA.V.C.K5 | Frequency limitations | partial-treatment | operations-lab.html — Radio frequency limitations | 0 | 0 |
+| UA.V.C.K5 | Frequency limitations | explicit-treatment | operations-lab.html — Radio frequency limitations | 0 | 0 |
 | UA.V.C.K6 | Emergency procedures over people | explicit-treatment | operations-lab.html — Unexpected people or vehicles; operations-lab.html — Emergencies over people | 0 | 0 |
 | UA.V.C.K7 | Night emergency procedures | explicit-treatment | academy.js — chapter 14; academy.js — chapter 10; operations-lab.html — Night emergencies | 0 | 0 |
 | UA.V.D.K1 | Decision-making | explicit-treatment | operations-lab.html — Decision framework | 1 | 1 |
@@ -232,3 +232,6 @@ Eight labels have direct instructional presence in the existing hazard checks an
 
 ## Operations and performance reconciliation
 Five operations labels and UA.IV.A.K2 now have direct teaching presence. Checked emergency deviation and Category 4 maintenance text against 2026 CFR §§107.21 and 107.140, and GPS interference context against FAA AIM 1-2. The fictional endurance example independently recalculates 22 − (18 + 5) = −1 minute and (32 − 22)/32 = 31.25%. Retain lithium battery hazards and RF limitations as partial pending broader scope and source review. No independent approval or scored eligibility changed.
+
+## Review 28 residual reconciliation
+Compared FAA-S-ACS-10B printed pages 2, 3, 7, 9, 10 and 16 directly (PDF pages 8, 9, 13, 15, 16, 22), https://www.faa.gov/training_testing/testing/acs/uas_acs.pdf . Nine additional elements have explicit instructional presence. Retain UA.I.A.K2 definitions and UA.I.E.K14 eligible aircraft maintenance as partial until the complete definition set and category-specific maintenance distinctions are addressed. References consulted: current Part 107, FAA AIM other airspace areas and safety of flight, FAA Laser Incidents, USFA battery safety, 47 CFR 15.5. No independent approval or scored eligibility change.
