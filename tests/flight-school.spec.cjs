@@ -5,7 +5,7 @@ test('dashboard and all academy routes',async({page})=>{const errors=[];page.on(
 test('glossary search',async({page})=>{await nav(page,'Glossary');await page.getByRole('searchbox').fill('METAR');await expect(page.getByRole('heading',{name:'METAR',exact:true})).toBeVisible();await expect(page.getByRole('heading',{name:'TAF',exact:true})).toHaveCount(0)});
 test('calculation and chart feedback',async({page})=>{await page.goto('/calculation-lab.html');const numbers=(await page.locator('#question').innerText()).match(/\d+/g).map(Number);await page.locator('#answer').fill(String(numbers[0]+numbers[1]));await page.getByRole('button',{name:'Check answer'}).click();await expect(page.locator('#result')).toContainText('Correct.');await page.goto('/chart-training.html');await page.locator('#alt').fill('3100');await page.getByRole('button',{name:'Check',exact:true}).click();await expect(page.locator('#feedback')).toContainText('Correct.')});
 test('full exam and persisted result',async({page})=>{await nav(page,'Exam');await page.getByRole('button',{name:'Full exam · 120 minutes'}).click();const spec=await page.evaluate(()=>({mix:deck.filter(j=>!validationIds.has(j)).reduce((m,j)=>(m[bank[j][0]]=(m[bank[j][0]]||0)+1,m),{}),total:deck.length,unique:new Set(deck).size,extra:validationIds.size}));expect(spec).toEqual({mix:{Regulations:29,Airspace:12,Weather:3,Performance:1,Operations:15},total:65,unique:65,extra:5});for(let i=1;i<=65;i++){await expect(page.getByRole('heading',{name:'Exam • '+i+'/65',exact:true})).toBeVisible();const answer=await page.evaluate(()=>validationIds.has(deck[i])?bank[deck[i]][2][1]:bank[deck[i]][2][0]);await page.locator('#app').getByRole('button',{name:answer,exact:true}).click()}page.once('dialog',d=>d.accept());await page.getByRole('button',{name:'Submit exam',exact:true}).click();await expect(page.getByRole('heading',{name:'Session complete'})).toBeVisible();await expect(page.getByText('60/60 correct (100%)',{exact:true})).toBeVisible();await expect(page.getByText('Unscored validation practice: 0/5 correct; not included in exam score.')).toBeVisible();await expect(page.locator('summary').filter({hasText:'[Unscored]'})).toHaveCount(5);const h=await page.evaluate(()=>JSON.parse(localStorage.getItem('flight107-exams')));expect(h.at(-1)).toMatchObject({n:60,total:60,format:'psi2025-65'});await page.reload();expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('flight107-exams')).length)).toBe(1)});
-test('backup restore and invalid import',async({page})=>{await nav(page,'Backup');const data={format:'flight-school-progress',version:1,bankVersion:'legacy390',stats:{0:{correct:true}},bookmarks:[0],history:[{time:'2026-12-01T12:00:00Z',n:48,total:60}],completed:[0],days:[true,false,false,false,false,false,false]};page.on('dialog',d=>d.accept());const upload=page.locator('input[type=file]');await upload.setInputFiles({name:'backup.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(data))});await expect(page.getByRole('status')).toContainText('Backup restored successfully');await upload.setInputFiles({name:'invalid.json',mimeType:'application/json',buffer:Buffer.from('{"bad":true}')});await expect(page.getByRole('status')).toContainText('Invalid or incompatible');await page.reload();expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('flight107')))).toEqual(data.stats);expect(await page.evaluate(()=>localStorage.getItem('flight107-day-0'))).toBe('1')});
+test('backup restore and invalid import',async({page})=>{await nav(page,'Backup');const data={format:'flight-school-progress',version:1,bankVersion:'legacy390',stats:{0:{correct:true}},bookmarks:[0],history:[{time:'2026-12-01T12:00:00Z',n:48,total:60}],completed:[0],days:[true,false,false,false,false,false,false]};const upload=page.locator('input[type=file]');await upload.setInputFiles({name:'backup.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(data))});await expect(page.getByRole('region',{name:'Review backup before restoring'})).toBeVisible();await page.getByRole('button',{name:'Restore this backup'}).click();await expect(page.getByRole('status')).toContainText('Backup restored successfully');await upload.setInputFiles({name:'invalid.json',mimeType:'application/json',buffer:Buffer.from('{"bad":true}')});await expect(page.getByRole('status')).toContainText('Invalid or incompatible');await page.reload();expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('flight107')))).toEqual(data.stats);expect(await page.evaluate(()=>localStorage.getItem('flight107-day-0'))).toBe('1')});
 test('offline academy navigation',async({page,context,browserName})=>{test.skip(browserName==='webkit','WebKit offline emulation is not equivalent to installed iOS PWA; manual check required');await page.evaluate(async()=>{await navigator.serviceWorker.ready});await page.waitForFunction(()=>!!navigator.serviceWorker.controller);await context.setOffline(true);try{await page.goto('/calculation-lab.html');await expect(page.getByRole('heading',{name:'Calculation workshop'})).toBeVisible();await page.locator('a[href="index.html"]').click();await expect(page.getByRole('heading',{name:'Prepare for takeoff.'})).toBeVisible()}finally{await context.setOffline(false)}});
 test('mobile viewport no document overflow',async({page})=>{expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBeTruthy()});
 
@@ -16,7 +16,7 @@ test('expanded academy worked examples',async({page})=>{await page.goto('/airspa
 test('performance energy example and crew briefing',async({page})=>{await page.goto('/performance-lab.html');await page.getByText('Calculate the energy margin',{exact:true}).click();await expect(page.getByText('exceeding the allowance by 10 Wh',{exact:false})).toBeVisible();await page.goto('/operations-lab.html');const boxes=page.locator('[data-brief]');await expect(boxes).toHaveCount(6);for(const box of await boxes.all())await box.check();await expect(page.locator('#brief-count')).toHaveText('6 of 6 briefing items reviewed.');await boxes.first().uncheck();await expect(page.locator('#brief-count')).toHaveText('5 of 6 briefing items reviewed.')});
 
 test('stable-ID scheduled review persists and respects due date',async({page})=>{await nav(page,'Intelligent study');await expect(page.getByText('0 due · 99 new · 0 scheduled later')).toBeVisible();await page.getByRole('button',{name:'Start recommended review'}).click();const q=await page.evaluate(()=>curriculumV4[0]);await page.getByRole('button',{name:q.choices[q.correct],exact:true}).click();await expect(page.getByRole('status')).toHaveText('Correct.');let e=await page.evaluate(id=>JSON.parse(localStorage.getItem('flight107-spaced-v1'))[id],q.id);expect(e.attempts).toBe(1);expect(e.streak).toBe(1);expect(e.due-e.last).toBe(86400000);await page.reload();await nav(page,'Intelligent study');await expect(page.getByText('0 due · 98 new · 1 scheduled later')).toBeVisible()});
-test('version 2 backup restores scheduled review',async({page})=>{await nav(page,'Backup');const id=await page.evaluate(()=>curriculumV4[0].id);const review={[id]:{attempts:2,correct:1,streak:0,last:1000,due:601000}};const data={format:'flight-school-progress',version:2,bankVersion:'legacy390',stats:{},bookmarks:[],history:[],completed:[],days:Array(7).fill(false),review};page.on('dialog',d=>d.accept());await page.locator('input[type=file]').setInputFiles({name:'v2.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(data))});await expect(page.getByRole('status')).toContainText('Backup restored successfully');await nav(page,'Intelligent study');await expect(page.getByText('1 due · 98 new · 0 scheduled later')).toBeVisible()});
+test('version 2 backup restores scheduled review',async({page})=>{await nav(page,'Backup');const id=await page.evaluate(()=>curriculumV4[0].id);const review={[id]:{attempts:2,correct:1,streak:0,last:1000,due:601000}};const data={format:'flight-school-progress',version:2,bankVersion:'legacy390',stats:{},bookmarks:[],history:[],completed:[],days:Array(7).fill(false),review};await page.locator('input[type=file]').setInputFiles({name:'v2.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(data))});await expect(page.getByRole('region',{name:'Review backup before restoring'})).toBeVisible();await expect(page.getByText('The daily target is kept.',{exact:false})).toBeVisible();await page.getByRole('button',{name:'Restore this backup'}).click();await expect(page.getByRole('status')).toContainText('Backup restored successfully');await nav(page,'Intelligent study');await expect(page.getByText('1 due · 98 new · 0 scheduled later')).toBeVisible()});
 
 test('daily target and concept analytics',async({page})=>{await nav(page,'Intelligent study');await page.getByLabel('Distinct questions reviewed today: target').selectOption('15');await expect(page.getByText('0 / 15 distinct questions reviewed today')).toBeVisible();await page.reload();await nav(page,'Intelligent study');await expect(page.getByLabel('Distinct questions reviewed today: target')).toHaveValue('15');await expect(page.getByRole('heading',{name:'Concept review by ACS task'})).toBeVisible();await page.getByRole('button',{name:'Start recommended review'}).click();const q=await page.evaluate(()=>curriculumV4[0]);await page.getByRole('button',{name:q.choices[q.correct],exact:true}).click();await nav(page,'Intelligent study');await expect(page.getByText('1 / 15 distinct questions reviewed today')).toBeVisible()});
 
@@ -32,7 +32,7 @@ test('operations traffic, fitness, defects, risk and assessment',async({page})=>
 
 test('unscored answers cannot raise an expired exam score',async({page})=>{await nav(page,'Exam');await page.getByRole('button',{name:'Full exam · 120 minutes'}).click();await page.evaluate(()=>{let scored=deck.filter(j=>!validationIds.has(j)),extra=deck.filter(j=>validationIds.has(j));deck=extra.concat(scored);show()});for(let j=0;j<5;j++){let a=await page.evaluate(()=>bank[deck[i]][2][0]);await page.locator('#app').getByRole('button',{name:a,exact:true}).click()}await page.evaluate(()=>{end=Date.now()-1;finish();finish()});await expect(page.getByText('0/60 correct (0%)',{exact:true})).toBeVisible();await expect(page.getByText('Unscored validation practice: 5/5 correct; not included in exam score.')).toBeVisible();expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('flight107-exams')).length)).toBe(1)});
 test('academy answers update intelligent study and preserve prior history',async({page})=>{await page.goto('/regulations-lab.html');await page.locator('#reg-start').click();for(let k=0;k<10;k++)await page.locator('#reg-test button').first().click();await expect(page.getByText('Review history saved to Intelligent Study.')).toBeVisible();const first=await page.evaluate(()=>JSON.parse(localStorage.getItem('flight107-spaced-v1')));expect(Object.keys(first)).toHaveLength(10);await page.goto('/chart-training.html');await page.locator('#air-start').click();for(let k=0;k<10;k++)await page.locator('#air-test button').first().click();const both=await page.evaluate(()=>JSON.parse(localStorage.getItem('flight107-spaced-v1')));expect(Object.keys(both)).toHaveLength(20);for(const id of Object.keys(first))expect(both[id]).toEqual(first[id]);await page.goto('/');await nav(page,'Intelligent study');await expect(page.getByText('0 due · 79 new · 20 scheduled later')).toBeVisible()});
-test('version 3 backup restores daily goal',async({page})=>{await nav(page,'Backup');const data={format:'flight-school-progress',version:3,bankVersion:'legacy390',stats:{},bookmarks:[],history:[],completed:[],days:Array(7).fill(false),review:{},goal:20};page.on('dialog',d=>d.accept());await page.locator('input[type=file]').setInputFiles({name:'v3.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(data))});await expect(page.getByRole('status')).toContainText('Backup restored successfully');await nav(page,'Intelligent study');await expect(page.getByLabel('Distinct questions reviewed today: target')).toHaveValue('20')});
+test('version 3 backup restores daily goal',async({page})=>{await nav(page,'Backup');const data={format:'flight-school-progress',version:3,bankVersion:'legacy390',stats:{},bookmarks:[],history:[],completed:[],days:Array(7).fill(false),review:{},goal:20};await page.locator('input[type=file]').setInputFiles({name:'v3.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(data))});await expect(page.getByRole('region',{name:'Review backup before restoring'})).toBeVisible();await page.getByRole('button',{name:'Restore this backup'}).click();await expect(page.getByRole('status')).toContainText('Backup restored successfully');await nav(page,'Intelligent study');await expect(page.getByLabel('Distinct questions reviewed today: target')).toHaveValue('20')});
 
 test('exam revisit, flags, changed response and submit confirmation',async({page})=>{await nav(page,'Exam');await page.getByRole('button',{name:'Full exam · 120 minutes'}).click();await page.getByRole('button',{name:'Flag for review'}).click();await expect(page.getByRole('button',{name:'Question 1, unanswered, flagged',exact:true})).toBeVisible();let a=await page.locator('.answer').allTextContents();await page.locator('.answer').first().click();await page.getByRole('button',{name:'Previous',exact:true}).click();await expect(page.locator('.answer')).toHaveText(a);await expect(page.locator('.answer').first()).toHaveAttribute('aria-pressed','true');await page.locator('.answer').nth(1).click();await page.getByRole('button',{name:'Question 1, answered, flagged',exact:true}).click();await expect(page.locator('.answer').nth(1)).toHaveAttribute('aria-pressed','true');await page.getByRole('button',{name:'Remove flag'}).click();page.once('dialog',d=>d.dismiss());await page.getByRole('button',{name:'Submit exam',exact:true}).click();await expect(page.getByRole('heading',{name:'Exam • 1/65',exact:true})).toBeVisible();page.once('dialog',d=>d.accept());await page.getByRole('button',{name:'Submit exam',exact:true}).click();await expect(page.getByRole('heading',{name:'Session complete'})).toBeVisible();expect(await page.evaluate(()=>review.filter(r=>r[1]!=='Unanswered').length)).toBe(1)});
 test('shared academy theme and narrow viewport overflow',async({page})=>{await page.setViewportSize({width:375,height:812});for(let path of ['regulations-lab.html','airspace-lab.html','weather-lab.html','performance-lab.html','operations-lab.html','chart-training.html','calculation-lab.html','illustrated-lessons.html']){await page.goto('/'+path);await expect(page.locator('body')).toHaveClass('academy-page');await expect(page.locator('a.academy-return')).toBeVisible();expect(await page.evaluate(()=>!![...document.styleSheets].find(s=>s.href?.endsWith('/academy-theme.css')))).toBe(true);expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1),path).toBe(true)}});
@@ -171,4 +171,72 @@ test('exam start, next question and resume bring the timer into view and retain 
  await nav(page,'Exam');
  await page.getByRole('button',{name:'Resume unfinished exam',exact:true}).press('Enter');
  await check(2);
+});
+
+test('legacy backup preview and cancel never write progress, then restore changes only answers',async({page})=>{
+ const seed={'flight107':'{"0":{"correct":true},"1":{"correct":false}}','flight107-bookmarks':'[0]','flight107-exams':'[{"time":"2026-12-01T12:00:00Z","n":48,"total":60}]','flight107-lessons':'[0]','flight107-day-0':'1','flight107-review-goal':'15'};
+ await page.evaluate(data=>Object.entries(data).forEach(([key,value])=>localStorage.setItem(key,value)),seed);
+ await page.reload();await nav(page,'Backup');
+ const saved=()=>page.evaluate(keys=>Object.fromEntries(keys.map(k=>[k,localStorage.getItem(k)])),Object.keys(seed));
+ const upload=page.getByLabel('Restore a backup file');
+ const legacy={name:'legacy.json',mimeType:'application/json',buffer:Buffer.from('{"3":{"correct":true}}')};
+ await upload.setInputFiles(legacy);
+ const preview=page.getByRole('region',{name:'Review backup before restoring'});
+ await expect(preview.getByRole('heading')).toBeFocused();
+ await expect(preview.getByText('Question answers: 2 now → 1 from backup').first()).toBeVisible();
+ await expect(preview.getByText('Legacy question-only backup',{exact:false})).toBeVisible();
+ expect(await saved()).toEqual(seed);
+ await preview.getByRole('button',{name:'Cancel restore'}).click();
+ await expect(page.getByRole('status')).toContainText('No progress changed');
+ await expect(upload).toBeFocused();
+ expect(await saved()).toEqual(seed);
+ await upload.setInputFiles(legacy);
+ await expect(preview).toBeVisible();
+ await upload.setInputFiles({name:'bad.json',mimeType:'application/json',buffer:Buffer.from('{oops')});
+ await expect(page.getByRole('status')).toContainText('Invalid or incompatible');
+ await expect(preview).toBeHidden();
+ expect(await saved()).toEqual(seed);
+ await upload.setInputFiles(legacy);
+ await preview.getByRole('button',{name:'Restore this backup'}).click();
+ await expect(page.getByRole('status')).toContainText('Backup restored successfully');
+ expect(await saved()).toEqual({...seed,flight107:'{"3":{"correct":true}}'});
+});
+
+test('backup preview saves a separate safety copy without changing browser progress',async({page})=>{
+ const initial={'flight107':'{"0":{"correct":true}}','flight107-bookmarks':'[0]','flight107-review-goal':'15'};
+ await page.evaluate(data=>Object.entries(data).forEach(([key,value])=>localStorage.setItem(key,value)),initial);
+ await page.reload();await nav(page,'Backup');
+ await page.getByLabel('Restore a backup file').setInputFiles({name:'legacy.json',mimeType:'application/json',buffer:Buffer.from('{"2":{"correct":false}}')});
+ const preview=page.getByRole('region',{name:'Review backup before restoring'});
+ const downloaded=page.waitForEvent('download');
+ await preview.getByRole('button',{name:'Download current progress'}).click();
+ const file=await downloaded;
+ expect(file.suggestedFilename()).toMatch(/^flight-school-before-restore-\d{4}-\d{2}-\d{2}\.json$/);
+ const data=JSON.parse(await require('node:fs/promises').readFile(await file.path(),'utf8'));
+ expect(data).toMatchObject({stats:{0:{correct:true}},bookmarks:[0],goal:15,version:3});
+ await expect(preview).toBeVisible();
+ expect(await page.evaluate(()=>localStorage.getItem('flight107'))).toBe(initial.flight107);
+});
+
+test('backup preview refuses to overwrite study progress changed by another tab',async({page,context})=>{
+ await nav(page,'Backup');
+ const upload=page.getByLabel('Restore a backup file');
+ const file={name:'legacy.json',mimeType:'application/json',buffer:Buffer.from('{"2":{"correct":false}}')};
+ await upload.setInputFiles(file);
+ const preview=page.getByRole('region',{name:'Review backup before restoring'});
+ await expect(preview).toBeVisible();
+ const other=await context.newPage();
+ try{
+  await other.goto('/');
+  await other.evaluate(()=>localStorage.setItem('flight107','{"1":{"correct":true}}'));
+  await preview.getByRole('button',{name:'Restore this backup'}).click();
+  await expect(page.getByRole('status')).toContainText('Reload this tab');
+  await expect(preview).toBeHidden();
+  expect(await other.evaluate(()=>localStorage.getItem('flight107'))).toBe('{"1":{"correct":true}}');
+  await upload.setInputFiles(file);
+  await expect(preview).toBeHidden();
+  await page.reload();await nav(page,'Backup');
+  await page.getByLabel('Restore a backup file').setInputFiles(file);
+  await expect(preview.getByText('Question answers: 1 now → 1 from backup')).toBeVisible();
+ }finally{await other.close()}
 });
