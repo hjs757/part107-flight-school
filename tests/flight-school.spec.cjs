@@ -201,3 +201,42 @@ test('legacy backup preview and cancel never write progress, then restore change
  await expect(page.getByRole('status')).toContainText('Backup restored successfully');
  expect(await saved()).toEqual({...seed,flight107:'{"3":{"correct":true}}'});
 });
+
+test('backup preview saves a separate safety copy without changing browser progress',async({page})=>{
+ const initial={'flight107':'{"0":{"correct":true}}','flight107-bookmarks':'[0]','flight107-review-goal':'15'};
+ await page.evaluate(data=>Object.entries(data).forEach(([key,value])=>localStorage.setItem(key,value)),initial);
+ await page.reload();await nav(page,'Backup');
+ await page.getByLabel('Restore a backup file').setInputFiles({name:'legacy.json',mimeType:'application/json',buffer:Buffer.from('{"2":{"correct":false}}')});
+ const preview=page.getByRole('region',{name:'Review backup before restoring'});
+ const downloaded=page.waitForEvent('download');
+ await preview.getByRole('button',{name:'Download current progress'}).click();
+ const file=await downloaded;
+ expect(file.suggestedFilename()).toMatch(/^flight-school-before-restore-\d{4}-\d{2}-\d{2}\.json$/);
+ const data=JSON.parse(await require('node:fs/promises').readFile(await file.path(),'utf8'));
+ expect(data).toMatchObject({stats:{0:{correct:true}},bookmarks:[0],goal:15,version:3});
+ await expect(preview).toBeVisible();
+ expect(await page.evaluate(()=>localStorage.getItem('flight107'))).toBe(initial.flight107);
+});
+
+test('backup preview refuses to overwrite study progress changed by another tab',async({page,context})=>{
+ await nav(page,'Backup');
+ const upload=page.getByLabel('Restore a backup file');
+ const file={name:'legacy.json',mimeType:'application/json',buffer:Buffer.from('{"2":{"correct":false}}')};
+ await upload.setInputFiles(file);
+ const preview=page.getByRole('region',{name:'Review backup before restoring'});
+ await expect(preview).toBeVisible();
+ const other=await context.newPage();
+ try{
+  await other.goto('/');
+  await other.evaluate(()=>localStorage.setItem('flight107','{"1":{"correct":true}}'));
+  await preview.getByRole('button',{name:'Restore this backup'}).click();
+  await expect(page.getByRole('status')).toContainText('Reload this tab');
+  await expect(preview).toBeHidden();
+  expect(await other.evaluate(()=>localStorage.getItem('flight107'))).toBe('{"1":{"correct":true}}');
+  await upload.setInputFiles(file);
+  await expect(preview).toBeHidden();
+  await page.reload();await nav(page,'Backup');
+  await page.getByLabel('Restore a backup file').setInputFiles(file);
+  await expect(preview.getByText('Question answers: 1 now → 1 from backup')).toBeVisible();
+ }finally{await other.close()}
+});

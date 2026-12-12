@@ -40,16 +40,41 @@ function snapshot(){return {format:'flight-school-progress',version:3,goal:daily
 function validStats(s){return s&&typeof s==='object'&&!Array.isArray(s)&&Object.entries(s).every(([k,v])=>/^(0|[1-9][0-9]*)$/.test(k)&&!!bank[Number(k)]&&v&&typeof v.correct==='boolean')}
 function validBackup(x){return x&&x.format==='flight-school-progress'&&(x.version===1||((x.version===2||x.version===3)&&validReview(x.review)&&(x.version!==3||[5,10,15,20].includes(x.goal))))&&x.bankVersion==='legacy390'&&validStats(x.stats)&&Array.isArray(x.bookmarks)&&x.bookmarks.every(j=>Number.isInteger(j)&&!!bank[j])&&Array.isArray(x.completed)&&x.completed.every(j=>Number.isInteger(j)&&j>=0&&j<chapters.length)&&Array.isArray(x.history)&&x.history.length<=100&&x.history.every(e=>e&&typeof e.time==='string'&&Number.isFinite(Date.parse(e.time))&&Number.isInteger(e.n)&&Number.isInteger(e.total)&&e.total>0&&e.n>=0&&e.n<=e.total)&&Array.isArray(x.days)&&x.days.length===7&&x.days.every(d=>typeof d==='boolean')}
 function restoreBackup(x,legacy){const entries=[['flight107',JSON.stringify(x.stats)]];if(!legacy)entries.push(['flight107-bookmarks',JSON.stringify(x.bookmarks)],['flight107-exams',JSON.stringify(x.history)],['flight107-lessons',JSON.stringify(x.completed)],...x.days.map((d,j)=>['flight107-day-'+j,d?'1':'0']));if(!legacy&&x.version>=2)entries.push([reviewKey,JSON.stringify(x.review)]);if(!legacy&&x.version===3)entries.push([goalKey,JSON.stringify(x.goal)]);const before=entries.map(([k])=>[k,localStorage.getItem(k)]);try{for(const [k,v] of entries)localStorage.setItem(k,v)}catch(e){let rollback=true;for(const [k,v] of before){try{if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch{rollback=false}}throw Error(rollback?'Restore failed; previous storage restored.':'Restore failed and rollback was incomplete. Keep your backup file and retry when storage is available.')}stats=x.stats;if(!legacy&&x.version===3)dailyGoal=x.goal;if(!legacy&&x.version>=2)spaced=x.review;if(!legacy){bookmarks=[...new Set(x.bookmarks)];history=x.history;completed=[...new Set(x.completed)]}}
+function backupStorageKeys(){return ['flight107','flight107-bookmarks','flight107-exams','flight107-lessons',reviewKey,goalKey,...Array.from({length:7},(_,j)=>'flight107-day-'+j)]}
+function backupStorageFingerprint(){return JSON.stringify(backupStorageKeys().map(key=>localStorage.getItem(key)))}
+let backupReloadRequired=false;
+window.addEventListener('storage',event=>{
+ if(event.storageArea===localStorage&&(event.key===null||backupStorageKeys().includes(event.key)))backupReloadRequired=true;
+});
+function downloadStudyBackup(prefix='flight-school-backup-'){
+ const a=document.createElement('a');
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(snapshot(),null,2)],{type:'application/json'}));
+ a.download=prefix+new Date().toISOString().slice(0,10)+'.json';
+ a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+}
 backup=function(){
  clear();heading('Progress & backups');
  para('Your study history stays in this browser. Export a portable file to move it between devices or protect against browser data loss. Unfinished examinations are local-only and are not included in backups.');
- button('Export complete study backup',()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(snapshot(),null,2)],{type:'application/json'}));a.download='flight-school-backup-'+new Date().toISOString().slice(0,10)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)});
+ button('Export complete study backup',()=>{if(backupReloadRequired){showStale();return}downloadStudyBackup()});
  const label=document.createElement('label');label.textContent='Restore a backup file';
  const file=document.createElement('input');file.type='file';file.accept='.json,application/json';label.append(file);app.append(label);
  const msg=para('Choose a backup to review what it will replace. No progress changes until you restore it.');msg.setAttribute('role','status');
  const preview=document.createElement('section');preview.className='backup-preview';preview.hidden=true;preview.setAttribute('aria-labelledby','restore-preview-title');app.append(preview);
  let selection=0;
  function dismiss(){++selection;file.value='';preview.hidden=true;preview.replaceChildren()}
+ function showStale(){
+  backupReloadRequired=true;dismiss();
+  msg.textContent='Saved study progress changed in another tab. Reload this tab before exporting or restoring a backup. No progress was replaced.';
+  file.focus();
+ }
+ function usable(expected){
+  if(backupReloadRequired){showStale();return false}
+  let fingerprint;
+  try{fingerprint=backupStorageFingerprint()}
+  catch{dismiss();msg.textContent='Study storage is unavailable. No progress was replaced.';file.focus();return false}
+  if(fingerprint!==expected){showStale();return false}
+  return true;
+ }
  function compare(list,name,current,incoming){
   const row=document.createElement('li');row.textContent=name+': '+current+' now → '+incoming+' from backup';list.append(row);
  }
@@ -57,11 +82,15 @@ backup=function(){
   const token=++selection,chosen=file.files[0];
   preview.hidden=true;preview.replaceChildren();
   if(!chosen){msg.textContent='No backup selected.';return}
+  if(backupReloadRequired){showStale();return}
   msg.textContent='Checking backup…';
+  let before;
+  try{before=backupStorageFingerprint()}
+  catch{dismiss();msg.textContent='Study storage is unavailable. No progress was replaced.';return}
   try{
    if(chosen.size>2000000)throw Error('Backup exceeds the 2 MB import limit.');
    const x=JSON.parse(await chosen.text());
-   if(token!==selection||!app.contains(preview))return;
+   if(token!==selection||!app.contains(preview)||!usable(before))return;
    const legacy=validStats(x);
    if(!legacy&&!validBackup(x))throw Error('Invalid or incompatible backup. No progress changed.');
    const title=document.createElement('h3');title.id='restore-preview-title';title.textContent='Review backup before restoring';title.tabIndex=-1;preview.append(title);
@@ -79,8 +108,13 @@ backup=function(){
    }
    const untouched=legacy?'Bookmarks, exam results, chapters, study-plan days and review settings are kept.':x.version===1?'Scheduled review and the daily target are kept.':x.version===2?'The daily target is kept.':'';
    para('Restoring replaces the items listed above, not just the ones that differ. '+(untouched?untouched+' ':'')+'Unfinished exams are not changed. Export your current progress first if you want a copy.',preview);
+   button('Download current progress',()=>{
+    if(token!==selection||!app.contains(preview)||!usable(before))return;
+    downloadStudyBackup('flight-school-before-restore-');
+    msg.textContent='Backup download started. Nothing has been restored.';
+   },preview);
    button('Restore this backup',()=>{
-    if(token!==selection||!app.contains(preview))return;
+    if(token!==selection||!app.contains(preview)||!usable(before))return;
     try{restoreBackup(legacy?{stats:x}:x,legacy);dismiss();msg.textContent='Backup restored successfully.'}
     catch(e){dismiss();msg.textContent=e.message||'Restore failed.'}
     file.focus();
