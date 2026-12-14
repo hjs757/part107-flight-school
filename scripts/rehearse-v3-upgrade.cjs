@@ -58,7 +58,7 @@ const nav=async (page,name)=>{let btn=page.getByRole('button',{name,exact:true})
     await update(page);
     await install(page,newCache);
     await page.reload();
-    assert.match(await page.locator('body').innerText(),/INDEPENDENT STUDY.*V4\.0/i);
+    assert.match(await page.locator('body').innerText(),/INDEPENDENT STUDY.*V4\.[01]/i);
     assert.deepEqual(await getProgress(page),seed);
     await nav(page,'Exam');
     await page.getByRole('button',{name:'Full exam · 120 minutes',exact:true}).click();
@@ -78,17 +78,17 @@ const nav=async (page,name)=>{let btn=page.getByRole('button',{name,exact:true})
     const clean=await browser.newContext(settings);
     try{
      const importer=await clean.newPage();
-     importer.on('dialog',dialog=>dialog.accept());
      await importer.goto(url);
      await nav(importer,'Backup');
      await importer.locator('input[type=file]').setInputFiles({name:'flight-school-progress.json',mimeType:'application/json',buffer:backup});
+     await importer.getByRole('button',{name:'Restore this backup',exact:true}).click();
      await importer.waitForFunction(expected=>localStorage.getItem('flight107')===expected,seed.flight107);
     }finally{await clean.close();}
     active='v3';
     await update(page);
     await install(page,oldCache);
     await page.goto(url);
-    assert.doesNotMatch(await page.locator('body').innerText(),/INDEPENDENT STUDY.*V4\.0/i);
+    assert.doesNotMatch(await page.locator('body').innerText(),/INDEPENDENT STUDY.*V4\.[01]/i);
     assert.deepEqual(await getProgress(page),seed);
     console.log(name+': production v3 export, v4 upgrade and progress retention, exam resume, offline academy, legacy import, and rollback passed.');
    }finally{await context.close();}

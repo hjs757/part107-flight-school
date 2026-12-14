@@ -5,7 +5,7 @@
   <p><strong>Learn aviation. Build confidence. Prepare for takeoff.</strong></p>
   <p>An independent, interactive ground school for aspiring FAA-certified remote pilots.</p>
 
-  <img src="https://img.shields.io/badge/version-4.0-0891b2" alt="Version 4.0">
+  <img src="https://img.shields.io/badge/version-4.1-0891b2" alt="Version 4.1">
   <img src="https://img.shields.io/badge/platform-Web%20%7C%20PWA-334155" alt="Web and PWA">
   <img src="https://img.shields.io/badge/training-FAA%20Part%20107-334155" alt="FAA Part 107 training">
 
@@ -20,9 +20,15 @@ Part 107 Flight School is a browser-based learning platform designed to make pre
 
 Rather than relying solely on memorization, the application combines aviation theory, worked examples, interactive diagrams, practice questions, and performance tracking. A separate professional surveying academy introduces the connection between unmanned aircraft operations and geospatial data collection.
 
-## What's new in v4.0
+## What's new in v4.1
 
-**Release candidate:** this branch is under final validation. The public launch link may still serve v3.0 until the reviewed release is deployed.
+- **Practice Test Library:** Three untimed, 25-question forms you can take in any order. Each one saves its own answers and place in the same browser. Submit to see your score and review the explanations. Open it from **Exam → Open practice tests**.
+- **Read the Scene:** Three illustrated weather scenarios with instant feedback and replay. Find it in Weather Academy or Illustrated Ground School.
+- **Safer backup restore:** Review what will change before importing, download a safety copy, and avoid replacing progress saved by another tab since the preview opened.
+
+See the [v4.1 release checklist](docs/V4_1_RELEASE.md) for verification and limitations.
+
+## What shipped in v4.0
 
 - Eight interactive academy pages, including regulations, chart interpretation, weather, aircraft performance, flight operations, calculations, and illustrated lessons.
 - Initial editorial audit of all 390 original questions, with 183 improved stems or explanations; all legacy IDs and correct-answer keys preserved.
@@ -46,6 +52,7 @@ See [release notes](docs/V4_RELEASE_NOTES.md) and the [ACS knowledge-element inv
 | Practice | Randomized topic-based questions with immediate explanations |
 | Flashcards | Active recall with answers and explanations |
 | Exam Center | 65-item, 120-minute practice exam, navigation, flags, local recovery, scored subject summaries, answer filters and experimental curated preview |
+| Practice Test Library | Three independently resumable untimed forms, with scores and explanations after submission |
 | Adaptive Review | Practice focused on questions not yet answered correctly |
 | Missed & Saved | Review incorrect answers and bookmarked questions |
 | Analytics | Subject-level performance and recent simulated exam results |
@@ -65,7 +72,7 @@ The question bank covers five core subject areas:
 - **Performance:** aircraft loading, flight principles, and environmental effects.
 - **Operations:** airport procedures, emergencies, risk management, and safe flight practices.
 
-The [PSI UAG bulletin](https://media.psiexams.com/faa/UAG_Information_Bulletin.pdf) effective September 29, 2025 lists 60 scored questions plus five unscored validation questions, 120 minutes, and a 70% passing score. Its ACS-area weights are regulations 48%, airspace 20%, weather 5%, loading/performance 2%, and operations 25%. Flight School uses rounded study-topic quotas of 29/12/3/1/15, randomized question and answer orders, deferred feedback, and detailed answer review. Our study-topic labels are not fully cross-mapped to those official ACS areas, so neither exam is an official-equivalent simulation. The experimental curated preview uses source-reviewed draft content, and does not save completed results. The application recommends aiming for 85–90% on fresh practice exams as a study target.
+The [PSI UAG bulletin](https://media.psiexams.com/faa/UAG_Information_Bulletin.pdf) effective September 29, 2025 lists 60 scored questions plus five unscored validation questions, 120 minutes, and a 70% passing score. Its ACS-area weights are regulations 48%, airspace 20%, weather 5%, loading/performance 2%, and operations 25%. Flight School uses rounded study-topic quotas of 29/12/3/1/15, randomized question and answer orders, deferred feedback, and detailed answer review. Our study-topic labels are not fully cross-mapped to those official ACS areas, so neither exam is an official-equivalent simulation. The experimental curated preview uses source-reviewed draft content, and does not save completed results. The untimed Practice Test Library uses separate learning forms, not the timed exam blueprint or score history. The application recommends aiming for 85–90% on fresh practice exams as a study target.
 
 Practice scores and last-answer accuracy are learning indicators, not guarantees of FAA exam performance. Use the official PSI sample test alongside Flight School. The FAA November 2026 advisory confirms additional embedded UAG images began October 26, 2026; a date for removing printed testing supplements has not been set.
 
@@ -98,7 +105,7 @@ Open the [Flight School website](https://hjs757.github.io/part107-flight-school/
 1. Begin with **Learn** and work through the ground school chapters.
 2. Reinforce concepts in **Visual lab**.
 3. Practice by subject and bookmark difficult questions.
-4. Complete a timed exam and review the results.
+4. Try an untimed practice test, then complete a timed exam and review the results.
 5. Use **Adaptive**, **Missed**, and **Analytics** to guide further study.
 
 ### Install on a mobile device
@@ -132,7 +139,9 @@ part107-flight-school/
 ├── legacy-audit.js  # Editorial legacy classifications
 ├── curated-concepts.js # Cross-bank concept groups
 ├── curated-exam.js # Experimental selection engine
-├── exam-recovery.js # Local session validation
+├── exam-recovery.js # Local timed session validation
+├── practice-tests.html # Untimed forms and local resume
+├── weather-field-drill.html # Interactive illustrated weather drill
 ├── *-lab.html      # Interactive academy pages
 ├── docs/           # Source reviews and release documentation
 ├── tests/          # Playwright browser regression suite
@@ -149,7 +158,7 @@ part107-flight-school/
 
 Training progress, bookmarks, chapter completion, study-plan checkmarks, and exam history are stored locally in the browser. The application does not require an account or a server-side progress database.
 
-Progress is device- and browser-specific. Clearing site data can erase it. Version 3 backups include legacy question progress, bookmarks, chapter completion, study-plan checkmarks, exam history, scheduled review and daily target. Earlier backup formats are supported. An active exam can be recovered in the same browser if storage is available; its timer continues while away. Active exams are not included in portable backups, and storage writes across simultaneous tabs are not fully transactional.
+Progress is device- and browser-specific. Clearing site data can erase it. Version 3 backups include legacy question progress, bookmarks, chapter completion, study-plan checkmarks, exam history, scheduled review and daily target. Earlier backup formats are supported. An active exam can be recovered in the same browser if storage is available; its timer continues while away. Unfinished timed exams and all untimed Practice Test Library attempts are not included in portable backups and cannot be transferred to another device. Storage writes across simultaneous tabs are not fully transactional.
 
 ## Official resources
 
@@ -167,7 +176,7 @@ Progress is device- and browser-specific. Clearing site data can erase it. Versi
 
 ## Development direction
 
-The v4.0 release candidate is feature-frozen. Verified browser QA checkpoint: [run 47974647702](https://github.com/hjs757/part107-flight-school/actions/runs/47966755416), 236 passed, four skipped, zero failures. Final keyboard and screenshot checks, physical-device testing, independent educational review and branch protection verification remain outstanding. More extensive curriculum and surveying enhancements are deferred; the curated examination remains experimental.
+The [v4.0 release runbook](docs/V4_RELEASE_RUNBOOK.md) records the public release and prior checks. For v4.1 verification and the remaining release gates, use the [current checklist](docs/V4_1_RELEASE.md). Independent educational review remains outstanding.
 
 Feedback and correction reports are welcome through [GitHub Issues](https://github.com/hjs757/part107-flight-school/issues). When reporting a training-content issue, include the question or lesson and an authoritative reference where possible.
 
@@ -178,9 +187,7 @@ Part 107 Flight School is an independent educational project. It is not affiliat
 ---
 
 <div align="center">
-  <strong>Part 107 Flight School · v4.0</strong><br>
+  <strong>Part 107 Flight School · v4.1</strong><br>
   Independent ground school · Remote pilot education · Geospatial applications<br>
   Developed by <a href="https://github.com/hjs757">hjs757</a>
 </div>
-
-Release verification details: [release QA checklist](docs/RELEASE_QA_CHECKLIST.md). Final Review 29 validation remains outstanding.
