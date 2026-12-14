@@ -27,6 +27,14 @@ jobs:
           persist-credentials: false
       - name: Rehearse v3 upgrade and rollback
         run: node scripts/rehearse-v3-upgrade.cjs release-v3-baseline
+      - name: Check out the live v4.0 baseline
+        uses: actions/checkout@v4
+        with:
+          ref: '61d222ce1f853f1d8c5f6277cc57b3ca534c1ba5'
+          path: release-v40-baseline
+          persist-credentials: false
+      - name: Rehearse v4.0 upgrade, rollback, and recovery
+        run: node scripts/rehearse-v40-upgrade.cjs release-v40-baseline
       - uses: actions/upload-artifact@v4
         if: always()
         with:

@@ -54,7 +54,7 @@ function downloadStudyBackup(prefix='flight-school-backup-'){
 }
 backup=function(){
  clear();heading('Progress & backups');
- para('Your study history stays in this browser. Export a portable file to move it between devices or protect against browser data loss. Unfinished examinations are local-only and are not included in backups.');
+ para('Your study history stays in this browser. Export a portable file to move it between devices or protect against browser data loss. Unfinished timed exams and all Practice Test Library attempts stay in this browser and are not included in backups.');
  button('Export complete study backup',()=>{if(backupReloadRequired){showStale();return}downloadStudyBackup()});
  const label=document.createElement('label');label.textContent='Restore a backup file';
  const file=document.createElement('input');file.type='file';file.accept='.json,application/json';label.append(file);app.append(label);
