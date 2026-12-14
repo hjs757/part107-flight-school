@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Practice Test Library | Flight School</title><link rel="stylesheet" href="academy-theme.css">
+<style>
+:root{color-scheme:dark;--ink:#eef6ff;--muted:#b9cddd;--accent:#81deec;--base:#0b1422;--panel:#142438}
+*{box-sizing:border-box}body{margin:0;background:var(--base);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:920px;margin:auto;padding:22px clamp(14px,4vw,38px) 36px}a{color:var(--accent)}h1{font-size:clamp(2rem,7vw,3.8rem);letter-spacing:-.045em;line-height:1.05;margin:.15em 0 .4em}h2{line-height:1.25}
+.eyebrow{font-weight:750;font-size:.8rem;color:var(--accent);letter-spacing:.12em}.muted,footer{color:var(--muted)}.tile{background:var(--panel);border-radius:16px;border:1px solid #38536b;padding:clamp(12px,3vw,22px);margin-block:12px}.shelf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px}.shelf .tile{margin:0;display:flex;flex-direction:column}.shelf .tile h2{margin:.35em 0}.shelf .tile p{flex:1;margin:.35em 0 1em}
+button{font:inherit;min-height:44px;border-radius:9px;border:1px solid #7090a9;background:#213b54;color:var(--ink);cursor:pointer;padding:8px 12px}button:hover:not(:disabled){border-color:var(--accent)}button:disabled{opacity:.55;cursor:default}.primary{background:var(--accent);color:#102932;font-weight:750}.actions{display:flex;flex-wrap:wrap;gap:7px;margin-block:12px}.toolbar{justify-content:space-between}.choices{display:grid;gap:7px}.choices button{text-align:left}.choices button[aria-pressed=true]{background:#23536a;border-color:#a1ecf6}.jump{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:5px;margin-block:10px}.jump button{padding:4px}.jump button[data-answered=true]{background:#245144}.jump button[aria-current=step]{box-shadow:inset 0 0 0 2px var(--accent)}.status{color:#f5d293}.status:empty{display:none}progress{width:100%;height:8px;accent-color:var(--accent)}.review li{margin-block:12px}.review summary{cursor:pointer}.review p{margin:.5em 0}.prompt{font-size:clamp(1.25rem,5vw,1.62rem)}:focus-visible{outline:3px solid #ffd280;outline-offset:3px}[hidden]{display:none!important}
+</style></head><body><main>
+<a href="index.html">Back to Flight School</a>
+<header><p class="eyebrow">PART 107 / UNTIMED PRACTICE</p><h1 id="library-title" tabindex="-1">Practice Test Library</h1><p class="muted">Three different 25-question tests. Take them in any order, switch between them, and pick up where you left off without a timer. Answers save as you go.</p></header>
+<p id="status" class="status" role="status"></p>
+<section id="library"><div id="shelf" class="shelf" aria-label="Practice tests"></div></section>
+<section id="attempt" class="tile" aria-labelledby="test-title" hidden>
+ <div class="actions toolbar"><button id="pause" type="button">Save &amp; return to library</button><strong id="test-title"></strong></div>
+ <p id="counter" class="muted"></p><progress id="progress" max="25" value="0" aria-label="Questions answered"></progress>
+ <h2 id="stem" class="prompt" tabindex="-1"></h2><div id="choices" class="choices" role="group" aria-labelledby="stem"></div>
+ <div class="actions"><button id="prev" type="button">Previous</button><button id="next" type="button">Next question</button></div>
+ <details id="jump-menu"><summary>Jump to a question</summary><div class="jump" id="jump" role="group" aria-label="Question numbers"></div></details>
+ <div class="actions"><button id="finish" type="button" class="primary">Submit test</button></div>
+ <div id="confirm-submit" hidden><p id="submit-summary"></p><div class="actions"><button id="cancel-submit" type="button">Keep working</button><button id="submit-now" class="primary" type="button">Submit and see results</button></div></div>
+</section>
+<section id="results" class="tile" aria-labelledby="result-title" hidden>
+ <h2 id="result-title" tabindex="-1"></h2><p id="result-note"></p><ol id="review" class="review"></ol>
+ <div class="actions"><button id="return" type="button">Back to test library</button><button id="retake" type="button">Start a fresh attempt</button></div>
+ <div id="confirm-retake" hidden><p>Replace this test’s saved result with a fresh attempt? Your other tests and timed exams won’t change.</p><div class="actions"><button id="cancel-retake" type="button">Keep this result</button><button id="retake-now" class="primary" type="button">Start fresh</button></div></div>
+</section>
+<footer><p>Progress is saved in this browser on this device. These tests don’t sync, aren’t included in the study backup, and don’t affect your timed exam or study stats. Clearing site data can erase progress. Original practice questions, not an official FAA exam.</p></footer>
+<noscript>Enable JavaScript to open and save practice tests.</noscript>
+<script src="curriculum-v4.js" defer></script><script src="practice-tests.js" defer></script>
+</main></body></html>
