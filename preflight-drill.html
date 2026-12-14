@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Preflight Decisions | Flight School</title>
+<link rel="stylesheet" href="academy-theme.css">
+<style>
+:root{color-scheme:dark;--bg:#0b1422;--panel:#122438;--ink:#edf6fd;--soft:#b2c8db;--edge:#3d5a73;--blue:#81deec}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:880px;margin:auto;padding:18px clamp(14px,4vw,36px) 36px}a{color:var(--blue)}h1{font-size:clamp(2rem,7vw,4rem);margin:.12em 0 .25em;letter-spacing:-.04em;line-height:1.06}h2{line-height:1.24}.eyebrow{font-weight:750;font-size:.8rem;letter-spacing:.12em;color:var(--blue);margin-bottom:8px}header>p:last-child{color:var(--soft);max-width:60ch}
+figure{margin:15px 0 18px;border:1px solid var(--edge);border-radius:15px;overflow:hidden;background:#0f2032}figure img{display:block;width:100%;height:clamp(170px,44vw,260px);object-fit:cover;object-position:center 72%}figure:last-of-type img{object-position:center top}figcaption{padding:8px 11px;font-size:.875rem;color:var(--soft)}
+.modes,.choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}button{font:inherit;min-height:44px;border:1px solid #6a8aa3;border-radius:10px;background:#203a52;color:var(--ink);padding:8px 10px;cursor:pointer;overflow-wrap:anywhere}
+button:hover:not(:disabled){border-color:var(--blue)}button[aria-pressed=true],.primary{background:var(--blue);color:#102735;font-weight:750}button:disabled{cursor:default}.choices button{text-align:left}.choices .right{background:#18493d;border-color:#89d9b8}.choices .wrong{background:#50362e;border-color:#f7c59f}
+.card{background:var(--panel);border:1px solid var(--edge);border-radius:16px;padding:clamp(12px,3vw,22px);margin:12px 0}.muted{color:var(--soft)}.status-row{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}progress{width:100%;height:8px;accent-color:var(--blue)}.feedback{margin:12px 0;border-left:3px solid var(--blue);padding:1px 10px;background:#0f2133}summary{cursor:pointer;padding:8px 0}details p{margin:6px 0 10px}footer{color:var(--soft);font-size:.9rem}
+:focus-visible{outline:3px solid #ffd68e;outline-offset:3px}[hidden]{display:none!important}
+@media(max-width:360px){.choices{grid-template-columns:1fr}}
+</style>
+</head>
+<body><main>
+<a href="operations-lab.html">Back to Flight Operations</a>
+<header><p class="eyebrow">FLIGHT SCHOOL / SCENARIO PRACTICE</p><h1>Preflight Decisions</h1><p>Spot the hazard before takeoff. IMSAFE checks whether you’re fit to fly. PAVE checks the bigger picture: the pilot, aircraft, environment, and pressures around the flight.</p></header>
+<figure><img src="assets/preflight/usgs-preflight.jpg" alt="USGS field crew checks a small drone and controller by a landing pad." width="623" height="720"><figcaption>Final checks before takeoff. <a href="https://www.usgs.gov/media/images/aerial-imaging-and-mapping">USGS Aerial Imaging and Mapping</a> · Public domain. The photos show real fieldwork; the scenarios below are fictional.</figcaption></figure>
+<div class="modes" role="group" aria-label="Select a preflight checklist"><button id="imsafe" type="button" aria-pressed="true">IMSAFE · 6 scenarios</button><button id="pave" type="button" aria-pressed="false">PAVE · 4 scenarios</button></div>
+<section class="card" aria-label="Scenario practice">
+<div id="in-play">
+<div class="status-row muted"><span id="counter"></span><span id="score"></span></div>
+<progress id="progress" value="0" max="6" aria-label="Scenarios answered"></progress>
+<h2 id="question" tabindex="-1"></h2><p id="prompt" class="muted"></p>
+<div class="choices" id="answers" role="group" aria-labelledby="question"></div>
+<div class="feedback" id="feedback" role="status" hidden><p id="why"></p></div>
+<button id="next" type="button" class="primary" hidden>Next scenario</button>
+</div>
+<div id="done" hidden><h2 id="result" tabindex="-1"></h2><p id="summary" class="muted"></p><button type="button" id="replay" class="primary">Practice again</button></div>
+</section>
+<details class="card"><summary>Show the IMSAFE and PAVE checklists</summary>
+<p><strong>IMSAFE:</strong> Illness, Medication, Stress, Alcohol, Fatigue, Emotion. It fits inside the <strong>Pilot</strong> part of PAVE.</p>
+<p><strong>PAVE:</strong> Pilot, Aircraft, enVironment, External pressures. Watch for multiple hazards; these examples ask for the clearest one.</p>
+<p>Reference: <a href="https://www.faa.gov/sites/faa.gov/files/uas/resources/policy_library/remote_pilot_study_guide.pdf#page=63">FAA Remote Pilot Study Guide, p. 55</a>.</p></details>
+<figure><img src="assets/preflight/usgs-fieldwork.jpg" loading="lazy" alt="A USGS field crew with a hovering drone, surveying equipment and a picnic shelter nearby." width="960" height="540"><figcaption>USGS team collecting field data in Golden, Colorado. <a href="https://www.usgs.gov/media/images/collecting-data-using-uncrewed-aircraft-systems-uas">USGS fieldwork photo</a> · Public domain.</figcaption></figure>
+<footer>Training examples only. They don’t authorize flights or replace your preflight checks. Switching checklists restarts the drill. Drill scores don’t change study progress.</footer>
+<noscript><p>Enable JavaScript to answer scenarios. The checklists above still work as a reference.</p></noscript>
+<script src="preflight-drill.js" defer></script>
+</main></body>
+</html>
