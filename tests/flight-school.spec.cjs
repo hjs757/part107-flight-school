@@ -122,7 +122,41 @@ test('exam selection cards and scored topic breakdown reconcile with answer filt
 
 test('keyboard navigation and release visual evidence',async({page},testInfo)=>{await page.goto('/');await page.locator('.skip-link').focus();await page.keyboard.press('Enter');await expect(page.locator('#app')).toBeFocused();await expect(page.locator('#nav button[aria-current="page"]')).toHaveText('Home');await testInfo.attach('mission-control',{body:await page.screenshot({fullPage:true,animations:'disabled'}),contentType:'image/png'});await nav(page,'Exam');await testInfo.attach('exam-center',{body:await page.screenshot({fullPage:true,animations:'disabled'}),contentType:'image/png'});for(const path of ['regulations-lab.html','airspace-lab.html','weather-lab.html','performance-lab.html','operations-lab.html','chart-training.html','calculation-lab.html','illustrated-lessons.html']){await page.goto('/'+path);const menu=page.locator('.academy-switcher'),summary=menu.locator('summary');await summary.focus();await page.keyboard.press('Enter');await expect(menu.locator('details')).toHaveAttribute('open','');await page.keyboard.press('Tab');await expect(menu.locator('a').first()).toBeFocused();await expect(menu.locator('a[aria-current="page"]')).toHaveCount(1);expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBe(true);await testInfo.attach(path.replace('.html',''),{body:await page.screenshot({animations:'disabled'}),contentType:'image/png'})}});
 
-test('mobile primary navigation exposes five routes and accessible expandable tools',async({page})=>{await page.setViewportSize({width:375,height:812});await page.goto('/');const more=page.locator('#nav-more'),extra=page.locator('#nav-extra');await expect(more).toBeVisible();await expect(more).toHaveAttribute('aria-expanded','false');await expect(extra).toBeHidden();await expect(page.locator('#nav>button:visible')).toHaveCount(6);await more.focus();await page.keyboard.press('Enter');await expect(more).toHaveAttribute('aria-expanded','true');await expect(extra.locator('button:visible')).toHaveCount(13);await extra.getByRole('button',{name:'Intelligent study',exact:true}).click();await expect(extra).toBeHidden();await expect(page.getByRole('heading',{name:'Intelligent study',exact:true})).toBeVisible();await more.focus();await page.keyboard.press('Enter');await extra.locator('button').first().focus();await page.keyboard.press('Escape');await expect(extra).toBeHidden();await expect(more).toBeFocused();await expect(extra.locator('[aria-current=page]')).toHaveText('Intelligent study');await page.setViewportSize({width:1280,height:900});await expect(more).toBeHidden();await expect(extra.locator('button:visible')).toHaveCount(13)});
+test('compact phone navigation keeps four main routes in one row and groups the rest',async({page})=>{
+ const more=page.locator('#nav-more'),extra=page.locator('#nav-extra');
+ for(const width of [320,375,430]){
+  await page.setViewportSize({width,height:812});
+  await page.goto('/');
+  await expect(more).toHaveText('More');
+  await expect(more).toHaveAttribute('aria-expanded','false');
+  await expect(extra).toBeHidden();
+  const primary=page.locator('#nav>button:visible');
+  expect(await primary.allTextContents()).toEqual(['Home','Learn','Practice','Exam','More']);
+  const boxes=await primary.evaluateAll(bs=>bs.map(b=>{const r=b.getBoundingClientRect();return {top:r.top,width:r.width,height:r.height}}));
+  expect(new Set(boxes.map(b=>b.top)).size).toBe(1);
+  expect(boxes.every(b=>b.width>=44&&b.height>=44)).toBe(true);
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+ }
+ await more.focus();await page.keyboard.press('Enter');
+ await expect(more).toHaveAttribute('aria-expanded','true');
+ await expect(extra.locator('button:visible')).toHaveCount(14);
+ for(const name of ['Explore','Study tools','Your progress'])await expect(extra.getByRole('group',{name,exact:true})).toBeVisible();
+ await extra.getByRole('group',{name:'Explore'}).getByRole('button',{name:'Academies',exact:true}).click();
+ await expect(page.locator('a.academy-link')).toHaveCount(8);
+ await expect(extra).toBeHidden();
+ await expect(page.locator('#app')).toBeFocused();
+ await more.click();await extra.getByRole('button',{name:'Intelligent study',exact:true}).click();
+ await expect(page.getByRole('heading',{name:'Intelligent study',exact:true})).toBeVisible();
+ await expect(extra).toBeHidden();
+ await more.focus();await page.keyboard.press('Enter');
+ await extra.locator('button').first().focus();await page.keyboard.press('Escape');
+ await expect(extra).toBeHidden();await expect(more).toBeFocused();
+ await expect(extra.locator('[aria-current=page]')).toHaveText('Intelligent study');
+ await more.click();await page.getByRole('heading',{name:'Intelligent study',exact:true}).click();await expect(extra).toBeHidden();
+ await page.setViewportSize({width:1280,height:900});await expect(more).toBeHidden();
+ await expect(extra.locator('button:visible')).toHaveCount(14);
+ await expect(page.locator('#nav').getByRole('button',{name:'Academies',exact:true})).toBeVisible();
+});
 
 test('reconciled regulatory teaching locators exist and coverage totals remain synchronized',()=>{const fs=require('node:fs'),path=require('node:path'),rows=require('../acs-coverage-matrix.json'),html=fs.readFileSync(path.join(__dirname,'..','regulations-lab.html'),'utf8'),md=fs.readFileSync(path.join(__dirname,'..','docs','ACS_KNOWLEDGE_COVERAGE_MATRIX.md'),'utf8');for(const code of ["UA.I.B.K10","UA.I.B.K26","UA.I.C.K3","UA.I.E.K3c","UA.I.E.K3d","UA.I.F.K6"]){const row=rows.find(r=>r.code===code);expect(row.status).toBe('explicit-treatment');expect(row.independentApproval).toBe('pending');expect(html).toContain('<h2>'+row.evidence.at(-1).locator+'</h2>');expect(md).toContain('| '+code+' | '+row.topic+' | explicit-treatment |')}expect(md).toContain('| Total | 176 | 176 | 0 |')});
 
