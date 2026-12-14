@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read the Scene | Flight School</title>
+<link rel="stylesheet" href="academy-theme.css">
+<style>
+:root{color-scheme:dark;--bg:#0b1422;--panel:#132338;--text:#eef6fc;--muted:#bacbdd;--cyan:#80e0eb;--edge:#45647d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,sans-serif}
+main{max-width:880px;padding:24px clamp(14px,4vw,40px) 40px;margin:auto}a{color:var(--cyan)}
+h1{font-size:clamp(2.4rem,8vw,4.35rem);letter-spacing:-.045em;line-height:1.02;margin:.25em 0}h2{font-size:clamp(1.25rem,4vw,1.65rem);line-height:1.25;margin:.3em 0 .8em}
+.lead{color:var(--muted);max-width:56ch;margin:.25rem 0 1rem}.label,.kicker{font-size:.82rem;font-weight:750;letter-spacing:.12em;text-transform:uppercase;color:var(--cyan)}.label{margin:1.1rem 0 0}
+.practice{background:var(--panel);border:1px solid #344d67;border-radius:20px;padding:clamp(12px,3vw,24px)}
+.track{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;color:var(--muted)}
+progress{width:100%;height:8px;accent-color:var(--cyan);margin:8px 0 14px}
+.scene{margin:0 0 16px;border:1px solid var(--edge);border-radius:12px;overflow:hidden;background:#112237}.scene svg{display:block;width:100%;height:auto}
+.scene figcaption{font-size:.95rem;padding:9px 12px;color:#dfebf7}.scene svg text{font:700 18px system-ui,sans-serif;letter-spacing:.025em;fill:#f3f8fc}
+.scene svg .dark-label{fill:#12283b}.scene svg .minor{font-size:16px}
+.choices{display:grid;gap:8px}.choices button,.next{font:inherit;color:var(--text);min-height:46px;padding:10px 13px;border-radius:10px;border:1px solid #62849a;background:#1e3851;cursor:pointer}
+.choices button{text-align:left}.choices button:not(:disabled):hover{border-color:var(--cyan);background:#21465d}
+.choices button:disabled{cursor:default;opacity:1}.choices .correct{border-color:#75dfb6;background:#183e38}.choices .picked-wrong{border-color:#f5bf9e;background:#50362e}
+.next{background:#80e0eb;color:#0d2631;font-weight:750;margin-top:12px}.next:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid #ffd583;outline-offset:4px}.feedback{border-left:3px solid var(--cyan);padding:7px 12px;margin:14px 0 0;background:#102136}
+.result p,footer{color:var(--muted)}footer{margin-top:16px;font-size:.91rem}[hidden]{display:none!important}
+</style>
+</head>
+<body><main>
+<a class="academy-return" href="weather-lab.html">Back to Weather Academy</a>
+<header><p class="label">Flight School / Three-scene field drill</p><h1>Read the Scene</h1><p class="lead">The weather clue is in the picture. Read three illustrated scenes, make a call, and reveal the reason.</p></header>
+<section class="practice" aria-label="Weather field drill">
+<div class="track"><span id="round">Scene 1 of 3</span><span id="score">0 correct</span></div>
+<progress id="meter" aria-label="Scenes answered" value="0" max="3"></progress>
+<div id="playing">
+ <figure class="scene" id="sea-art">
+ <svg viewBox="0 0 480 225" role="img" aria-labelledby="sea-title sea-desc">
+  <title id="sea-title">Sunny coast on a quiet afternoon</title><desc id="sea-desc">Cool ocean on the left and sun-warmed land on the right. Warm air rises over land. The surface wind direction is the question.</desc>
+  <defs><linearGradient id="sea-sky" x2="0" y2="1"><stop stop-color="#285f87"/><stop offset="1" stop-color="#8bc6d9"/></linearGradient><linearGradient id="sea-water" x2="0" y2="1"><stop stop-color="#23788f"/><stop offset="1" stop-color="#174971"/></linearGradient></defs>
+  <path fill="url(#sea-sky)" d="M0 0h480v225H0z"/><circle cx="378" cy="48" r="25" fill="#ffe08b"/><circle cx="378" cy="48" r="33" fill="none" stroke="#ffd78a" stroke-opacity=".48" stroke-width="3"/>
+  <path fill="#b7a172" d="M202 173q34-28 72-32l206-12v96H198z"/><path fill="#746c4a" d="M214 191q42-33 99-30l167-16v80H214z"/>
+  <path fill="url(#sea-water)" d="M0 166h232l-34 59H0z"/><path d="M15 184h114m-95 14h133m-155 13h77m42-33h56" stroke="#87d8e2" stroke-linecap="round" opacity=".72" stroke-width="2"/>
+  <path d="M318 145q22-32 20-70m-10 12 10-12 11 9" fill="none" stroke="#fff1be" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M250 190h30v-20h-30zm-4-20 19-15 17 15z" fill="#202d36"/>
+  <text x="16" y="43">QUIET COAST</text><text x="16" y="66" class="minor">Mid-afternoon</text><text x="22" y="217">Cool water</text><text x="307" y="210">Warmer land</text>
+ </svg><figcaption>Strong sunshine, weak background winds, and land warmer than the water.</figcaption>
+ </figure>
+ <figure class="scene" id="ridge-art" hidden>
+ <svg viewBox="0 0 480 225" role="img" aria-labelledby="ridge-title ridge-desc">
+  <title id="ridge-title">Stable wind crossing a ridge</title><desc id="ridge-desc">The wind arrow points left to right across a ridge. The western slope is labeled A and the eastern slope B.</desc>
+  <defs><linearGradient id="ridge-sky" x2="0" y2="1"><stop stop-color="#203654"/><stop offset="1" stop-color="#4b7185"/></linearGradient></defs>
+  <path fill="url(#ridge-sky)" d="M0 0h480v225H0z"/><path d="M0 177l66-20 28 10 74-69 58-43 26 25 65 85 35 14 44-21 84 21v46H0z" fill="#52665d"/>
+  <path d="M0 193l67-18 43 14 117-134-9 59 44-14 54 71 59 22 50-20 55 18v34H0z" fill="#273f43"/>
+  <path d="M52 36h342m-17-10 17 10-17 10" stroke="#92eff4" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="18" y="23" class="minor">Wind blows left to right</text>
+  <g stroke="#e4fbff" stroke-width="2" fill="#244460"><circle cx="132" cy="155" r="15"/><circle cx="332" cy="155" r="15"/></g>
+  <text x="126" y="162">A</text><text x="326" y="162">B</text><text x="18" y="214">Upwind slope</text><text x="293" y="214">Downwind slope</text>
+ </svg><figcaption>Strong wind crosses the ridge from A toward B in stable air.</figcaption>
+ </figure>
+ <figure class="scene" id="fog-art" hidden>
+ <svg viewBox="0 0 480 225" role="img" aria-labelledby="fog-title fog-desc">
+  <title id="fog-title">A low field just before sunrise</title><desc id="fog-desc">A clear starry sky is visible over a shallow patch of fog close to the ground.</desc>
+  <defs><linearGradient id="fog-sky" x2="0" y2="1"><stop stop-color="#111e41"/><stop offset="1" stop-color="#745d81"/></linearGradient></defs>
+  <path fill="url(#fog-sky)" d="M0 0h480v225H0z"/>
+  <g fill="#fce7bc"><circle cx="77" cy="69" r="2"/><circle cx="164" cy="32" r="2"/><circle cx="211" cy="53" r="2"/><circle cx="298" cy="35" r="2"/><circle cx="412" cy="61" r="2"/><path d="M353 27a22 22 0 1 0 23 31 22 22 0 0 1-23-31z"/></g>
+  <path d="M0 159q91-30 155 3t144 0q110-37 181-16v79H0z" fill="#243d42"/><path d="M38 172v-27l14-11 14 11v27zM366 177v-24l14-11 14 11v24z" fill="#172943"/>
+  <g fill="none" stroke="#c3d6e5" stroke-linecap="round"><path d="M70 174q80-15 175-2t144-5" opacity=".74" stroke-width="9"/><path d="M29 188q109-11 212 0t211-6" opacity=".58" stroke-width="8"/><path d="M96 201h205m23-4h75" opacity=".38" stroke-width="7"/></g>
+  <text x="16" y="26">BEFORE SUNRISE</text><text x="18" y="215" class="minor">Shallow fog in the low ground</text>
+ </svg><figcaption>Clear skies, light wind, damp ground, and a shallow layer of fog before sunrise.</figcaption>
+ </figure>
+ <h2 id="question" tabindex="-1">Which way does the daytime sea breeze blow at the surface?</h2>
+ <div id="choices" class="choices" role="group" aria-labelledby="question"></div>
+ <div id="feedback" class="feedback" aria-live="polite" hidden><p id="why"></p><a id="source" href="https://forecast.weather.gov/glossary.php?word=Sea+Breeze">Read the National Weather Service explanation</a></div>
+ <button id="next" class="next" type="button" disabled>Next scene</button>
+</div>
+<div id="done" class="result" hidden>
+ <h2 id="result" tabindex="-1"></h2><p>No timer and no study stats changed. Replay to see how quickly you can spot the clues.</p>
+ <button class="next" type="button" id="replay">Play again</button>
+</div>
+<noscript><p>Enable JavaScript to play this drill, or return to the Weather Academy for reference material.</p></noscript>
+</section>
+<footer>Fictional training scenes. Not live weather, flight advice, or an official FAA exam.</footer>
+<script src="weather-field-drill.js" defer></script>
+</main></body></html>

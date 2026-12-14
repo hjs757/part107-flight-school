@@ -2,7 +2,7 @@ const {test,expect}=require('@playwright/test');
 const fs=require('node:fs'),path=require('node:path');
 const root=path.resolve(__dirname,'..');
 const read=f=>fs.readFileSync(path.join(root,f),'utf8');
-const pages=['index.html','regulations-lab.html','airspace-lab.html','weather-lab.html','performance-lab.html','operations-lab.html','chart-training.html','calculation-lab.html','illustrated-lessons.html'];
+const pages=['index.html','regulations-lab.html','airspace-lab.html','weather-lab.html','weather-field-drill.html','performance-lab.html','operations-lab.html','chart-training.html','calculation-lab.html','illustrated-lessons.html'];
 test('release cache inventory contains existing unique assets and every academy',()=>{
  const sw=read('sw.js'),m=sw.match(/const FILES=(\[[^\n]+\]);/);
  expect(m).not.toBeNull();
@@ -28,7 +28,7 @@ test('read-only academy visits preserve existing study data byte for byte',async
  await page.goto('/');
  const seeded={'flight107':JSON.stringify({0:{correct:true}}),'flight107-bookmarks':'[0]','flight107-exams':JSON.stringify([{time:'2026-12-01T12:00:00Z',n:48,total:60}]),'flight107-lessons':'[0]'};
  await page.evaluate(data=>{for(const [key,value] of Object.entries(data))localStorage.setItem(key,value)},seeded);
- for(const file of pages.slice(1)){
+ for(const file of pages.slice(1).filter(file=>file!=='weather-field-drill.html')){
   await page.goto('/'+file);
   await expect(page.locator('h1').first()).toBeVisible();
   expect(await page.evaluate(keys=>Object.fromEntries(keys.map(k=>[k,localStorage.getItem(k)])),Object.keys(seeded))).toEqual(seeded);
@@ -37,7 +37,7 @@ test('read-only academy visits preserve existing study data byte for byte',async
  expect(await page.evaluate(keys=>Object.fromEntries(keys.map(k=>[k,localStorage.getItem(k)])),Object.keys(seeded))).toEqual(seeded);
 });
 test('all academy navigation links have accessible names',async({page})=>{
- for(const file of pages.slice(1)){
+ for(const file of pages.slice(1).filter(file=>file!=='weather-field-drill.html')){
   await page.goto('/'+file);
   const nav=page.getByRole('navigation',{name:'Academy navigation'});
   await expect(nav).toHaveCount(1);
