@@ -86,8 +86,16 @@ test('the installed test library resumes while offline',async({page,context,brow
  try{
   await page.reload();
   await expect(page.locator('#test-title')).toHaveText('Practice Test C');
+  // Some static hosts redirect the .html URL to this clean path.
+  await page.goto('/practice-tests#c');
+  await expect(page.locator('#test-title')).toHaveText('Practice Test C');
   await expect(page.locator('#choices button').first()).toHaveAttribute('aria-pressed','true');
   await page.getByRole('button',{name:'Next question'}).click();
+  await page.goto('/weather-field-drill');
+  await expect(page.getByRole('heading',{name:'Read the Scene',exact:true})).toBeVisible();
+  await page.locator('#choices button').first().click();
+  await expect(page.locator('#feedback')).toBeVisible();
+  await page.goto('/practice-tests#c');
   await expect(page.locator('#counter')).toContainText('Question 2 of 25');
  }finally{await context.setOffline(false)}
 });
