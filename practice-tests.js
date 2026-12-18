@@ -8,6 +8,12 @@
   ['REG-SPEED-001','REG-REC-001','REG-HAZ-001','REG-RID-002','REG-REG-002','REG-OOP-002','REG-VEH-001','REG-NIGHT-002','AIR-SYM-002','AIR-SYM-003','AIR-SHELF-002','AIR-E-001','AIR-E-002','AIR-GRID-001','AIR-GRID-002','WX-HORIZ-001','WX-CEIL-001','PER-CG-001','OPS-EMERG-001','OPS-PAVE-001','OPS-LOST-001','OPS-RADIO-001','OPS-TOWER-001','OPS-PATTERN-001','OPS-IMSAFE-001'],
   ['REG-OOP-003','REG-SUP-001','REG-MOVE-001','REG-MULTI-001','REG-NIGHT-003','REG-REPORT-002','REG-EMERG-001','REG-DROP-001','AIR-AUTH-002','AIR-AUTH-003','AIR-MEF-002','AIR-OBS-001','AIR-SUA-001','AIR-TFR-002','AIR-CS-001','WX-TAF-001','WX-DA-001','PER-RESERVE-001','OPS-RADIO-002','OPS-AIRPORT-001','OPS-VO-002','OPS-VLOS-001','OPS-PAYLOAD-001','OPS-CRM-001','OPS-ABORT-001']
  ];
+ const EXHIBITS=Object.freeze({
+  'norfolk-north':{alt:'Norfolk chart excerpt. Norfolk Class C is labeled above a magenta boundary. In the bay sector the numeral 40 is stacked above 12.',caption:'Norfolk inset: Chesapeake Bay shelf'},
+  'norfolk-spit':{alt:'Norfolk chart excerpt near Willoughby Spit and Chamberlin Hotel. A magenta shelf label shows 40 stacked above 20.',caption:'Norfolk inset: Willoughby Spit shelf'},
+  'norfolk-buckroe':{alt:'Norfolk chart excerpt with Buckroe Beach shoreline. Just inland an obstacle symbol is labeled 524 with 516 in parentheses.',caption:'Norfolk inset: obstacle near Buckroe Beach'}
+ });
+ const exhibitKnown=id=>typeof id==='string'&&Object.prototype.hasOwnProperty.call(EXHIBITS,id);
  const ITEMS=new Map(curriculumV4.map(q=>[q.id,q]));
  const el=id=>document.getElementById(id);
  const key=id=>'flight107-untimed-form-'+id;
@@ -23,8 +29,14 @@
   return ids.map((_,i)=>{
    const q=ITEMS.get(ids[(i*9)%ids.length]);
    if(!q?.sourceReview||q.choices.length!==3||q.rationales.length!==3)throw Error('Question set unavailable');
-   const shift=(i*2+FORM_IDS.indexOf(id))%3;
-   return {id:q.id,topic:q.topic,stem:q.stem,choices:q.choices.map((_,j)=>q.choices[(j+shift)%3]),correct:(q.correct-shift+3)%3,why:q.rationales[q.correct],source:q.source};
+   // Randomize choices once for each new attempt. The saved snapshot, never
+   // this function, determines displayed choices and scoring on resume.
+   const order=[0,1,2];
+   for(let j=order.length-1;j>0;j--){
+    const k=Math.floor(Math.random()*(j+1));
+    [order[j],order[k]]=[order[k],order[j]];
+   }
+   return {id:q.id,topic:q.topic,stem:q.stem,choices:order.map(j=>q.choices[j]),correct:order.indexOf(q.correct),why:q.rationales[q.correct],source:q.source,...(exhibitKnown(q.exhibit)?{exhibit:q.exhibit}:{})};
   });
  }
  function valid(q){
@@ -99,12 +111,23 @@
   record=saved;notice('');
   if(record.finished)showResults();else showQuestion(focus);
  }
+ function exhibit(q){
+  if(!exhibitKnown(q.exhibit))return null;
+  const data=EXHIBITS[q.exhibit];
+  const fig=block('figure',undefined,'exam-exhibit'),a=block('a'),img=block('img');
+  img.src='assets/charts/exam-'+q.exhibit+'.png';img.alt=data.alt;
+  a.href=img.src;a.target='_blank';a.rel='noopener noreferrer';
+  a.setAttribute('aria-label','Open larger '+data.caption);a.append(img);
+  fig.append(a,block('figcaption',data.caption+' · FAA Washington Sectional, Oct 29, 2026. Study only, not for navigation.'));
+  return fig;
+ }
  function showQuestion(focus){
   visibility('attempt');
   const {at,answers,questions}=record,q=questions[at];
   el('test-title').textContent=title(active);
   el('counter').textContent='Question '+(at+1)+' of '+questions.length+' · '+count(record)+' answered · '+q.topic;
   el('progress').value=count(record);el('stem').textContent=q.stem;
+  const exhibitView=el('exhibit'),figure=exhibit(q);exhibitView.replaceChildren(...(figure?[figure]:[]));
   const choices=el('choices');choices.replaceChildren();
   q.choices.forEach((text,i)=>{
    const b=btn(text,()=>{
@@ -133,7 +156,8 @@
   record.questions.forEach((q,i)=>{
    const li=block('li'),d=block('details'),a=record.answers[i],summary=block('summary',(a===q.correct?'Correct':a===null?'Unanswered':'Missed')+' · '+q.stem);
    const link=block('a','Source reference');link.href=q.source;link.target='_blank';link.rel='noopener noreferrer';
-   d.append(summary,block('p','Your answer: '+(a===null?'Unanswered':q.choices[a])),block('p','Correct answer: '+q.choices[q.correct]),block('p',q.why),link);li.append(d);review.append(li);
+   d.append(summary);const figure=exhibit(q);if(figure)d.append(figure);
+   d.append(block('p','Your answer: '+(a===null?'Unanswered':q.choices[a])),block('p','Correct answer: '+q.choices[q.correct]),block('p',q.why),link);li.append(d);review.append(li);
   });
   el('result-title').focus();
  }

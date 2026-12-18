@@ -99,3 +99,62 @@ test('the installed test library resumes while offline',async({page,context,brow
   await expect(page.locator('#counter')).toContainText('Question 2 of 25');
  }finally{await context.setOffline(false)}
 });
+
+test('choice shuffle keeps the keyed text and existing attempts stable, and changes only on retake',async({page})=>{
+ await page.addInitScript(()=>{
+  let seed=0x863302;
+  Math.random=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296);
+ });
+ await page.goto('/practice-tests.html');
+ const key=keys[0];
+ const snapshot=()=>page.evaluate(k=>JSON.parse(localStorage.getItem(k)),key);
+ // Seed a legacy attempt first (the old A B C rotation).
+ await page.getByRole('button',{name:'Start Test A'}).click();
+ const started=await snapshot();
+ const originals=await page.evaluate(()=>Object.fromEntries(curriculumV4.map(q=>[q.id,q])));
+ const legacy=started.questions.map((q,i)=>{
+  const source=originals[q.id],shift=(i*2)%3;
+  return {...q,choices:source.choices.map((_,j)=>source.choices[(j+shift)%3]),correct:(source.correct-shift+3)%3};
+ });
+ await page.evaluate(({key,started,legacy})=>{
+  started.questions=legacy;
+  started.answers[0]=legacy[0].correct;started.at=1;started.rev+=5;
+  localStorage.setItem(key,JSON.stringify(started));
+ },{key,started,legacy});
+ await page.reload();
+ const resumed=await snapshot();
+ expect(resumed.questions).toEqual(legacy);
+ await expect(page.locator('#counter')).toContainText('Question 2 of 25 · 1 answered');
+ await page.getByRole('button',{name:'Submit test',exact:true}).click();
+ await page.getByRole('button',{name:'Submit and see results'}).click();
+ await expect(page.getByRole('heading',{name:'Practice Test A: 1 of 25 correct'})).toBeVisible();
+ await page.getByRole('button',{name:'Start a fresh attempt'}).click();
+ await page.getByRole('button',{name:'Start fresh',exact:true}).click();
+ const updated=await snapshot();
+ expect(updated.questions.map(q=>q.id)).toEqual(legacy.map(q=>q.id));
+ expect(updated.questions.map(q=>q.correct)).not.toEqual(legacy.map(q=>q.correct));
+ expect(new Set(updated.questions.map(q=>q.correct)).size).toBe(3);
+ for(const q of updated.questions){
+  expect(q.choices[q.correct]).toBe(originals[q.id].choices[originals[q.id].correct]);
+  expect([...q.choices].sort()).toEqual([...originals[q.id].choices].sort());
+ }
+ await page.reload();
+ expect((await snapshot()).questions).toEqual(updated.questions);
+});
+
+test('each form carries a dated chart exhibit that stays with the saved question',async({page})=>{
+ await page.goto('/practice-tests.html');
+ for(const [i,id] of ['A','B','C'].entries()){
+  await page.getByRole('button',{name:'Start Test '+id}).click();
+  const data=await page.evaluate(k=>JSON.parse(localStorage.getItem(k)),keys[i]);
+  const chartAt=data.questions.findIndex(q=>Boolean(q.exhibit));
+  expect(chartAt).toBeGreaterThanOrEqual(0);
+  await page.getByRole('button',{name:'Question '+(chartAt+1)+', unanswered',exact:true}).click();
+  await expect(page.locator('#exhibit img')).toBeVisible();
+  await expect(page.locator('#exhibit figcaption')).toContainText('Study only, not for navigation');
+  await expect.poll(()=>page.locator('#exhibit img').evaluate(img=>img.naturalWidth)).toBeGreaterThan(0);
+  await page.reload();
+  await expect(page.locator('#exhibit img')).toBeVisible();
+  await page.getByRole('button',{name:'Save & return to library'}).click();
+ }
+});

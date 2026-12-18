@@ -252,9 +252,9 @@ const curriculumV4 = [
       "36 calendar months"
     ],
     "rationales": [
-      "The applicable recurrent knowledge requirement uses 24 calendar months.",
-      "Annual recurrence is not the ordinary rule.",
-      "36 months exceeds the interval."
+      "Under §107.65, an applicable initial or recurrent qualification must have been completed within the preceding 24 calendar months. This is a recency rule, not an expiration date for the certificate.",
+      "The ordinary recency rule is not annual.",
+      "36 calendar months exceeds the ordinary recency window."
     ],
     "correct": 0,
     "source": "https://www.ecfr.gov/current/title-14/section-107.65",
@@ -263,10 +263,10 @@ const curriculumV4 = [
     "acsKnowledge": "UA.I.C.K4",
     "acsMappingStatus": "editor-mapped",
     "sourceReview": {
-      "date": "2026-12-07",
-      "asOf": "2026-12-03",
-      "state": "regulatory-text-checked",
-      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+      "date": "2026-12-18",
+      "state": "targeted-editorial-check",
+      "reference": "https://www.ecfr.gov/current/title-14/section-107.65",
+      "scope": "Updated wording, answer and rationale; independent review pending"
     }
   },
   {
@@ -488,29 +488,30 @@ const curriculumV4 = [
   {
     "id": "AIR-SHELF-001",
     "topic": "Airspace",
-    "stem": "A fictional Class B shelf has standard limits labeled 100/30, with no plus notation. What is the floor?",
+    "stem": "Refer to the Norfolk sectional excerpt. What is the lower limit of the Class C shelf labeled over the Chesapeake Bay, north of Norfolk International?",
     "choices": [
-      "3000 ft MSL",
-      "300 ft MSL",
-      "10000 ft MSL"
+      "1,200 ft MSL",
+      "1,200 ft AGL",
+      "4,000 ft MSL"
     ],
     "rationales": [
-      "Shelf numbers are hundreds of feet MSL; the lower number is the floor.",
-      "The lower figure is expressed in hundreds of feet MSL.",
-      "The upper figure is the ceiling."
+      "The chart shows 40 over 12. The lower number is the shelf floor in hundreds of feet MSL.",
+      "The chart numbers here use MSL, not height above the local ground or water.",
+      "4,000 ft MSL is the upper limit, not the floor."
     ],
     "correct": 0,
-    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20260122.pdf#page=16",
+    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20260709.pdf#page=16",
     "acsTask": "UA.II.A",
     "status": "draft-review",
     "acsKnowledge": "UA.II.A.K1a",
     "acsMappingStatus": "editor-mapped",
     "sourceReview": {
-      "date": "2026-12-07",
-      "state": "chart-text-checked",
-      "reference": "FAA Chart Users' Guide Jan 22 2026, pp. 15–17 and 26–27, indexed text; screenshots inaccessible",
-      "scope": "Editorial check of stem, keyed answer and distractors; independent approval pending"
-    }
+      "date": "2026-12-18",
+      "state": "targeted-editorial-check",
+      "reference": "https://aeronav.faa.gov/user_guide/cug-complete_20260709.pdf#page=16",
+      "scope": "Updated wording, answer and rationale; independent review pending"
+    },
+    "exhibit": "norfolk-north"
   },
   {
     "id": "AIR-ALT-001",
@@ -622,16 +623,16 @@ const curriculumV4 = [
   {
     "id": "WX-CEIL-001",
     "topic": "Weather",
-    "stem": "A METAR includes SCT005 BKN012 OVC030. What is the reported ceiling?",
+    "stem": "A METAR includes SCT005 BKN012 OVC030. What ceiling is reported above the reporting airport?",
     "choices": [
-      "1200 ft AGL",
-      "500 ft AGL",
-      "3000 ft AGL"
+      "1,200 ft",
+      "500 ft",
+      "3,000 ft"
     ],
     "rationales": [
-      "The lowest broken or overcast layer defines the ceiling here.",
-      "Scattered clouds do not constitute a ceiling.",
-      "The overcast layer is higher than the broken layer."
+      "BKN012 is the lowest broken or overcast layer, giving a ceiling 1,200 feet above the reporting airport.",
+      "SCT005 reports scattered clouds; a scattered layer does not set the ceiling.",
+      "OVC030 is an overcast layer, but BKN012 is already the lower qualifying layer."
     ],
     "correct": 0,
     "source": "https://aviationweather.gov/help/data/",
@@ -640,10 +641,10 @@ const curriculumV4 = [
     "acsKnowledge": "UA.III.A.K2",
     "acsMappingStatus": "editor-mapped",
     "sourceReview": {
-      "date": "2026-12-07",
-      "state": "guidance-checked",
-      "reference": "NWS Aviation Weather Center product information",
-      "scope": "keyed answer and distractors reviewed against retrieved guidance; independent approval pending"
+      "date": "2026-12-18",
+      "state": "targeted-editorial-check",
+      "reference": "https://aviationweather.gov/help/data/",
+      "scope": "Updated wording, answer and rationale; independent review pending"
     }
   },
   {
@@ -871,21 +872,21 @@ const curriculumV4 = [
       "To use the configured return altitude as airspace authorization"
     ],
     "rationales": [
-      "Review manufacturer-specific lost-link response, route, obstacles, energy and authorization limits. Automatic return is not universal and may depend on valid navigation.",
-      "Lost-link behavior is aircraft- and configuration-specific; the return route is not guaranteed.",
-      "A configured altitude does not grant permission to enter airspace."
+      "Check the aircraft manufacturer’s lost-link behavior. FAA preflight guidance calls for verifying the control links and considering foreseeable contingencies; the correct response depends on the aircraft, its setup and the site.",
+      "A return path cannot be assumed from the outbound track.",
+      "A programmed altitude never substitutes for airspace authorization."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/section-107.49",
+    "source": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_107-2A.pdf#page=20",
     "acsTask": "UA.V.C",
     "status": "draft-review",
     "acsKnowledge": "UA.V.C.K3",
     "acsMappingStatus": "editor-mapped",
     "sourceReview": {
-      "date": "2026-12-07",
-      "asOf": "2026-12-03",
-      "state": "regulatory-text-checked",
-      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+      "date": "2026-12-18",
+      "state": "targeted-editorial-check",
+      "reference": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_107-2A.pdf#page=20",
+      "scope": "Updated wording, answer and rationale; independent review pending"
     }
   },
   {
@@ -1549,7 +1550,7 @@ const curriculumV4 = [
       "A magenta transition vignette identifies a 700-ft floor rather than a 1,200-ft floor."
     ],
     "correct": 0,
-    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20260122.pdf#page=16",
+    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20260709.pdf#page=17",
     "acsTask": "UA.II.A",
     "status": "draft-review",
     "acsKnowledge": "UA.II.A.K1d",
@@ -1564,29 +1565,30 @@ const curriculumV4 = [
   {
     "id": "AIR-SHELF-002",
     "topic": "Airspace",
-    "stem": "A fictional Class C shelf has ordinary limits 40/15, with no plus notation. The terrain beneath your drone is 1,200 ft MSL, and your proposed flight is at 300 ft AGL inside the lateral shelf boundary. Where is the aircraft?",
+    "stem": "Refer to the Norfolk sectional excerpt. In the Class C shelf sector labeled 40/20 near Willoughby Spit, assume terrain is 30 ft MSL and you fly 350 ft AGL. Consider only that shelf. Where are you relative to its floor?",
     "choices": [
-      "The aircraft reaches the shelf floor at 1,500 ft MSL",
-      "The aircraft remains below the shelf because 300 is less than 1,500",
-      "The aircraft is at 1,200 ft MSL, below the shelf floor"
+      "Below the shelf; the aircraft is at 380 ft MSL",
+      "At the shelf floor; the aircraft is at 2,000 ft MSL",
+      "In the shelf; its floor is 200 ft MSL"
     ],
     "rationales": [
-      "1,200 + 300 = 1,500 ft MSL; the lower label is the floor.",
-      "AGL and MSL cannot be compared directly; add local terrain elevation.",
-      "1,200 ft MSL is terrain elevation, not aircraft altitude."
+      "30 + 350 = 380 ft MSL. The lower chart number 20 means 2,000 ft MSL, so the stated flight is below this shelf. Other airspace and restrictions are not evaluated.",
+      "2,000 ft MSL is the charted floor, not the aircraft altitude in this scenario.",
+      "Charted shelf numbers are in hundreds of feet MSL. The 20 marks 2,000 feet."
     ],
     "correct": 0,
-    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20260122.pdf#page=16",
+    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20260709.pdf#page=16",
     "acsTask": "UA.II.A",
     "status": "draft-review",
     "acsKnowledge": "UA.II.A.K1b",
     "acsMappingStatus": "editor-mapped",
     "sourceReview": {
-      "date": "2026-12-07",
-      "state": "chart-text-checked",
-      "reference": "FAA Chart Users' Guide Jan 22 2026, pp. 15–17 and 26–27, indexed text; screenshots inaccessible",
-      "scope": "Editorial check of stem, keyed answer and distractors; independent approval pending"
-    }
+      "date": "2026-12-18",
+      "state": "targeted-editorial-check",
+      "reference": "https://aeronav.faa.gov/user_guide/cug-complete_20260709.pdf#page=16",
+      "scope": "Updated wording, answer and rationale; independent review pending"
+    },
+    "exhibit": "norfolk-spit"
   },
   {
     "id": "AIR-E-001",
@@ -1861,29 +1863,30 @@ const curriculumV4 = [
   {
     "id": "AIR-OBS-001",
     "topic": "Airspace",
-    "stem": "A fictional obstacle is labeled 780 (320). Which figure is its height above local ground?",
+    "stem": "Refer to the Norfolk sectional excerpt. Just west of the Buckroe Beach shoreline, locate the obstacle marked 524 (516). How high is the top above the ground at that obstacle?",
     "choices": [
-      "320 ft",
-      "780 ft",
-      "460 ft"
+      "516 ft",
+      "524 ft",
+      "8 ft"
     ],
     "rationales": [
-      "Parentheses indicate obstacle height AGL where shown.",
-      "780 is the top elevation MSL.",
-      "460 is the implied ground elevation MSL."
+      "516 feet is the parenthetical height above ground at the obstacle.",
+      "524 feet is the top elevation above mean sea level.",
+      "Subtracting gives an implied base elevation of 8 feet MSL, not the obstacle height."
     ],
     "correct": 0,
-    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20260122.pdf#page=11",
+    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20260709.pdf#page=11",
     "acsTask": "UA.V.B",
     "status": "draft-review",
     "acsKnowledge": "UA.V.B.K6a",
     "acsMappingStatus": "editor-mapped",
     "sourceReview": {
-      "date": "2026-12-07",
-      "state": "chart-text-checked",
-      "reference": "FAA Chart Users' Guide Jan 22 2026, p. 11, obstacle labels; screenshot unavailable",
-      "scope": "Editorial check of stem, keyed answer and distractors; independent approval pending"
-    }
+      "date": "2026-12-18",
+      "state": "targeted-editorial-check",
+      "reference": "https://aeronav.faa.gov/user_guide/cug-complete_20260709.pdf#page=11",
+      "scope": "Updated wording, answer and rationale; independent review pending"
+    },
+    "exhibit": "norfolk-buckroe"
   },
   {
     "id": "AIR-OBS-002",
@@ -2223,9 +2226,9 @@ const curriculumV4 = [
       "Only the sectional's airport color, assuming it determines current effective hours"
     ],
     "rationales": [
-      "Conditions and airspace status may change with tower hours.",
-      "Tower closure may change frequencies and airspace status; check current publications and notices.",
-      "A chart symbol alone does not establish effective hours."
+      "Use the current Chart Supplement and NOTAMs to check the tower schedule and applicable advisory frequency, and verify the effective airspace designation for the actual time. Don’t assume every part-time tower leaves the same class of airspace.",
+      "The daytime tower frequency alone does not establish the off-hours airspace or applicable frequency.",
+      "The sectional airport color by itself does not establish effective hours."
     ],
     "correct": 0,
     "source": "https://www.faa.gov/air_traffic/publications/aim_html/chap4_section_1.html",
@@ -2234,10 +2237,10 @@ const curriculumV4 = [
     "status": "draft-review",
     "acsMappingStatus": "editor-mapped",
     "sourceReview": {
-      "date": "2026-12-07",
-      "state": "guidance-checked",
-      "reference": "FAA AIM 4-1-9 and UAS AIP ENR 8.8",
-      "scope": "keyed answer and distractors reviewed against retrieved guidance; independent approval pending"
+      "date": "2026-12-18",
+      "state": "targeted-editorial-check",
+      "reference": "https://www.faa.gov/air_traffic/publications/aim_html/chap4_section_1.html",
+      "scope": "Updated wording, answer and rationale; independent review pending"
     }
   },
   {
@@ -2657,21 +2660,21 @@ const curriculumV4 = [
       "Hold near the original site until the low-battery failsafe initiates"
     ],
     "rationales": [
-      "Use the prebriefed safe alternative when feasible.",
-      "A preflight plan must be reassessed when conditions change.",
-      "Waiting for automatic recovery can consume the energy needed for a safe alternative."
+      "If the alternate is safe and viable, use the contingency rather than forcing a recovery into the new hazard. The FAA discusses having a safe emergency landing area as a mitigation.",
+      "A planned site does not remain acceptable after it becomes unsafe.",
+      "Waiting for the failsafe can consume the power margin you already have for the viable alternate."
     ],
     "correct": 0,
-    "source": "https://www.ecfr.gov/current/title-14/section-107.19",
+    "source": "https://www.faa.gov/sites/faa.gov/files/2021-08/OOP_Final%20Rule.pdf#page=35",
     "acsTask": "UA.V.C",
     "status": "draft-review",
     "acsKnowledge": "UA.V.C.K1",
     "acsMappingStatus": "editor-mapped",
     "sourceReview": {
-      "date": "2026-12-07",
-      "asOf": "2026-12-03",
-      "state": "regulatory-text-checked",
-      "scope": "stem, keyed answer and rationale compared with applicable eCFR text; independent approval pending"
+      "date": "2026-12-18",
+      "state": "targeted-editorial-check",
+      "reference": "https://www.faa.gov/sites/faa.gov/files/2021-08/OOP_Final%20Rule.pdf#page=35",
+      "scope": "Updated wording, answer and rationale; independent review pending"
     }
   }
 ];
