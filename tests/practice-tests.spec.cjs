@@ -111,7 +111,7 @@ test('choice shuffle keeps the keyed text and existing attempts stable, and chan
  // Seed a legacy attempt first (the old A B C rotation).
  await page.getByRole('button',{name:'Start Test A'}).click();
  const started=await snapshot();
- const originals=await page.evaluate(()=>Object.fromEntries(curriculumV4.map(q=>[q.id,q])));
+ const originals=await page.evaluate(()=>Object.fromEntries(curriculumV4.map(q=>[q.id,{...q,...PRACTICE_EDITS[q.id]}])));
  const legacy=started.questions.map((q,i)=>{
   const source=originals[q.id],shift=(i*2)%3;
   return {...q,choices:source.choices.map((_,j)=>source.choices[(j+shift)%3]),correct:(source.correct-shift+3)%3};
@@ -159,3 +159,11 @@ test('each form carries a dated chart exhibit that stays with the saved question
   await page.getByRole('button',{name:'Save & return to library'}).click();
  }
 });
+
+ test('fixed-form edits do not mutate the review-ledger curriculum',async({page})=>{
+ await page.goto('/practice-tests.html');
+ const state=await page.evaluate(()=>({base:curriculumV4.find(q=>q.id==='AIR-SHELF-001'),overlay:PRACTICE_EDITS['AIR-SHELF-001']}));
+ expect(state.base.stem).toContain('fictional Class B');
+ expect(state.base.exhibit).toBeUndefined();
+ expect(state.overlay.exhibit).toBe('norfolk-north');
+ });

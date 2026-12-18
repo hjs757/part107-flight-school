@@ -1,4 +1,147 @@
 'use strict';
+// Scoped to the fixed study forms. The curated/timed curriculum and its review signatures stay unchanged.
+const PRACTICE_EDITS={
+  "REG-REC-001": {
+    "rationales": [
+      "Under §107.65, an applicable initial or recurrent qualification must have been completed within the preceding 24 calendar months. This is a recency rule, not an expiration date for the certificate.",
+      "The ordinary recency rule is not annual.",
+      "36 calendar months exceeds the ordinary recency window."
+    ],
+    "sourceReview": {
+      "date": "2026-12-18",
+      "state": "targeted-editorial-check",
+      "reference": "https://www.ecfr.gov/current/title-14/section-107.65",
+      "scope": "Updated wording, answer and rationale; independent review pending"
+    }
+  },
+  "AIR-SHELF-001": {
+    "stem": "Refer to the Norfolk sectional excerpt. What is the lower limit of the Class C shelf labeled over the Chesapeake Bay, north of Norfolk International?",
+    "choices": [
+      "1,200 ft MSL",
+      "1,200 ft AGL",
+      "4,000 ft MSL"
+    ],
+    "rationales": [
+      "The chart shows 40 over 12. The lower number is the shelf floor in hundreds of feet MSL.",
+      "The chart numbers here use MSL, not height above the local ground or water.",
+      "4,000 ft MSL is the upper limit, not the floor."
+    ],
+    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20260709.pdf#page=16",
+    "sourceReview": {
+      "date": "2026-12-18",
+      "state": "targeted-editorial-check",
+      "reference": "https://aeronav.faa.gov/user_guide/cug-complete_20260709.pdf#page=16",
+      "scope": "Updated wording, answer and rationale; independent review pending"
+    },
+    "exhibit": "norfolk-north"
+  },
+  "WX-CEIL-001": {
+    "stem": "A METAR includes SCT005 BKN012 OVC030. What ceiling is reported above the reporting airport?",
+    "choices": [
+      "1,200 ft",
+      "500 ft",
+      "3,000 ft"
+    ],
+    "rationales": [
+      "BKN012 is the lowest broken or overcast layer, giving a ceiling 1,200 feet above the reporting airport.",
+      "SCT005 reports scattered clouds; a scattered layer does not set the ceiling.",
+      "OVC030 is an overcast layer, but BKN012 is already the lower qualifying layer."
+    ],
+    "sourceReview": {
+      "date": "2026-12-18",
+      "state": "targeted-editorial-check",
+      "reference": "https://aviationweather.gov/help/data/",
+      "scope": "Updated wording, answer and rationale; independent review pending"
+    }
+  },
+  "OPS-LOST-001": {
+    "rationales": [
+      "Check the aircraft manufacturer’s lost-link behavior. FAA preflight guidance calls for verifying the control links and considering foreseeable contingencies; the correct response depends on the aircraft, its setup and the site.",
+      "A return path cannot be assumed from the outbound track.",
+      "A programmed altitude never substitutes for airspace authorization."
+    ],
+    "source": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_107-2A.pdf#page=20",
+    "sourceReview": {
+      "date": "2026-12-18",
+      "state": "targeted-editorial-check",
+      "reference": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_107-2A.pdf#page=20",
+      "scope": "Updated wording, answer and rationale; independent review pending"
+    }
+  },
+  "AIR-SYM-003": {
+    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20260709.pdf#page=17"
+  },
+  "AIR-SHELF-002": {
+    "stem": "Refer to the Norfolk sectional excerpt. In the Class C shelf sector labeled 40/20 near Willoughby Spit, assume terrain is 30 ft MSL and you fly 350 ft AGL. Consider only that shelf. Where are you relative to its floor?",
+    "choices": [
+      "Below the shelf; the aircraft is at 380 ft MSL",
+      "At the shelf floor; the aircraft is at 2,000 ft MSL",
+      "In the shelf; its floor is 200 ft MSL"
+    ],
+    "rationales": [
+      "30 + 350 = 380 ft MSL. The lower chart number 20 means 2,000 ft MSL, so the stated flight is below this shelf. Other airspace and restrictions are not evaluated.",
+      "2,000 ft MSL is the charted floor, not the aircraft altitude in this scenario.",
+      "Charted shelf numbers are in hundreds of feet MSL. The 20 marks 2,000 feet."
+    ],
+    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20260709.pdf#page=16",
+    "sourceReview": {
+      "date": "2026-12-18",
+      "state": "targeted-editorial-check",
+      "reference": "https://aeronav.faa.gov/user_guide/cug-complete_20260709.pdf#page=16",
+      "scope": "Updated wording, answer and rationale; independent review pending"
+    },
+    "exhibit": "norfolk-spit"
+  },
+  "AIR-OBS-001": {
+    "stem": "Refer to the Norfolk sectional excerpt. Just west of the Buckroe Beach shoreline, locate the obstacle marked 524 (516). How high is the top above the ground at that obstacle?",
+    "choices": [
+      "516 ft",
+      "524 ft",
+      "8 ft"
+    ],
+    "rationales": [
+      "516 feet is the parenthetical height above ground at the obstacle.",
+      "524 feet is the top elevation above mean sea level.",
+      "Subtracting gives an implied base elevation of 8 feet MSL, not the obstacle height."
+    ],
+    "source": "https://aeronav.faa.gov/user_guide/cug-complete_20260709.pdf#page=11",
+    "sourceReview": {
+      "date": "2026-12-18",
+      "state": "targeted-editorial-check",
+      "reference": "https://aeronav.faa.gov/user_guide/cug-complete_20260709.pdf#page=11",
+      "scope": "Updated wording, answer and rationale; independent review pending"
+    },
+    "exhibit": "norfolk-buckroe"
+  },
+  "OPS-TOWER-001": {
+    "rationales": [
+      "Use the current Chart Supplement and NOTAMs to check the tower schedule and applicable advisory frequency, and verify the effective airspace designation for the actual time. Don’t assume every part-time tower leaves the same class of airspace.",
+      "The daytime tower frequency alone does not establish the off-hours airspace or applicable frequency.",
+      "The sectional airport color by itself does not establish effective hours."
+    ],
+    "sourceReview": {
+      "date": "2026-12-18",
+      "state": "targeted-editorial-check",
+      "reference": "https://www.faa.gov/air_traffic/publications/aim_html/chap4_section_1.html",
+      "scope": "Updated wording, answer and rationale; independent review pending"
+    }
+  },
+  "OPS-ABORT-001": {
+    "rationales": [
+      "If the alternate is safe and viable, use the contingency rather than forcing a recovery into the new hazard. The FAA discusses having a safe emergency landing area as a mitigation.",
+      "A planned site does not remain acceptable after it becomes unsafe.",
+      "Waiting for the failsafe can consume the power margin you already have for the viable alternate."
+    ],
+    "source": "https://www.faa.gov/sites/faa.gov/files/2021-08/OOP_Final%20Rule.pdf#page=35",
+    "sourceReview": {
+      "date": "2026-12-18",
+      "state": "targeted-editorial-check",
+      "reference": "https://www.faa.gov/sites/faa.gov/files/2021-08/OOP_Final%20Rule.pdf#page=35",
+      "scope": "Updated wording, answer and rationale; independent review pending"
+    }
+  }
+};
+
 (() => {
  const FORM_IDS=['a','b','c'];
  // Every listed item has already had its answer and explanation checked against its linked source.
@@ -14,7 +157,7 @@
   'norfolk-buckroe':{alt:'Norfolk chart excerpt with Buckroe Beach shoreline. Just inland an obstacle symbol is labeled 524 with 516 in parentheses.',caption:'Norfolk inset: obstacle near Buckroe Beach'}
  });
  const exhibitKnown=id=>typeof id==='string'&&Object.prototype.hasOwnProperty.call(EXHIBITS,id);
- const ITEMS=new Map(curriculumV4.map(q=>[q.id,q]));
+ const ITEMS=new Map(curriculumV4.map(q=>[q.id,{...q,...PRACTICE_EDITS[q.id]}]));
  const el=id=>document.getElementById(id);
  const key=id=>'flight107-untimed-form-'+id;
  const title=id=>'Practice Test '+id.toUpperCase();
