@@ -148,6 +148,7 @@ test('each form carries a dated chart exhibit that stays with the saved question
   await page.getByRole('button',{name:'Start Test '+id}).click();
   const data=await page.evaluate(k=>JSON.parse(localStorage.getItem(k)),keys[i]);
   const chartAt=data.questions.findIndex(q=>Boolean(q.exhibit));
+  await page.locator("#jump-menu summary").click();
   expect(chartAt).toBeGreaterThanOrEqual(0);
   await page.getByRole('button',{name:'Question '+(chartAt+1)+', unanswered',exact:true}).click();
   await expect(page.locator('#exhibit img')).toBeVisible();
